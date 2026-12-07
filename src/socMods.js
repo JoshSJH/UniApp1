@@ -664,10 +664,10 @@ export const socMods = [
 
 function commonCurriculum(checkResi) {
   const commonMods = socMods.filter((cs) => cs.id == 0);
-  id = commonMods.map((cs) =>
+  let id = commonMods.map((cs) =>
     cs.interDisc.map((mod) => <option>{mod}</option>)
   );
-  crossDiscMods = commonMods.map((cs) =>
+  let crossDiscMods = commonMods.map((cs) =>
     cs.crossDisc.map((mod) => <option>{mod}</option>)
   );
   if (checkResi == "nusc") {
@@ -696,7 +696,7 @@ function commonCurriculum(checkResi) {
 export function socCoursesList(major, residence) {
   const [selectedSpec, setSelectedSpec] = useState(null);
   const [selectedInternship, setSelectedInternship] = useState(null);
-
+  let majorID = -1;
   if (!major) {
     return;
   }
@@ -715,8 +715,8 @@ export function socCoursesList(major, residence) {
       if (!selectedInternship || !csModList) {
         return;
       }
-      internList = null;
-      units = 0;
+      let internList = null;
+      let units = 0;
       if (selectedInternship == "sixMths") {
         internList = csModList.map((items) => items.sixMthIndustryEx);
         units = 12;
@@ -748,7 +748,7 @@ export function socCoursesList(major, residence) {
           </section>
         );
       }
-      specList = null;
+      let specList = null;
       if (selectedSpec == "algo") {
         specList = csModList.map((items) => items.algoAndTheory);
       }
@@ -782,8 +782,8 @@ export function socCoursesList(major, residence) {
       if (selectedSpec == "swe") {
         specList = csModList.map((items) => items.swe);
       }
-      priList = null;
-      elecList = null;
+      let priList = null;
+      let elecList = null;
       if (specList) {
         priList = specList.map((mods) =>
           mods.map((sub) => sub.primary.map((mod) => <li>{mod}</li>))
@@ -919,8 +919,8 @@ export function socCoursesList(major, residence) {
       if (!selectedInternship || !bzaModList) {
         return;
       }
-      internList = null;
-      units = 0;
+      let internList = null;
+      let units = 0;
       if (selectedInternship == "sixMths") {
         internList = bzaModList.map((items) => items.sixMthIndustryEx);
         units = 12;
@@ -996,8 +996,8 @@ export function socCoursesList(major, residence) {
       if (!selectedInternship || !baisModList) {
         return;
       }
-      internList = null;
-      units = 0;
+      let internList = null;
+      let units = 0;
       if (selectedInternship == "sixMths") {
         internList = baisModList.map((items) => items.sixMthIndustryEx);
         units = 12;
@@ -1071,7 +1071,7 @@ export function socCoursesList(major, residence) {
       if (!selectedSpec || !baisModList) {
         return;
       }
-      specList = null;
+      let specList = null;
       if (selectedSpec == "aiGovAndMgtSpec") {
         specList = baisModList.map((bais) => bais.aiGovAndMgtSpec);
       }

@@ -330,8 +330,8 @@ function soc(mod) {
 }
 
 export function pillars(residence, major) {
-  culturesAndConnections = null;
-  cAndCMods = pillarMods.filter((pillar) => pillar.id == 0);
+  let culturesAndConnections = null;
+  let cAndCMods = pillarMods.filter((pillar) => pillar.id == 0);
   if (residence == "nusc") {
     culturesAndConnections = nuscMods
       .filter((item) => item.id == 7)
@@ -346,8 +346,8 @@ export function pillars(residence, major) {
     );
   }
 
-  critiqueAndExpression = null;
-  cAndEMods = pillarMods.filter((pillar) => pillar.id == 1);
+  let critiqueAndExpression = null;
+  let cAndEMods = pillarMods.filter((pillar) => pillar.id == 1);
   if (residence == "nusc") {
     critiqueAndExpression = nuscMods
       .filter((item) => item.id == 1 || item.id == 0)
@@ -362,8 +362,8 @@ export function pillars(residence, major) {
     );
   }
 
-  dataLiteracy = null;
-  dataLMods = pillarMods.filter((pillar) => pillar.id == 2);
+  let dataLiteracy = null;
+  let dataLMods = pillarMods.filter((pillar) => pillar.id == 2);
   if (major == "bza" || major == "bais") {
     dataLiteracy = dataLMods.map((item) =>
       item.bza.map((mod) => <option>{mod}</option>)
@@ -378,8 +378,8 @@ export function pillars(residence, major) {
     );
   }
 
-  digitalLiteracy = null;
-  digiLMods = pillarMods.filter((pillar) => pillar.id == 3);
+  let digitalLiteracy = null;
+  let digiLMods = pillarMods.filter((pillar) => pillar.id == 3);
   if (residence == "acacia") {
     digitalLiteracy = digiLMods.map((item) =>
       item.acacia.map((mod) => <option>{mod}</option>)
@@ -410,8 +410,8 @@ export function pillars(residence, major) {
     );
   }
 
-  sgStudies = null;
-  sgSMods = pillarMods.filter((pillar) => pillar.id == 4);
+  let sgStudies = null;
+  let sgSMods = pillarMods.filter((pillar) => pillar.id == 4);
   if (residence == "nusc") {
     sgStudies = nuscMods
       .filter((item) => item.id == 2)
@@ -426,8 +426,8 @@ export function pillars(residence, major) {
     );
   }
 
-  communityEngagement = null;
-  commEMods = pillarMods.filter((pillar) => pillar.id == 5);
+  let communityEngagement = null;
+  let commEMods = pillarMods.filter((pillar) => pillar.id == 5);
   if (residence == "nusc") {
     communityEngagement = commEMods.map((item) =>
       item.nusc.map((mod) => <option>{mod}</option>)
