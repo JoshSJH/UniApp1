@@ -10,7 +10,8 @@ export const headerStyle = {
   color: "red",
   backgroundColor: "goldenrod",
   padding: "20px",
-  fontFamily: "Sans-Serif",
+  fontFamily: "Tahoma",
+  fontSize: "48px",
 };
 
 export const majorStyle = {
@@ -18,6 +19,7 @@ export const majorStyle = {
   backgroundColor: "black",
   padding: "10px",
   fontFamily: "Sans-Serif",
+  fontSize: "28px",
 };
 
 export const inputBox = {
@@ -39,8 +41,10 @@ export const card = {
   background: "black",
   padding: "10px",
   marginTop: "10px",
-  display: "flex",
-  justifyContent: "space-between",
+  display: "inline-flex",
+  width: "fit-content",
+  maxWidth: "100%",
+  alignItems: "center",
   cursor: "grab",
   border: "5px solid red",
 };

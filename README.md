@@ -4,3 +4,38 @@ Started creation with CodeSandbox
 To run index.html, ensure you have the latest version of npm installed.
 
 Then run `npm start`
+
+# Updates
+9/12/26: 
+Implemented drag-and-drop feature to the mods
+Fixed 1 undeclared variable in socMods: socCoursesList (bza selection)
+
+# To be implemented/fixed
+Program only works for CS, BZA and BAIS majors
+
+No option for minor / 2nd major / 2nd degree
+
+Modular Credits (MCs) are currently all calculated to 4 per mod. Need to account that some mods are 6 / 8 / 12 MCs
+
+NEP is currently 1 selectable mod. 
+    The idea is when NEP is added to any sem box, automatically spread NEP across Y1S2 to Y3S1, as 2MCs each
+
+Cultures and Connections pillar for NUSC+CS is using all NHS mods, when only a select few NHS mods can be used to fulfil the pillar
+
+NUSC requirements are not included (eg NGN is missing)
+    Same for other RCs' requirements
+
+The same mod can be added multiple times
+
+Need to add feature of a mod being removed from selection after it has been dragged into the sem box
+
+CS2103T and CS2101 can be put into the same mod
+
+CS2030S is found in Digital Literacy and Foundation Mods, as separate entities
+
+Mods in the sem boxes cannot be re-ordered around
+
+Need to manually scroll up after selecting a mod
+    Can consider collapsing sections
+
+Need to add in other options for Unrestricted Electives (basically update the entire mod database)
