@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { nuscMods } from "./nuscMods.js";
+import { card } from "./styles.js";
 
 export const pillarMods = [
   {
@@ -329,7 +330,44 @@ function soc(mod) {
   return false;
 }
 
-export function pillars(residence, major) {
+function ModPicker({label, category, options, selectedMods, setSelectedMods, handleDragStart,}) {
+  const selected = selectedMods[category];
+
+  return (
+    <div>
+      <p>{label}</p>
+
+      <select
+        value={selected}
+        onChange={(e) =>
+          setSelectedMods({
+            ...selectedMods,
+            [category]: e.target.value,
+          })
+        }
+      >
+        <option value="">Select a mod</option>
+        {options}
+      </select>
+
+      {selected && (
+        <div>
+        <div
+          style={card}
+          draggable
+          onDragStart={() =>
+            handleDragStart({ id: category, text: selected }, null)
+          }
+        >
+          {selected}
+        </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export function pillars(residence, major, selectedMods, setSelectedMods, handleDragStart) {
   let culturesAndConnections = null;
   let cAndCMods = pillarMods.filter((pillar) => pillar.id == 0);
   if (residence == "nusc") {
@@ -448,30 +486,54 @@ export function pillars(residence, major) {
 
   return (
     <>
-      <p>
-        {"Cultures and Connections: "}
-        <select>{culturesAndConnections}</select>
-      </p>
-      <p>
-        {"Critique and Expression: "}
-        <select>{critiqueAndExpression}</select>
-      </p>
-      <p>
-        {"Data Literacy: "}
-        <select>{dataLiteracy}</select>
-      </p>
-      <p>
-        {"Digital Literacy: "}
-        <select>{digitalLiteracy}</select>
-      </p>
-      <p>
-        {"Singapore Studies: "}
-        <select>{sgStudies}</select>
-      </p>
-      <p>
-        {"Communities and Engagement: "}
-        <select>{communityEngagement}</select>
-      </p>
+      <ModPicker
+        label="Cultures and Connections"
+        category="cultures"
+        options={culturesAndConnections}
+        selectedMods={selectedMods}
+        setSelectedMods={setSelectedMods}
+        handleDragStart={handleDragStart}
+      />
+      <ModPicker
+        label="Critique and Expression"
+        category="critique"
+        options={critiqueAndExpression}
+        selectedMods={selectedMods}
+        setSelectedMods={setSelectedMods}
+        handleDragStart={handleDragStart}
+      />
+      <ModPicker
+        label="Data Literacy"
+        category="data"
+        options={dataLiteracy}
+        selectedMods={selectedMods}
+        setSelectedMods={setSelectedMods}
+        handleDragStart={handleDragStart}
+      />
+      <ModPicker
+        label="Digital Literacy"
+        category="digi"
+        options={digitalLiteracy}
+        selectedMods={selectedMods}
+        setSelectedMods={setSelectedMods}
+        handleDragStart={handleDragStart}
+      />
+      <ModPicker
+        label="Singapore Studies"
+        category="sg"
+        options={sgStudies}
+        selectedMods={selectedMods}
+        setSelectedMods={setSelectedMods}
+        handleDragStart={handleDragStart}
+      />
+      <ModPicker
+        label="Communities and Engagement"
+        category="community"
+        options={communityEngagement}
+        selectedMods={selectedMods}
+        setSelectedMods={setSelectedMods}
+        handleDragStart={handleDragStart}
+      />
     </>
   );
 }

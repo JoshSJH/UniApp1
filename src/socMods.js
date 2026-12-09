@@ -1,6 +1,6 @@
 import { useState } from "react";
-
 import { nuscMods } from "./nuscMods.js";
+import { card } from "./styles.js";
 
 export const socMods = [
   // all majors include + 40 UEs (InfoSec is 36 UEs)
@@ -662,7 +662,27 @@ export const socMods = [
   },
 ];
 
-function commonCurriculum(checkResi) {
+// Styling the mod cards
+function modCard(mod, handleDragStart) {
+  return ( 
+  <div> 
+    <li
+      style={card}
+      draggable
+      onDragStart={() =>
+          handleDragStart(
+          { id: mod, text: mod },
+          null
+        )
+      }
+    >
+      {mod}
+    </li>
+  </div>);
+}
+
+// Shared common curriculum mods
+function commonCurriculum(checkResi, handleDragStart, selectedCommonMods, setSelectedCommonMods) {
   const commonMods = socMods.filter((cs) => cs.id == 0);
   let id = commonMods.map((cs) =>
     cs.interDisc.map((mod) => <option>{mod}</option>)
@@ -679,23 +699,70 @@ function commonCurriculum(checkResi) {
   return (
     <>
       <h4>Common Curriculum Mods</h4>
-      <p>Computing Ethics: {commonMods.map((cs) => cs.ethics)}</p>
+      <p>Computing Ethics: {commonMods.map((cs) => modCard(cs.ethics, handleDragStart))}</p>
       <p>
-        Interdisciplinary Mod 1: <select>{id}</select>
+        Interdisciplinary Mod 1: 
+        <select
+          value={selectedCommonMods.inter1}
+          onChange={(e) =>
+            setSelectedCommonMods({
+              ...selectedCommonMods,
+              inter1: e.target.value,
+            })
+          }
+        >
+          <option value="">Select a mod</option>
+          {id}
+        </select>
+
+        {selectedCommonMods.inter1 && modCard(selectedCommonMods.inter1, handleDragStart)}
       </p>
       <p>
-        Interdisciplinary Mod 2: <select>{id}</select>
+        Interdisciplinary Mod 2:
+        <select
+          value={selectedCommonMods.inter2}
+          onChange={(e) =>
+            setSelectedCommonMods({
+              ...selectedCommonMods,
+              inter2: e.target.value,
+            })
+          }
+        >
+          <option value="">Select a mod</option>
+          {id}
+        </select>
+
+        {selectedCommonMods.inter2 && modCard(selectedCommonMods.inter2, handleDragStart)}
       </p>
       <p>
-        Crossdisciplinary Mod: <select>{crossDiscMods}</select>
+        Crossdisciplinary Mod: 
+        <select
+          value={selectedCommonMods.cross}
+          onChange={(e) =>
+            setSelectedCommonMods({
+              ...selectedCommonMods,
+              cross: e.target.value,
+            })
+          }
+        >
+          <option value="">Select a mod</option>
+          {crossDiscMods}
+        </select>
+
+        {selectedCommonMods.cross && modCard(selectedCommonMods.cross, handleDragStart)}
       </p>
     </>
   );
 }
 
-export function socCoursesList(major, residence) {
+export function socCoursesList(major, residence, handleDragStart) {
   const [selectedSpec, setSelectedSpec] = useState(null);
   const [selectedInternship, setSelectedInternship] = useState(null);
+  const [selectedCommonMods, setSelectedCommonMods] = useState({
+    inter1: "",
+    inter2: "",
+    cross: "",
+  });
   let majorID = -1;
   if (!major) {
     return;
@@ -705,10 +772,10 @@ export function socCoursesList(major, residence) {
     majorID = 1;
     const csModList = socMods.filter((majors) => majors.id == majorID);
     const foundationMods = csModList.map((cs) =>
-      cs.foundation.map((mod) => <li>{mod}</li>)
+      cs.foundation.map((mod) => modCard(mod, handleDragStart))
     );
     const mathMods = csModList.map((cs) =>
-      cs.math.map((mod) => <li>{mod}</li>)
+      cs.math.map((mod) => modCard(mod, handleDragStart))
     );
     // generate list of Internship Mods (either 3 or 6 month duration)
     const internMods = () => {
@@ -728,7 +795,7 @@ export function socCoursesList(major, residence) {
       return (
         <section>
           <h4>{"Internship-based mods (" + units + " units each):"}</h4>
-          <ul>{internList.map((mods) => mods.map((mod) => <li>{mod}</li>))}</ul>
+          <ul>{internList.map((mods) => mods.map((mod) => modCard(mod, handleDragStart)))}</ul>
         </section>
       );
     };
@@ -737,14 +804,7 @@ export function socCoursesList(major, residence) {
       if (!selectedSpec || !csModList) {
         return (
           <section>
-            <p>{"Primaries: "}</p>
-            <p>{"Electives: "}</p>
-            <p>Other Electives</p>
-            <ul>
-              {csModList.map((items) =>
-                items.otherElecs.map((mod) => <li>{mod}</li>)
-              )}
-            </ul>
+            <p>{"Select an elective"}</p>
           </section>
         );
       }
@@ -786,10 +846,10 @@ export function socCoursesList(major, residence) {
       let elecList = null;
       if (specList) {
         priList = specList.map((mods) =>
-          mods.map((sub) => sub.primary.map((mod) => <li>{mod}</li>))
+          mods.map((sub) => sub.primary.map((mod) => modCard(mod, handleDragStart)))
         );
         elecList = specList.map((mods) =>
-          mods.map((sub) => sub.elective.map((mod) => <li>{mod}</li>))
+          mods.map((sub) => sub.elective.map((mod) => modCard(mod, handleDragStart)))
         );
       }
       return (
@@ -801,7 +861,7 @@ export function socCoursesList(major, residence) {
           <p>Other Electives</p>
           <ul>
             {csModList.map((items) =>
-              items.otherElecs.map((mod) => <li>{mod}</li>)
+              items.otherElecs.map((mod) => modCard(mod, handleDragStart))
             )}
           </ul>
         </section>
@@ -809,7 +869,7 @@ export function socCoursesList(major, residence) {
     };
     return (
       <section>
-        <p>{commonCurriculum(residence)}</p>
+        <p>{commonCurriculum(residence, handleDragStart, selectedCommonMods, setSelectedCommonMods)}</p>
         <h4>Foundation mods</h4>
         <ul>{foundationMods}</ul>
         <h4>Math mods</h4>
@@ -857,10 +917,10 @@ export function socCoursesList(major, residence) {
     majorID = 2;
     const bzaModList = socMods.filter((majors) => majors.id == majorID);
     const foundationMods = bzaModList.map((bza) =>
-      bza.foundation.map((mod) => <li>{mod}</li>)
+      bza.foundation.map((mod) => modCard(mod, handleDragStart))
     );
     const mathMods = bzaModList.map((bza) =>
-      bza.math.map((mod) => <li>{mod}</li>)
+      bza.math.map((mod) => modCard(mod, handleDragStart))
     );
     const electives = () => {
       return (
@@ -868,14 +928,14 @@ export function socCoursesList(major, residence) {
           <p>{"Business Applications: "}</p>
           <section>
             <ul>
-              {bzaModList.map((bza) => bza.bizApp.map((mod) => <li>{mod}</li>))}
+              {bzaModList.map((bza) => bza.bizApp.map((mod) => modCard(mod, handleDragStart)))}
             </ul>
           </section>
           <p>{"Analytics Methods: "}</p>
           <section>
             <ul>
               {bzaModList.map((bza) =>
-                bza.analyticsMethods.map((mod) => <li>{mod}</li>)
+                bza.analyticsMethods.map((mod) => modCard(mod, handleDragStart))
               )}
             </ul>
           </section>
@@ -883,7 +943,7 @@ export function socCoursesList(major, residence) {
           <section>
             <ul>
               {bzaModList.map((bza) =>
-                bza.techImplementation.map((mod) => <li>{mod}</li>)
+                bza.techImplementation.map((mod) => modCard(mod, handleDragStart))
               )}
             </ul>
           </section>
@@ -894,7 +954,7 @@ export function socCoursesList(major, residence) {
       if (!selectedSpec || !bzaModList) {
         return;
       }
-      specList = null;
+      let specList = null;
       if (selectedSpec == "finAnalytics") {
         specList = bzaModList.map((bza) => bza.finAnalytics);
       }
@@ -909,7 +969,7 @@ export function socCoursesList(major, residence) {
           <ul>
             {!specList
               ? specList
-              : specList.map((mods) => mods.map((mod) => <li>{mod}</li>))}
+              : specList.map((mods) => mods.map((mod) => modCard(mod, handleDragStart)))}
           </ul>
         </section>
       );
@@ -932,12 +992,13 @@ export function socCoursesList(major, residence) {
       return (
         <section>
           <h4>{"Internship-based mods (" + units + " units each):"}</h4>
-          <ul>{internList.map((mods) => mods.map((mod) => <li>{mod}</li>))}</ul>
+          <ul>{internList.map((mods) => mods.map((mod) => modCard(mod, handleDragStart)))}</ul>
         </section>
       );
     };
     return (
       <section>
+        <p>{commonCurriculum(residence, handleDragStart, selectedCommonMods, setSelectedCommonMods)}</p>
         <h4>Foundation mods</h4>
         <ul>{foundationMods}</ul>
         <h4>Math mods</h4>
@@ -986,10 +1047,10 @@ export function socCoursesList(major, residence) {
     majorID = 3;
     const baisModList = socMods.filter((majors) => majors.id == majorID);
     const foundationMods = baisModList.map((bais) =>
-      bais.foundation.map((mod) => <li>{mod}</li>)
+      bais.foundation.map((mod) => modCard(mod, handleDragStart))
     );
     const mathMods = baisModList.map((bais) =>
-      bais.math.map((mod) => <li>{mod}</li>)
+      bais.math.map((mod) => modCard(mod, handleDragStart))
     );
     // generate list of Internship Mods (either 3 or 6 month duration)
     const internMods = () => {
@@ -1009,7 +1070,7 @@ export function socCoursesList(major, residence) {
       return (
         <section>
           <h4>{"Internship-based mods (" + units + " units each):"}</h4>
-          <ul>{internList.map((mods) => mods.map((mod) => <li>{mod}</li>))}</ul>
+          <ul>{internList.map((mods) => mods.map((mod) => modCard(mod, handleDragStart)))}</ul>
         </section>
       );
     };
@@ -1020,7 +1081,7 @@ export function socCoursesList(major, residence) {
           <section>
             <ul>
               {baisModList.map((bais) =>
-                bais.digitalBiz.map((mod) => <li>{mod}</li>)
+                bais.digitalBiz.map((mod) => modCard(mod, handleDragStart))
               )}
             </ul>
           </section>
@@ -1028,7 +1089,7 @@ export function socCoursesList(major, residence) {
           <section>
             <ul>
               {baisModList.map((bais) =>
-                bais.finTech.map((mod) => <li>{mod}</li>)
+                bais.finTech.map((mod) => modCard(mod, handleDragStart))
               )}
             </ul>
           </section>
@@ -1036,7 +1097,7 @@ export function socCoursesList(major, residence) {
           <section>
             <ul>
               {baisModList.map((bais) =>
-                bais.itSolutioning.map((mod) => <li>{mod}</li>)
+                bais.itSolutioning.map((mod) => modCard(mod, handleDragStart))
               )}
             </ul>
           </section>
@@ -1044,7 +1105,7 @@ export function socCoursesList(major, residence) {
           <section>
             <ul>
               {baisModList.map((bais) =>
-                bais.aiSolutioning.map((mod) => <li>{mod}</li>)
+                bais.aiSolutioning.map((mod) => modCard(mod, handleDragStart))
               )}
             </ul>
           </section>
@@ -1052,7 +1113,7 @@ export function socCoursesList(major, residence) {
           <section>
             <ul>
               {baisModList.map((bais) =>
-                bais.itBizInnoEntr.map((mod) => <li>{mod}</li>)
+                bais.itBizInnoEntr.map((mod) => modCard(mod, handleDragStart))
               )}
             </ul>
           </section>
@@ -1060,7 +1121,7 @@ export function socCoursesList(major, residence) {
           <section>
             <ul>
               {baisModList.map((bais) =>
-                bais.itSecAndLegal.map((mod) => <li>{mod}</li>)
+                bais.itSecAndLegal.map((mod) => modCard(mod, handleDragStart))
               )}
             </ul>
           </section>
@@ -1086,13 +1147,14 @@ export function socCoursesList(major, residence) {
           <ul>
             {!specList
               ? specList
-              : specList.map((mods) => mods.map((mod) => <li>{mod}</li>))}
+              : specList.map((mods) => mods.map((mod) => modCard(mod, handleDragStart)))}
           </ul>
         </section>
       );
     };
     return (
       <section>
+        <p>{commonCurriculum(residence, handleDragStart, selectedCommonMods, setSelectedCommonMods)}</p>
         <h4>Foundation mods</h4>
         <ul>{foundationMods}</ul>
         <h4>Math mods</h4>

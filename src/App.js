@@ -24,18 +24,29 @@ export default function App() {
 
   const [data, setData] = useState({
     y1s1: [],
+    y1s2: [],
     y2s1: [],
+    y2s2: [],
     y3s1: [],
+    y3s2: [],
     y4s1: [],
+    y4s2: [],
   });
 
   const [dragItem, setDragItem] = useState(null);
 
-  const columns = [
+  const columns1 = [
     { key: "y1s1", title: "Year 1 Sem 1", color: "red" },
     { key: "y2s1", title: "Year 2 Sem 1", color: "red" },
     { key: "y3s1", title: "Year 3 Sem 1", color: "red" },
     { key: "y4s1", title: "Year 4 Sem 1", color: "red" },
+  ];
+
+  const columns2 = [
+    { key: "y1s2", title: "Year 1 Sem 2", color: "red" },
+    { key: "y2s2", title: "Year 2 Sem 2", color: "red" },
+    { key: "y3s2", title: "Year 3 Sem 2", color: "red" },
+    { key: "y4s2", title: "Year 4 Sem 2", color: "red" },
   ];
 
   // ADD
@@ -65,21 +76,31 @@ export default function App() {
     if (!dragItem) return;
 
     const { item, fromCol } = dragItem;
-    console.log("toCol dragItem ", "item ", item + " " + "fromCol ", fromCol);
 
-    if (fromCol === toCol) {
-      setDragItem(null);
-      return;
-    }
-    const source = data[fromCol].filter((i) => i.id !== item.id);
-    const target = [...data[toCol], item];
+    const source = fromCol
+      ? data[fromCol].filter((i) => i.id !== item.id)
+      : null;
+
     setData({
       ...data,
-      [fromCol]: source,
-      [toCol]: target,
+      ...(fromCol ? { [fromCol]: source } : {}),
+      [toCol]: [...data[toCol], item],
     });
+
     setDragItem(null);
   };
+
+  // handle movable mods
+  const [selectedMods, setSelectedMods] = useState(
+    {
+      cultures: "",
+      critique: "",
+      data: "",
+      digi: "",
+      sg: "",
+      community: "",
+    }
+  );
 
   //  DELETE
   const deleteInput = (col, id) => {
@@ -116,19 +137,21 @@ export default function App() {
           </label>
         </h3>
         <p>
-          {"Residence: "}
-          <select
-            value={selectedResidence}
-            onChange={(e) => setSelectedResidence(e.target.value)}
-          >
-            <option value="none">None</option>
-            <option value="nusc">NUS College</option>
-            <option value="rvrc">Ridge View Residential College</option>
-            <option value="acacia">Acacia College</option>
-          </select>
+          <label style={majorStyle}>
+            {"Residence: "}
+            <select
+              value={selectedResidence}
+              onChange={(e) => setSelectedResidence(e.target.value)}
+            >
+              <option value="none">None</option>
+              <option value="nusc">NUS College</option>
+              <option value="rvrc">Ridge View Residential College</option>
+              <option value="acacia">Acacia College</option>
+            </select>
+          </label>
         </p>
-        <div style={{ display: "flex" }}>
-          {columns.map((col) => (
+        <div style={{ display: "flex" } /* sem 1 boxes*/}> 
+          {columns1.map((col) => (
             <div
               key={col.key}
               style={columnStyle}
@@ -137,7 +160,44 @@ export default function App() {
             >
               <div style={{ background: col.color, padding: "10px" }}>
                 <h4>
-                  {col.title} ({data[col.key].length})
+                  {col.title} ({data[col.key].length * 4}) 
+                </h4>
+              </div>
+
+              {data[col.key].map((item) => {
+                console.log("col.key.toUpperCase()", col.key, ":", item);
+
+                return (
+                  <div
+                    key={item.id}
+                    style={card}
+                    draggable
+                    onDragStart={() => handleDragStart(item, col.key)}
+                  >
+                    {item.text}
+                    <span
+                      onClick={() => deleteInput(col.key, item.id)}
+                      style={{ cursor: "pointer" }}
+                    >
+                      ❌
+                    </span>
+                  </div>
+                );
+              })}
+            </div>
+          ))}
+        </div>
+        <div style={{ display: "flex" } /* sem 2 boxes*/}> 
+          {columns2.map((col) => (
+            <div
+              key={col.key}
+              style={columnStyle}
+              onDragOver={(e) => e.preventDefault()}
+              onDrop={() => handleDrop(col.key)}
+            >
+              <div style={{ background: col.color, padding: "10px" }}>
+                <h4>
+                  {col.title} ({data[col.key].length * 4})
                 </h4>
               </div>
 
@@ -165,9 +225,16 @@ export default function App() {
           ))}
         </div>
         <label style={majorStyle}>Pillar Mods:</label>
-        <p>{pillars(selectedResidence, selectedMajor)}</p>
+        {pillars(
+          selectedResidence,
+          selectedMajor,
+          selectedMods,
+          setSelectedMods,
+          handleDragStart
+        )}
+        <p></p>
         <label style={majorStyle}>Major-Specific Mods:</label>
-        <p>{socCoursesList(selectedMajor, selectedResidence)}</p>
+        <p>{socCoursesList(selectedMajor, selectedResidence, handleDragStart)}</p>
       </div>
     </>
   );
