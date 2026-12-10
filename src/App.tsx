@@ -1,8 +1,8 @@
 import React, { useState } from "react";
-import { pillarMods, pillars } from "./pillarMods.js";
-import { socMods, socCoursesList } from "./socMods.js";
-import { nuscMods } from "./nuscMods.js";
-import { Draggable, Droppable } from "./dragAndDrop.js";
+import { pillarMods, pillars } from "./pillarMods.tsx";
+import { socMods, socCoursesList } from "./socMods.tsx";
+import { nuscMods } from "./nuscMods.tsx";
+import { Draggable, Droppable } from "./dragAndDrop.tsx";
 import {
   container,
   headerStyle,
@@ -10,7 +10,7 @@ import {
   inputBox,
   columnStyle,
   card,
-} from "./styles.js";
+} from "./styles.tsx";
 
 // header
 const MyHeader = () => {
@@ -22,18 +22,26 @@ export default function App() {
   const [input, setInput] = useState("");
   const [column, setColumn] = useState("mods");
 
-  const [data, setData] = useState({
-    y1s1: [],
-    y1s2: [],
-    y2s1: [],
-    y2s2: [],
-    y3s1: [],
-    y3s2: [],
-    y4s1: [],
-    y4s2: [],
+  const [data, setData] = useState<Record<string, ModItem[]>>({
+    y1s1: [], y1s2: [], y2s1: [], y2s2: [], y3s1: [], y3s2: [], y4s1: [], y4s2: [],
   });
 
-  const [dragItem, setDragItem] = useState(null);
+  type ModItem = {
+    id: number | string;
+    text: string;
+  };
+
+  type DragItem = {
+    item: ModItem;
+    fromCol: string | null;
+  };
+
+  type HandleDragStart = (
+    item: ModItem,
+    fromCol: string | null
+  ) => void;
+
+  const [dragItem, setDragItem] = useState<DragItem | null>(null);
 
   const columns1 = [
     { key: "y1s1", title: "Year 1 Sem 1", color: "red" },
@@ -67,24 +75,32 @@ export default function App() {
   };
 
   // DRAG START
-  const handleDragStart = (item, fromCol) => {
+  const handleDragStart = (
+    item: ModItem,
+    fromCol: string | null
+  ): void => {
     setDragItem({ item, fromCol });
   };
 
   //  DROP
-  const handleDrop = (toCol) => {
+  const handleDrop = (toCol: string) => {
     if (!dragItem) return;
 
     const { item, fromCol } = dragItem;
 
-    const source = fromCol
-      ? data[fromCol].filter((i) => i.id !== item.id)
-      : null;
+    setData((previousData) => {
+      const updatedData = {
+        ...previousData,
+        [toCol]: [...previousData[toCol], item],
+      };
 
-    setData({
-      ...data,
-      ...(fromCol ? { [fromCol]: source } : {}),
-      [toCol]: [...data[toCol], item],
+      if (fromCol) {
+        updatedData[fromCol] = previousData[fromCol].filter(
+          (i) => i.id !== item.id
+        );
+      }
+
+      return updatedData;
     });
 
     setDragItem(null);
@@ -103,7 +119,7 @@ export default function App() {
   );
 
   //  DELETE
-  const deleteInput = (col, id) => {
+  const deleteInput = (col: string, id: string | number) => {
     const updated = data[col].filter((i) => i.id !== id);
     setData({ ...data, [col]: updated });
   };

@@ -1,6 +1,35 @@
-import { useState } from "react";
-import { nuscMods } from "./nuscMods.js";
-import { card } from "./styles.js";
+// import { useState } from "react";
+import { nuscMods } from "./nuscMods.tsx";
+import { card } from "./styles.tsx";
+import type { Dispatch, SetStateAction, ReactNode } from "react";
+
+type SelectedMods = {
+  cultures: string;
+  critique: string;
+  data: string;
+  digi: string;
+  sg: string;
+  community: string;
+};
+
+type ModItem = {
+  id: string | number;
+  text: string;
+};
+
+type HandleDragStart = (
+  item: ModItem,
+  fromCol: string | null
+) => void;
+
+type ModPickerProps = {
+  label: string;
+  category: keyof SelectedMods;
+  options: ReactNode[];
+  selectedMods: SelectedMods;
+  setSelectedMods: Dispatch<SetStateAction<SelectedMods>>;
+  handleDragStart: HandleDragStart;
+};
 
 export const pillarMods = [
   {
@@ -317,7 +346,7 @@ export const pillarMods = [
 ];
 
 // check if the mod is from School of Computing
-function soc(mod) {
+function soc(mod: string): boolean {
   if (
     mod == "cs" ||
     mod == "bza" ||
@@ -330,7 +359,7 @@ function soc(mod) {
   return false;
 }
 
-function ModPicker({label, category, options, selectedMods, setSelectedMods, handleDragStart,}) {
+function ModPicker({label, category, options, selectedMods, setSelectedMods, handleDragStart,}: ModPickerProps) {
   const selected = selectedMods[category];
 
   return (
@@ -367,7 +396,7 @@ function ModPicker({label, category, options, selectedMods, setSelectedMods, han
   );
 }
 
-export function pillars(residence, major, selectedMods, setSelectedMods, handleDragStart) {
+export function pillars(residence: string, major: string, selectedMods: SelectedMods, setSelectedMods: Dispatch<SetStateAction<SelectedMods>>, handleDragStart: HandleDragStart,) {
   let culturesAndConnections = null;
   let cAndCMods = pillarMods.filter((pillar) => pillar.id == 0);
   if (residence == "nusc") {
@@ -376,7 +405,7 @@ export function pillars(residence, major, selectedMods, setSelectedMods, handleD
       .map((item) => item.mods.map((mod) => <option>{mod}</option>));
   } else if (residence == "rvrc") {
     culturesAndConnections = cAndCMods.map((item) =>
-      item.rvrc.map((mod) => <option>{mod}</option>)
+      item.rvrc?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else {
     culturesAndConnections = cAndCMods.map((item) =>
@@ -392,7 +421,7 @@ export function pillars(residence, major, selectedMods, setSelectedMods, handleD
       .map((item) => item.mods.map((mod) => <option>{mod}</option>));
   } else if (residence == "rvrc") {
     critiqueAndExpression = cAndEMods.map((item) =>
-      item.rvrc.map((mod) => <option>{mod}</option>)
+      item.rvrc?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else {
     critiqueAndExpression = cAndEMods.map((item) =>
@@ -404,7 +433,7 @@ export function pillars(residence, major, selectedMods, setSelectedMods, handleD
   let dataLMods = pillarMods.filter((pillar) => pillar.id == 2);
   if (major == "bza" || major == "bais") {
     dataLiteracy = dataLMods.map((item) =>
-      item.bza.map((mod) => <option>{mod}</option>)
+      item.bza?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else if (residence == "nusc") {
     dataLiteracy = nuscMods
@@ -420,23 +449,23 @@ export function pillars(residence, major, selectedMods, setSelectedMods, handleD
   let digiLMods = pillarMods.filter((pillar) => pillar.id == 3);
   if (residence == "acacia") {
     digitalLiteracy = digiLMods.map((item) =>
-      item.acacia.map((mod) => <option>{mod}</option>)
+      item.acacia?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else if (major == "cs" || major == "ai") {
     digitalLiteracy = digiLMods.map((item) =>
-      item.cs.map((mod) => <option>{mod}</option>)
+      item.cs?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else if (major == "bza") {
     digitalLiteracy = digiLMods.map((item) =>
-      item.bza.map((mod) => <option>{mod}</option>)
+      item.bza?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else if (major == "bais") {
     digitalLiteracy = digiLMods.map((item) =>
-      item.bais.map((mod) => <option>{mod}</option>)
+      item.bais?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else if (major == "is") {
     digitalLiteracy = digiLMods.map((item) =>
-      item.infoSec.map((mod) => <option>{mod}</option>)
+      item.infoSec?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else if (residence == "nusc") {
     digitalLiteracy = nuscMods
@@ -456,7 +485,7 @@ export function pillars(residence, major, selectedMods, setSelectedMods, handleD
       .map((item) => item.mods.map((mod) => <option>{mod}</option>));
   } else if (residence == "rvrc") {
     sgStudies = sgSMods.map((item) =>
-      item.rvrc.map((mod) => <option>{mod}</option>)
+      item.rvrc?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else {
     sgStudies = sgSMods.map((item) =>
@@ -468,15 +497,15 @@ export function pillars(residence, major, selectedMods, setSelectedMods, handleD
   let commEMods = pillarMods.filter((pillar) => pillar.id == 5);
   if (residence == "nusc") {
     communityEngagement = commEMods.map((item) =>
-      item.nusc.map((mod) => <option>{mod}</option>)
+      item.nusc?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else if (residence == "rvrc") {
     communityEngagement = commEMods.map((item) =>
-      item.rvrc.map((mod) => <option>{mod}</option>)
+      item.rvrc?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else if (soc(major)) {
     communityEngagement = commEMods.map((item) =>
-      item.soc.map((mod) => <option>{mod}</option>)
+      item.soc?.map((mod) => <option>{mod}</option>) ?? []
     );
   } else {
     communityEngagement = commEMods.map((item) =>
