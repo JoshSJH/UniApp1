@@ -1,11 +1,13 @@
-export const container = {
+import type { CSSProperties } from "react";
+
+export const container: CSSProperties = {
   background: "black",
   minHeight: "100vh",
   padding: "20px",
   color: "white",
 };
 
-export const headerStyle = {
+export const headerStyle: CSSProperties = {
   textAlign: "center",
   color: "red",
   backgroundColor: "goldenrod",
@@ -14,7 +16,7 @@ export const headerStyle = {
   fontSize: "48px",
 };
 
-export const majorStyle = {
+export const majorStyle: CSSProperties = {
   color: "gold",
   backgroundColor: "black",
   padding: "10px",
@@ -22,13 +24,13 @@ export const majorStyle = {
   fontSize: "28px",
 };
 
-export const inputBox = {
+export const inputBox: CSSProperties = {
   display: "flex",
   justifyContent: "center",
   marginBottom: "20px",
 };
 
-export const columnStyle = {
+export const columnStyle: CSSProperties = {
   flex: 1,
   margin: "10px",
   background: "gray",
@@ -37,7 +39,7 @@ export const columnStyle = {
   minHeight: "250px",
 };
 
-export const card = {
+export const card: CSSProperties = {
   background: "black",
   padding: "10px",
   marginTop: "10px",
