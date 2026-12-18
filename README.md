@@ -1,6 +1,8 @@
 # UniApp1
 Started creation with CodeSandbox
 
+NOTE: Uses react v19.3.1 with react-scripts v5.0.1, only compatible with typescript v4.9.5
+
 To run index.html, ensure you have the latest version of npm installed.
 
 Then run `npm start`
@@ -9,6 +11,17 @@ Then run `npm start`
 9/12/26: 
 Implemented drag-and-drop feature to the mods
 Fixed 1 undeclared variable in socMods: socCoursesList (bza selection)
+
+10/12/26:
+Shifted all js files over to ts/tsx files
+
+12/12/2026:
+Reorganised file structure
+
+19/12/2026:
+Setup backend directory, including API system with express.js routing
+A placeholder modlist (foundation mods only) is being used for the API, just to test out how the API functions
+API displays foundation mods according to major selection, at the bottom of the page
 
 # To be implemented/fixed
 Program only works for CS, BZA and BAIS majors
