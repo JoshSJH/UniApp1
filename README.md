@@ -1,8 +1,6 @@
 # UniApp1
 Started creation with CodeSandbox
 
-NOTE: Uses react v19.3.1 with react-scripts v5.0.1, only compatible with typescript v4.9.5
-
 To run index.html, ensure you have the latest version of npm installed.
 
 Then run `npm start`
@@ -22,6 +20,10 @@ Reorganised file structure
 Setup backend directory, including API system with express.js routing
 A placeholder modlist (foundation mods only) is being used for the API, just to test out how the API functions
 API displays foundation mods according to major selection, at the bottom of the page
+
+20/12/2026:
+Migrated system from react-scripts to vite
+System now supports updated typescript version (5.9.3)
 
 # To be implemented/fixed
 Program only works for CS, BZA and BAIS majors
