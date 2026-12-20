@@ -3,7 +3,7 @@ Started creation with CodeSandbox
 
 To run index.html, ensure you have the latest version of npm installed.
 
-Then run `npm start`
+Then run `npm run dev`.
 
 # Updates
 9/12/26: 
