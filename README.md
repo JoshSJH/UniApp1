@@ -3,27 +3,33 @@ Started creation with CodeSandbox
 
 To run index.html, ensure you have the latest version of npm installed.
 
-Then run `npm start`
+Ensure you have a database named 'nusmods' in a local PostgreSQL server, on port 5432. 
+Then run `npm run dev` in both the root and the backend.
 
 # Updates
-9/12/26: 
-Implemented drag-and-drop feature to the mods
-Fixed 1 undeclared variable in socMods: socCoursesList (bza selection)
+28/12/2026
+Added import-nusmods.ts and a folder of sql queries to backend/src/database
+Project now connects to a PostgreSQL server on port 5432 (ensure you have an sql database named 'nusmods' on your local server)
 
-10/12/26:
-Shifted all js files over to ts/tsx files
-
-12/12/2026:
-Reorganised file structure
+20/12/2026:
+Migrated system from react-scripts to vite
+System now supports updated typescript version (5.9.3)
 
 19/12/2026:
 Setup backend directory, including API system with express.js routing
 A placeholder modlist (foundation mods only) is being used for the API, just to test out how the API functions
 API displays foundation mods according to major selection, at the bottom of the page
 
-20/12/2026:
-Migrated system from react-scripts to vite
-System now supports updated typescript version (5.9.3)
+12/12/2026:
+Reorganised file structure
+
+10/12/26:
+Shifted all js files over to ts/tsx files
+
+9/12/26: 
+Implemented drag-and-drop feature to the mods
+Fixed 1 undeclared variable in socMods: socCoursesList (bza selection)
+
 
 # To be implemented/fixed
 Program only works for CS, BZA and BAIS majors
