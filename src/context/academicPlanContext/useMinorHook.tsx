@@ -1,20 +1,21 @@
 import { useState } from 'react';
+import { AcademicMinor, areMinorsEqual } from '../../types/AcademicMinor';
 
 export interface MinorHookType {
-    minors: string[];
-    addMinor: (minor: string) => void;
-    removeMinor: (minor: string) => void;
+    minors: AcademicMinor[];
+    addMinor: (minor: AcademicMinor) => void;
+    removeMinor: (minor: AcademicMinor) => void;
 }
 
 export function useMinorHook(): MinorHookType {
-    const [ minors, setMinors ] = useState<string[]>([]);
+    const [ minors, setMinors ] = useState<AcademicMinor[]>([]);
 
-    const addMinor = (minorToAdd: string) => {
+    const addMinor = (minorToAdd: AcademicMinor) => {
         setMinors(currMajors => [...currMajors, minorToAdd]);
     }
 
-    const removeMinor = (minorToRemove: string) => {
-        setMinors(currMinors => currMinors.filter(minor => minor != minorToRemove));
+    const removeMinor = (minorToRemove: AcademicMinor) => {
+        setMinors(currMinors => currMinors.filter(minor => !areMinorsEqual(minor, minorToRemove)));
     }
 
     return { minors, addMinor, removeMinor };

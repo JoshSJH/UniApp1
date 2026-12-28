@@ -11,21 +11,16 @@ import { SelectedModsHookType, useSelectedModsHook } from './useSelectedModsHook
  */
 interface AcademicPlanContextType {
     // Manages the majors that the user is planning to read
-    majorHook: MajorHookType| null;
+    majorHook: MajorHookType;
     // Manages the minors that the user is planning to read
-    minorHook: MinorHookType | null;
+    minorHook: MinorHookType;
     // Manages any residences that the user
-    residenceHook: ResidenceHookType | null;
+    residenceHook: ResidenceHookType;
     // Manages the mods that the user has selected
-    selectedModsHook: SelectedModsHookType | null;
+    selectedModsHook: SelectedModsHookType;
 }
 
-const AcademicPlanContext = createContext<AcademicPlanContextType>({
-    majorHook: null,
-    minorHook: null,
-    residenceHook: null,
-    selectedModsHook: null
-});
+const AcademicPlanContext = createContext<AcademicPlanContextType | null>(null);
 
 /**
  * Component to wrap the app in the user context provider
