@@ -1,0 +1,33 @@
+// use prisma-8
+// Contract inferred from the live database schema. Edit as needed, then run `prisma contract emit`.
+
+capabilities {
+  +postgres18
+  +postgresDriver
+}
+
+model Major {
+  name        String(storage: varchar, length: 128) @id(map: "major_pkey")
+  foundations Foundation[]
+
+  @@map("major")
+}
+
+model Mods {
+  code        String(storage: varchar, length: 16)  @id(map: "mods_pkey")
+  name        String(storage: varchar, length: 128)
+  credits     Decimal
+  foundations Foundation[]
+
+  @@map("mods")
+}
+
+model Foundation {
+  major      String(storage: varchar, length: 128)
+  mod        String(storage: varchar, length: 16)
+  majorMajor Major                                 @relation(fields: [major], references: [name], map: "foundation_major_fkey", index: "foundation_pkey")
+  mods       Mods                                  @relation(fields: [mod], references: [code], map: "foundation_mod_fkey", index: false)
+
+  @@id([major, mod], map: "foundation_pkey")
+  @@map("foundation")
+}
