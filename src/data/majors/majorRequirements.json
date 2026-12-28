@@ -7,9 +7,7 @@
       {
         "id": "cs-common-curriculum",
         "name": "Common Curriculum",
-        "isCompulsory": true,
-        "minCount": 3,
-        "maxCount": 3,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "cs-ethics",
@@ -250,9 +248,7 @@
       {
         "id": "cs-foundation",
         "name": "Computer Science Foundation",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "cs-foundation-mods",
@@ -313,9 +309,7 @@
       {
         "id": "cs-math",
         "name": "Mathematics & Sciences",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "cs-math-mods",
@@ -344,446 +338,10 @@
         ]
       },
       {
-        "id": "cs-breadth-and-depth",
-        "name": "Computer Science Breadth & Depth (Focus Areas)",
-        "description": "Select a focus area and complete its primary courses",
-        "isCompulsory": false,
-        "minCount": 1,
-        "maxCount": 3,
-        "subgroups": [
-          {
-            "id": "cs-focus-algoAndTheory",
-            "name": "Algorithms & Theory (Primaries)",
-            "isCompulsory": false,
-            "minCount": 3,
-            "maxCount": 3,
-            "mods": [
-              {
-                "code": "CS3230",
-                "name": "Design and Analysis of Algorithms",
-                "credits": 4
-              },
-              {
-                "code": "CS3231",
-                "name": "Theory of Computation",
-                "credits": 4
-              },
-              {
-                "code": "CS3236",
-                "name": "Introduction to Information Theory",
-                "credits": 4
-              },
-              {
-                "code": "CS4231",
-                "name": "Parallel and Distributed Algorithms",
-                "credits": 4
-              },
-              {
-                "code": "CS4234",
-                "name": "Optimisation Algorithms",
-                "credits": 4
-              },
-              {
-                "code": "CS4330",
-                "name": "Combinatorial Methods in Bioinformatics",
-                "credits": 4
-              },
-              {
-                "code": "CS4430",
-                "name": "Computational Complexity",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "cs-focus-ai",
-            "name": "Artificial Intelligence (Primaries)",
-            "isCompulsory": false,
-            "minCount": 3,
-            "maxCount": 3,
-            "mods": [
-              {
-                "code": "CS2109S",
-                "name": "Introduction to AI and Machine Learning",
-                "credits": 4
-              },
-              {
-                "code": "CS3243",
-                "name": "Introduction to Artificial Intelligence",
-                "credits": 4
-              },
-              {
-                "code": "CS3244",
-                "name": "Machine Learning",
-                "credits": 4
-              },
-              {
-                "code": "CS3263",
-                "name": "Foundations of Artificial Intelligence",
-                "credits": 4
-              },
-              {
-                "code": "CS3264",
-                "name": "Foundations of Machine Learning",
-                "credits": 4
-              },
-              {
-                "code": "CS3268",
-                "name": "Responsible AI: From Algorithms to Impact",
-                "credits": 4
-              },
-              {
-                "code": "CS4243",
-                "name": "Computer Vision and Pattern Recognition",
-                "credits": 4
-              },
-              {
-                "code": "CS4244",
-                "name": "Knowledge Representation and Reasoning",
-                "credits": 4
-              },
-              {
-                "code": "CS4246",
-                "name": "AI Planning and Decision Making",
-                "credits": 4
-              },
-              {
-                "code": "CS4248",
-                "name": "Natural Language Processing",
-                "credits": 4
-              },
-              {
-                "code": "CS4262",
-                "name": "Machine Learning Systems",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "cs-focus-compGames",
-            "name": "Computer Graphics and Games (Primaries)",
-            "isCompulsory": false,
-            "minCount": 3,
-            "maxCount": 3,
-            "mods": [
-              {
-                "code": "CS3241",
-                "name": "Computer Graphics",
-                "credits": 4
-              },
-              {
-                "code": "CS3242",
-                "name": "3D Modelling and Animation",
-                "credits": 4
-              },
-              {
-                "code": "CS3247",
-                "name": "Game Development",
-                "credits": 4
-              },
-              {
-                "code": "CS4247",
-                "name": "Graphics Rendering Techniques",
-                "credits": 4
-              },
-              {
-                "code": "CS4350",
-                "name": "Game Development Project",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "cs-focus-compSec",
-            "name": "Computer Security (Primaries)",
-            "isCompulsory": false,
-            "minCount": 3,
-            "maxCount": 3,
-            "mods": [
-              {
-                "code": "CS2107",
-                "name": "Introduction to Information Security",
-                "credits": 4
-              },
-              {
-                "code": "CS3235",
-                "name": "Computer Security",
-                "credits": 4
-              },
-              {
-                "code": "CS4236",
-                "name": "Cryptography Theory and Practice",
-                "credits": 4
-              },
-              {
-                "code": "CS4230",
-                "name": "Foundations of Modern Cryptography",
-                "credits": 4
-              },
-              {
-                "code": "CS4238",
-                "name": "Computer Security Practice",
-                "credits": 4
-              },
-              {
-                "code": "CS4239",
-                "name": "Software Security",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "cs-focus-database",
-            "name": "Database Systems (Primaries)",
-            "isCompulsory": false,
-            "minCount": 3,
-            "maxCount": 3,
-            "mods": [
-              {
-                "code": "CS2102",
-                "name": "Database Systems",
-                "credits": 4
-              },
-              {
-                "code": "CS3223",
-                "name": "Database Systems Implementation",
-                "credits": 4
-              },
-              {
-                "code": "CS4221",
-                "name": "Database Applications Design and Tuning",
-                "credits": 4
-              },
-              {
-                "code": "CS4224",
-                "name": "Distributed Databases",
-                "credits": 4
-              },
-              {
-                "code": "CS4225",
-                "name": "Big Data Systems for Data Science",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "cs-focus-humanComp",
-            "name": "Human-Computer Interaction (Primaries)",
-            "isCompulsory": false,
-            "minCount": 3,
-            "maxCount": 3,
-            "mods": [
-              {
-                "code": "CS2111",
-                "name": "Human-centred Computing",
-                "credits": 4
-              },
-              {
-                "code": "CS3240",
-                "name": "Interaction Design",
-                "credits": 4
-              },
-              {
-                "code": "CS3249",
-                "name": "Conversational User Interface",
-                "credits": 4
-              },
-              {
-                "code": "CS4249",
-                "name": "Quantitative Methods of Human-Computer Interaction",
-                "credits": 4
-              },
-              {
-                "code": "CS4353",
-                "name": "Interactive Systems Development Project",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "cs-focus-multimedia",
-            "name": "Multimedia Information Retrieval (Primaries)",
-            "isCompulsory": false,
-            "minCount": 3,
-            "maxCount": 3,
-            "mods": [
-              {
-                "code": "CS2108",
-                "name": "Introduction to Media Computing",
-                "credits": 4
-              },
-              {
-                "code": "CS3245",
-                "name": "Information Retrieval",
-                "credits": 4
-              },
-              {
-                "code": "CS4242",
-                "name": "Social Media Computing",
-                "credits": 4
-              },
-              {
-                "code": "CS4248",
-                "name": "Natural Language Processing",
-                "credits": 4
-              },
-              {
-                "code": "CS4347",
-                "name": "Sound and Music Computing",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "cs-focus-networking",
-            "name": "Networking and Distributed Systems (Primaries)",
-            "isCompulsory": false,
-            "minCount": 3,
-            "maxCount": 3,
-            "mods": [
-              {
-                "code": "CS2105",
-                "name": "Introduction to Computer Networks",
-                "credits": 4
-              },
-              {
-                "code": "CS3103",
-                "name": "Computer Networks Practice",
-                "credits": 4
-              },
-              {
-                "code": "CS4222",
-                "name": "Wireless Networking",
-                "credits": 4
-              },
-              {
-                "code": "CS4226",
-                "name": "Internet Architecture",
-                "credits": 4
-              },
-              {
-                "code": "CS4231",
-                "name": "Parallel and Distributed Algorithms",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "cs-focus-parallel",
-            "name": "Parallel Computing (Primaries)",
-            "isCompulsory": false,
-            "minCount": 3,
-            "maxCount": 3,
-            "mods": [
-              {
-                "code": "CS3210",
-                "name": "Parallel Computing",
-                "credits": 4
-              },
-              {
-                "code": "CS3211",
-                "name": "Parallel and Concurrent Programming",
-                "credits": 4
-              },
-              {
-                "code": "CS4231",
-                "name": "Parallel and Distributed Algorithms",
-                "credits": 4
-              },
-              {
-                "code": "CS4223",
-                "name": "Multi-core Architecture",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "cs-focus-progLang",
-            "name": "Programming Languages (Primaries)",
-            "isCompulsory": false,
-            "minCount": 3,
-            "maxCount": 3,
-            "mods": [
-              {
-                "code": "CS2104",
-                "name": "Programming Language Concepts",
-                "credits": 4
-              },
-              {
-                "code": "CS3211",
-                "name": "Parallel and Concurrent Programming",
-                "credits": 4
-              },
-              {
-                "code": "CS4212",
-                "name": "Compiler Design",
-                "credits": 4
-              },
-              {
-                "code": "CS4215",
-                "name": "Programming Language Implementation",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "cs-focus-swe",
-            "name": "Software Engineering (Primaries)",
-            "isCompulsory": false,
-            "minCount": 3,
-            "maxCount": 3,
-            "mods": [
-              {
-                "code": "CS2103/T",
-                "name": "Software Engineering",
-                "credits": 4
-              },
-              {
-                "code": "CS3213",
-                "name": "Foundations of Software Engineering",
-                "credits": 4
-              },
-              {
-                "code": "CS3217",
-                "name": "Software Engineering on Modern Application Platforms",
-                "credits": 4
-              },
-              {
-                "code": "CS3219",
-                "name": "Software Engineering Principles and Patterns",
-                "credits": 4
-              },
-              {
-                "code": "CS3282",
-                "name": "Thematic Systems Project II",
-                "credits": 4
-              },
-              {
-                "code": "CS4211",
-                "name": "Formal Methods for Software Engineering",
-                "credits": 4
-              },
-              {
-                "code": "CS4218",
-                "name": "Software Testing",
-                "credits": 4
-              },
-              {
-                "code": "CS4239",
-                "name": "Software Security",
-                "credits": 4
-              }
-            ]
-          }
-        ]
-      },
-      {
         "id": "cs-industry-experience",
         "name": "Industry Experience",
         "description": "Choose 12 units of industry experience",
-        "isCompulsory": false,
-        "minCount": 1,
-        "maxCount": 2,
+        "selectionType": "oneOf",
         "subgroups": [
           {
             "id": "cs-industry-6mth",
@@ -845,7 +403,437 @@
           }
         ]
       }
-    ]
+    ],
+    "specialisations": {
+      "minCount": 1,
+      "maxCount": 3,
+      "options": [
+        {
+          "id": "cs-focus-algoAndTheory",
+          "name": "Algorithms & Theory (Primaries)",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS3230",
+              "name": "Design and Analysis of Algorithms",
+              "credits": 4
+            },
+            {
+              "code": "CS3231",
+              "name": "Theory of Computation",
+              "credits": 4
+            },
+            {
+              "code": "CS3236",
+              "name": "Introduction to Information Theory",
+              "credits": 4
+            },
+            {
+              "code": "CS4231",
+              "name": "Parallel and Distributed Algorithms",
+              "credits": 4
+            },
+            {
+              "code": "CS4234",
+              "name": "Optimisation Algorithms",
+              "credits": 4
+            },
+            {
+              "code": "CS4330",
+              "name": "Combinatorial Methods in Bioinformatics",
+              "credits": 4
+            },
+            {
+              "code": "CS4430",
+              "name": "Computational Complexity",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-ai",
+          "name": "Artificial Intelligence (Primaries)",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2109S",
+              "name": "Introduction to AI and Machine Learning",
+              "credits": 4
+            },
+            {
+              "code": "CS3243",
+              "name": "Introduction to Artificial Intelligence",
+              "credits": 4
+            },
+            {
+              "code": "CS3244",
+              "name": "Machine Learning",
+              "credits": 4
+            },
+            {
+              "code": "CS3263",
+              "name": "Foundations of Artificial Intelligence",
+              "credits": 4
+            },
+            {
+              "code": "CS3264",
+              "name": "Foundations of Machine Learning",
+              "credits": 4
+            },
+            {
+              "code": "CS3268",
+              "name": "Responsible AI: From Algorithms to Impact",
+              "credits": 4
+            },
+            {
+              "code": "CS4243",
+              "name": "Computer Vision and Pattern Recognition",
+              "credits": 4
+            },
+            {
+              "code": "CS4244",
+              "name": "Knowledge Representation and Reasoning",
+              "credits": 4
+            },
+            {
+              "code": "CS4246",
+              "name": "AI Planning and Decision Making",
+              "credits": 4
+            },
+            {
+              "code": "CS4248",
+              "name": "Natural Language Processing",
+              "credits": 4
+            },
+            {
+              "code": "CS4262",
+              "name": "Machine Learning Systems",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-compGames",
+          "name": "Computer Graphics and Games (Primaries)",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS3241",
+              "name": "Computer Graphics",
+              "credits": 4
+            },
+            {
+              "code": "CS3242",
+              "name": "3D Modelling and Animation",
+              "credits": 4
+            },
+            {
+              "code": "CS3247",
+              "name": "Game Development",
+              "credits": 4
+            },
+            {
+              "code": "CS4247",
+              "name": "Graphics Rendering Techniques",
+              "credits": 4
+            },
+            {
+              "code": "CS4350",
+              "name": "Game Development Project",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-compSec",
+          "name": "Computer Security (Primaries)",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2107",
+              "name": "Introduction to Information Security",
+              "credits": 4
+            },
+            {
+              "code": "CS3235",
+              "name": "Computer Security",
+              "credits": 4
+            },
+            {
+              "code": "CS4236",
+              "name": "Cryptography Theory and Practice",
+              "credits": 4
+            },
+            {
+              "code": "CS4230",
+              "name": "Foundations of Modern Cryptography",
+              "credits": 4
+            },
+            {
+              "code": "CS4238",
+              "name": "Computer Security Practice",
+              "credits": 4
+            },
+            {
+              "code": "CS4239",
+              "name": "Software Security",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-database",
+          "name": "Database Systems (Primaries)",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2102",
+              "name": "Database Systems",
+              "credits": 4
+            },
+            {
+              "code": "CS3223",
+              "name": "Database Systems Implementation",
+              "credits": 4
+            },
+            {
+              "code": "CS4221",
+              "name": "Database Applications Design and Tuning",
+              "credits": 4
+            },
+            {
+              "code": "CS4224",
+              "name": "Distributed Databases",
+              "credits": 4
+            },
+            {
+              "code": "CS4225",
+              "name": "Big Data Systems for Data Science",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-humanComp",
+          "name": "Human-Computer Interaction (Primaries)",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2111",
+              "name": "Human-centred Computing",
+              "credits": 4
+            },
+            {
+              "code": "CS3240",
+              "name": "Interaction Design",
+              "credits": 4
+            },
+            {
+              "code": "CS3249",
+              "name": "Conversational User Interface",
+              "credits": 4
+            },
+            {
+              "code": "CS4249",
+              "name": "Quantitative Methods of Human-Computer Interaction",
+              "credits": 4
+            },
+            {
+              "code": "CS4353",
+              "name": "Interactive Systems Development Project",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-multimedia",
+          "name": "Multimedia Information Retrieval (Primaries)",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2108",
+              "name": "Introduction to Media Computing",
+              "credits": 4
+            },
+            {
+              "code": "CS3245",
+              "name": "Information Retrieval",
+              "credits": 4
+            },
+            {
+              "code": "CS4242",
+              "name": "Social Media Computing",
+              "credits": 4
+            },
+            {
+              "code": "CS4248",
+              "name": "Natural Language Processing",
+              "credits": 4
+            },
+            {
+              "code": "CS4347",
+              "name": "Sound and Music Computing",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-networking",
+          "name": "Networking and Distributed Systems (Primaries)",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2105",
+              "name": "Introduction to Computer Networks",
+              "credits": 4
+            },
+            {
+              "code": "CS3103",
+              "name": "Computer Networks Practice",
+              "credits": 4
+            },
+            {
+              "code": "CS4222",
+              "name": "Wireless Networking",
+              "credits": 4
+            },
+            {
+              "code": "CS4226",
+              "name": "Internet Architecture",
+              "credits": 4
+            },
+            {
+              "code": "CS4231",
+              "name": "Parallel and Distributed Algorithms",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-parallel",
+          "name": "Parallel Computing (Primaries)",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS3210",
+              "name": "Parallel Computing",
+              "credits": 4
+            },
+            {
+              "code": "CS3211",
+              "name": "Parallel and Concurrent Programming",
+              "credits": 4
+            },
+            {
+              "code": "CS4231",
+              "name": "Parallel and Distributed Algorithms",
+              "credits": 4
+            },
+            {
+              "code": "CS4223",
+              "name": "Multi-core Architecture",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-progLang",
+          "name": "Programming Languages (Primaries)",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2104",
+              "name": "Programming Language Concepts",
+              "credits": 4
+            },
+            {
+              "code": "CS3211",
+              "name": "Parallel and Concurrent Programming",
+              "credits": 4
+            },
+            {
+              "code": "CS4212",
+              "name": "Compiler Design",
+              "credits": 4
+            },
+            {
+              "code": "CS4215",
+              "name": "Programming Language Implementation",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-swe",
+          "name": "Software Engineering (Primaries)",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2103/T",
+              "name": "Software Engineering",
+              "credits": 4
+            },
+            {
+              "code": "CS3213",
+              "name": "Foundations of Software Engineering",
+              "credits": 4
+            },
+            {
+              "code": "CS3217",
+              "name": "Software Engineering on Modern Application Platforms",
+              "credits": 4
+            },
+            {
+              "code": "CS3219",
+              "name": "Software Engineering Principles and Patterns",
+              "credits": 4
+            },
+            {
+              "code": "CS3282",
+              "name": "Thematic Systems Project II",
+              "credits": 4
+            },
+            {
+              "code": "CS4211",
+              "name": "Formal Methods for Software Engineering",
+              "credits": 4
+            },
+            {
+              "code": "CS4218",
+              "name": "Software Testing",
+              "credits": 4
+            },
+            {
+              "code": "CS4239",
+              "name": "Software Security",
+              "credits": 4
+            }
+          ]
+        }
+      ]
+    }
   },
   "bza": {
     "majorCode": "bza",
@@ -855,9 +843,7 @@
       {
         "id": "bza-common-curriculum",
         "name": "Common Curriculum",
-        "isCompulsory": true,
-        "minCount": 3,
-        "maxCount": 3,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "bza-ethics",
@@ -1098,9 +1084,7 @@
       {
         "id": "bza-foundation",
         "name": "Programme Foundation",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "bza-foundation-mods",
@@ -1161,9 +1145,7 @@
       {
         "id": "bza-math",
         "name": "Mathematics & Sciences",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "bza-math-mods",
@@ -1195,9 +1177,7 @@
         "id": "bza-electives",
         "name": "Programme Electives",
         "description": "Complete 5 courses (at least 3 at level 4000, at least 3 BT-coded)",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 3,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "bza-elec-bizApp",
@@ -1409,199 +1389,10 @@
         ]
       },
       {
-        "id": "bza-specialisations",
-        "name": "Specialisations",
-        "description": "Complete any 5 courses in a chosen specialisation",
-        "isCompulsory": false,
-        "minCount": 0,
-        "maxCount": 1,
-        "subgroups": [
-          {
-            "id": "bza-spec-finAnalytics",
-            "name": "Financial Analytics",
-            "isCompulsory": false,
-            "minCount": 0,
-            "maxCount": 5,
-            "mods": [
-              {
-                "code": "BT3102",
-                "name": "Computational Methods for Business Applications",
-                "credits": 4
-              },
-              {
-                "code": "BT4012",
-                "name": "Fraud Analytics",
-                "credits": 4
-              },
-              {
-                "code": "BT4013",
-                "name": "Analytics for Capital Market Trading and Investment",
-                "credits": 4
-              },
-              {
-                "code": "BT4016",
-                "name": "Risk Analytics for Financial Services",
-                "credits": 4
-              },
-              {
-                "code": "BT4221",
-                "name": "Advanced Analytics with Big Data Technologies",
-                "credits": 4
-              },
-              {
-                "code": "IS4226",
-                "name": "Systematic Trading Strategies and Systems",
-                "credits": 4
-              },
-              {
-                "code": "IS4228",
-                "name": "Information Technologies in Financial Services",
-                "credits": 4
-              },
-              {
-                "code": "IS4234",
-                "name": "Governance, Regulation, and Compliance Technology",
-                "credits": 4
-              },
-              {
-                "code": "IS4302",
-                "name": "Blockchain and Distributed Ledger Technologies",
-                "credits": 4
-              },
-              {
-                "code": "IS4303",
-                "name": "IT-mediated Financial Solutions and Platforms",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "bza-spec-mlAnalytics",
-            "name": "Machine Learning-based Analytics",
-            "isCompulsory": false,
-            "minCount": 0,
-            "maxCount": 5,
-            "mods": [
-              {
-                "code": "BT3017",
-                "name": "Feature Engineering for Machine Learning",
-                "credits": 4
-              },
-              {
-                "code": "BT4012",
-                "name": "Fraud Analytics",
-                "credits": 4
-              },
-              {
-                "code": "BT4014",
-                "name": "Analytics Driven Design of Adaptive Systems",
-                "credits": 4
-              },
-              {
-                "code": "BT4221",
-                "name": "Advanced Analytics with Big Data Technologies",
-                "credits": 4
-              },
-              {
-                "code": "BT4222",
-                "name": "Mining Web Data for Business Insights",
-                "credits": 4
-              },
-              {
-                "code": "BT4240",
-                "name": "Machine Learning for Predictive Data Analytics",
-                "credits": 4
-              },
-              {
-                "code": "BT4241",
-                "name": "Causal Impact Analytics for Business Applications",
-                "credits": 4
-              },
-              {
-                "code": "BT4301",
-                "name": "Business Analytics Solutions Development and Deployment",
-                "credits": 4
-              },
-              {
-                "code": "CS3243",
-                "name": "Introduction to Artificial Intelligence",
-                "credits": 4
-              },
-              {
-                "code": "CS4248",
-                "name": "Natural Language Processing",
-                "credits": 4
-              },
-              {
-                "code": "IS4246",
-                "name": "Smart Systems and AI Governance",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "bza-spec-marketAnalytics",
-            "name": "Marketing Analytics",
-            "isCompulsory": false,
-            "minCount": 0,
-            "maxCount": 5,
-            "mods": [
-              {
-                "code": "BT3017",
-                "name": "Feature Engineering for Machine Learning",
-                "credits": 4
-              },
-              {
-                "code": "BT4014",
-                "name": "Analytics Driven Design of Adaptive Systems",
-                "credits": 4
-              },
-              {
-                "code": "BT4015",
-                "name": "Geospatial Analytics",
-                "credits": 4
-              },
-              {
-                "code": "BT4211",
-                "name": "Data-Driven Marketing",
-                "credits": 4
-              },
-              {
-                "code": "BT4212",
-                "name": "Search Engine Optimization and Analytics",
-                "credits": 4
-              },
-              {
-                "code": "BT4222",
-                "name": "Mining Web Data for Business Insights",
-                "credits": 4
-              },
-              {
-                "code": "IS3150",
-                "name": "Digital Media Marketing",
-                "credits": 4
-              },
-              {
-                "code": "IS4241",
-                "name": "Social Media Network Analysis",
-                "credits": 4
-              },
-              {
-                "code": "IS4262",
-                "name": "Digital Product Management",
-                "credits": 4
-              }
-            ]
-          }
-        ]
-      },
-      {
         "id": "bza-industry-experience",
         "name": "Industry Experience",
         "description": "Choose 12 units of industry experience",
-        "isCompulsory": false,
-        "minCount": 1,
-        "maxCount": 2,
+        "selectionType": "oneOf",
         "subgroups": [
           {
             "id": "bza-industry-6mth",
@@ -1677,7 +1468,190 @@
           }
         ]
       }
-    ]
+    ],
+    "specialisations": {
+      "minCount": 0,
+      "maxCount": 1,
+      "options": [
+        {
+          "id": "bza-spec-finAnalytics",
+          "name": "Financial Analytics",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "BT3102",
+              "name": "Computational Methods for Business Applications",
+              "credits": 4
+            },
+            {
+              "code": "BT4012",
+              "name": "Fraud Analytics",
+              "credits": 4
+            },
+            {
+              "code": "BT4013",
+              "name": "Analytics for Capital Market Trading and Investment",
+              "credits": 4
+            },
+            {
+              "code": "BT4016",
+              "name": "Risk Analytics for Financial Services",
+              "credits": 4
+            },
+            {
+              "code": "BT4221",
+              "name": "Advanced Analytics with Big Data Technologies",
+              "credits": 4
+            },
+            {
+              "code": "IS4226",
+              "name": "Systematic Trading Strategies and Systems",
+              "credits": 4
+            },
+            {
+              "code": "IS4228",
+              "name": "Information Technologies in Financial Services",
+              "credits": 4
+            },
+            {
+              "code": "IS4234",
+              "name": "Governance, Regulation, and Compliance Technology",
+              "credits": 4
+            },
+            {
+              "code": "IS4302",
+              "name": "Blockchain and Distributed Ledger Technologies",
+              "credits": 4
+            },
+            {
+              "code": "IS4303",
+              "name": "IT-mediated Financial Solutions and Platforms",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "bza-spec-mlAnalytics",
+          "name": "Machine Learning-based Analytics",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "BT3017",
+              "name": "Feature Engineering for Machine Learning",
+              "credits": 4
+            },
+            {
+              "code": "BT4012",
+              "name": "Fraud Analytics",
+              "credits": 4
+            },
+            {
+              "code": "BT4014",
+              "name": "Analytics Driven Design of Adaptive Systems",
+              "credits": 4
+            },
+            {
+              "code": "BT4221",
+              "name": "Advanced Analytics with Big Data Technologies",
+              "credits": 4
+            },
+            {
+              "code": "BT4222",
+              "name": "Mining Web Data for Business Insights",
+              "credits": 4
+            },
+            {
+              "code": "BT4240",
+              "name": "Machine Learning for Predictive Data Analytics",
+              "credits": 4
+            },
+            {
+              "code": "BT4241",
+              "name": "Causal Impact Analytics for Business Applications",
+              "credits": 4
+            },
+            {
+              "code": "BT4301",
+              "name": "Business Analytics Solutions Development and Deployment",
+              "credits": 4
+            },
+            {
+              "code": "CS3243",
+              "name": "Introduction to Artificial Intelligence",
+              "credits": 4
+            },
+            {
+              "code": "CS4248",
+              "name": "Natural Language Processing",
+              "credits": 4
+            },
+            {
+              "code": "IS4246",
+              "name": "Smart Systems and AI Governance",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "bza-spec-marketAnalytics",
+          "name": "Marketing Analytics",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "BT3017",
+              "name": "Feature Engineering for Machine Learning",
+              "credits": 4
+            },
+            {
+              "code": "BT4014",
+              "name": "Analytics Driven Design of Adaptive Systems",
+              "credits": 4
+            },
+            {
+              "code": "BT4015",
+              "name": "Geospatial Analytics",
+              "credits": 4
+            },
+            {
+              "code": "BT4211",
+              "name": "Data-Driven Marketing",
+              "credits": 4
+            },
+            {
+              "code": "BT4212",
+              "name": "Search Engine Optimization and Analytics",
+              "credits": 4
+            },
+            {
+              "code": "BT4222",
+              "name": "Mining Web Data for Business Insights",
+              "credits": 4
+            },
+            {
+              "code": "IS3150",
+              "name": "Digital Media Marketing",
+              "credits": 4
+            },
+            {
+              "code": "IS4241",
+              "name": "Social Media Network Analysis",
+              "credits": 4
+            },
+            {
+              "code": "IS4262",
+              "name": "Digital Product Management",
+              "credits": 4
+            }
+          ]
+        }
+      ]
+    }
   },
   "bais": {
     "majorCode": "bais",
@@ -1687,9 +1661,7 @@
       {
         "id": "bais-common-curriculum",
         "name": "Common Curriculum",
-        "isCompulsory": true,
-        "minCount": 3,
-        "maxCount": 3,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "bais-ethics",
@@ -1930,9 +1902,7 @@
       {
         "id": "bais-foundation",
         "name": "Programme Foundation",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "bais-foundation-mods",
@@ -1993,9 +1963,7 @@
       {
         "id": "bais-math",
         "name": "Mathematics & Sciences",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "bais-math-mods",
@@ -2027,9 +1995,7 @@
         "id": "bais-electives",
         "name": "Programme Electives",
         "description": "Complete 5 courses (at least 3 at level 4000)",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 6,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "bais-elec-digitalBiz",
@@ -2283,169 +2249,10 @@
         ]
       },
       {
-        "id": "bais-specialisations",
-        "name": "Specialisations",
-        "description": "Complete any 5 courses in a chosen specialisation",
-        "isCompulsory": false,
-        "minCount": 0,
-        "maxCount": 1,
-        "subgroups": [
-          {
-            "id": "bais-spec-aiGovAndMgt",
-            "name": "Artificial Intelligence (AI) Governance and Management",
-            "isCompulsory": false,
-            "minCount": 0,
-            "maxCount": 5,
-            "mods": [
-              {
-                "code": "IS4233",
-                "name": "Legal Aspects of Information Technology",
-                "credits": 4
-              },
-              {
-                "code": "IS4234",
-                "name": "Governance, Regulation, and Compliance Technology",
-                "credits": 4
-              },
-              {
-                "code": "IS4236",
-                "name": "Cloud Services and Infrastructure Management",
-                "credits": 4
-              },
-              {
-                "code": "IS4238",
-                "name": "Strategic Cybersecurity",
-                "credits": 4
-              },
-              {
-                "code": "IS4243",
-                "name": "Digital Transformation Consulting",
-                "credits": 4
-              },
-              {
-                "code": "IS4246",
-                "name": "Smart Systems and AI Governance",
-                "credits": 4
-              },
-              {
-                "code": "IS4400",
-                "name": "Human-AI Interaction",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "bais-spec-digiProdAndPlatformMgt",
-            "name": "Digital Product and Platform Management",
-            "isCompulsory": false,
-            "minCount": 0,
-            "maxCount": 5,
-            "mods": [
-              {
-                "code": "IS3150",
-                "name": "Digital Media Marketing",
-                "credits": 4
-              },
-              {
-                "code": "IS3240",
-                "name": "Digital Platform Strategy and Architecture",
-                "credits": 4
-              },
-              {
-                "code": "IS4233",
-                "name": "Legal Aspects of Information Technology",
-                "credits": 4
-              },
-              {
-                "code": "IS4236",
-                "name": "Cloud Services and Infrastructure Management",
-                "credits": 4
-              },
-              {
-                "code": "IS4241",
-                "name": "Social Media Network Analysis",
-                "credits": 4
-              },
-              {
-                "code": "IS4243",
-                "name": "Digital Transformation Consulting",
-                "credits": 4
-              },
-              {
-                "code": "IS4250",
-                "name": "IT-enabled Healthcare Solutioning",
-                "credits": 4
-              },
-              {
-                "code": "IS4261",
-                "name": "Designing AI-driven Business Innovations",
-                "credits": 4
-              },
-              {
-                "code": "IS4262",
-                "name": "Digital Product Management",
-                "credits": 4
-              }
-            ]
-          },
-          {
-            "id": "bais-spec-finTech",
-            "name": "Financial Technology",
-            "isCompulsory": false,
-            "minCount": 0,
-            "maxCount": 5,
-            "mods": [
-              {
-                "code": "BT4014",
-                "name": "Analytics Driven Design of Adaptive Systems",
-                "credits": 4
-              },
-              {
-                "code": "IS3107",
-                "name": "Data Engineering",
-                "credits": 4
-              },
-              {
-                "code": "IS4226",
-                "name": "Systematic Trading Strategies and Systems",
-                "credits": 4
-              },
-              {
-                "code": "IS4228",
-                "name": "Information Technologies in Financial Services",
-                "credits": 4
-              },
-              {
-                "code": "IS4234",
-                "name": "Governance, Regulation, and Compliance Technology",
-                "credits": 4
-              },
-              {
-                "code": "IS4246",
-                "name": "Smart Systems and AI Governance",
-                "credits": 4
-              },
-              {
-                "code": "IS4302",
-                "name": "Blockchain and Distributed Ledger Technologies",
-                "credits": 4
-              },
-              {
-                "code": "IS4303",
-                "name": "IT-Mediated Financial Solutions and Platforms",
-                "credits": 4
-              }
-            ]
-          }
-        ]
-      },
-      {
         "id": "bais-industry-experience",
         "name": "Industry Experience",
         "description": "Choose 12 units of industry experience",
-        "isCompulsory": false,
-        "minCount": 1,
-        "maxCount": 2,
+        "selectionType": "oneOf",
         "subgroups": [
           {
             "id": "bais-industry-6mth",
@@ -2526,7 +2333,160 @@
           }
         ]
       }
-    ]
+    ],
+    "specialisations": {
+      "minCount": 0,
+      "maxCount": 1,
+      "options": [
+        {
+          "id": "bais-spec-aiGovAndMgt",
+          "name": "Artificial Intelligence (AI) Governance and Management",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "IS4233",
+              "name": "Legal Aspects of Information Technology",
+              "credits": 4
+            },
+            {
+              "code": "IS4234",
+              "name": "Governance, Regulation, and Compliance Technology",
+              "credits": 4
+            },
+            {
+              "code": "IS4236",
+              "name": "Cloud Services and Infrastructure Management",
+              "credits": 4
+            },
+            {
+              "code": "IS4238",
+              "name": "Strategic Cybersecurity",
+              "credits": 4
+            },
+            {
+              "code": "IS4243",
+              "name": "Digital Transformation Consulting",
+              "credits": 4
+            },
+            {
+              "code": "IS4246",
+              "name": "Smart Systems and AI Governance",
+              "credits": 4
+            },
+            {
+              "code": "IS4400",
+              "name": "Human-AI Interaction",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "bais-spec-digiProdAndPlatformMgt",
+          "name": "Digital Product and Platform Management",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "IS3150",
+              "name": "Digital Media Marketing",
+              "credits": 4
+            },
+            {
+              "code": "IS3240",
+              "name": "Digital Platform Strategy and Architecture",
+              "credits": 4
+            },
+            {
+              "code": "IS4233",
+              "name": "Legal Aspects of Information Technology",
+              "credits": 4
+            },
+            {
+              "code": "IS4236",
+              "name": "Cloud Services and Infrastructure Management",
+              "credits": 4
+            },
+            {
+              "code": "IS4241",
+              "name": "Social Media Network Analysis",
+              "credits": 4
+            },
+            {
+              "code": "IS4243",
+              "name": "Digital Transformation Consulting",
+              "credits": 4
+            },
+            {
+              "code": "IS4250",
+              "name": "IT-enabled Healthcare Solutioning",
+              "credits": 4
+            },
+            {
+              "code": "IS4261",
+              "name": "Designing AI-driven Business Innovations",
+              "credits": 4
+            },
+            {
+              "code": "IS4262",
+              "name": "Digital Product Management",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "bais-spec-finTech",
+          "name": "Financial Technology",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "BT4014",
+              "name": "Analytics Driven Design of Adaptive Systems",
+              "credits": 4
+            },
+            {
+              "code": "IS3107",
+              "name": "Data Engineering",
+              "credits": 4
+            },
+            {
+              "code": "IS4226",
+              "name": "Systematic Trading Strategies and Systems",
+              "credits": 4
+            },
+            {
+              "code": "IS4228",
+              "name": "Information Technologies in Financial Services",
+              "credits": 4
+            },
+            {
+              "code": "IS4234",
+              "name": "Governance, Regulation, and Compliance Technology",
+              "credits": 4
+            },
+            {
+              "code": "IS4246",
+              "name": "Smart Systems and AI Governance",
+              "credits": 4
+            },
+            {
+              "code": "IS4302",
+              "name": "Blockchain and Distributed Ledger Technologies",
+              "credits": 4
+            },
+            {
+              "code": "IS4303",
+              "name": "IT-Mediated Financial Solutions and Platforms",
+              "credits": 4
+            }
+          ]
+        }
+      ]
+    }
   },
   "ai": {
     "majorCode": "ai",
@@ -2536,9 +2496,7 @@
       {
         "id": "ai-common-curriculum",
         "name": "Common Curriculum",
-        "isCompulsory": true,
-        "minCount": 3,
-        "maxCount": 3,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "ai-ethics",
@@ -2779,9 +2737,7 @@
       {
         "id": "ai-foundation",
         "name": "AI Foundation",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "ai-foundation-mods",
@@ -2852,9 +2808,7 @@
       {
         "id": "ai-math",
         "name": "Mathematics & Sciences",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "ai-math-mods",
@@ -2895,9 +2849,7 @@
       {
         "id": "ai-technical-electives",
         "name": "Technical Electives",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "ai-technical-electives-mods",
@@ -2964,9 +2916,7 @@
         "id": "ai-industry-experience",
         "name": "Industry Experience",
         "description": "Choose 12 units of industry experience",
-        "isCompulsory": false,
-        "minCount": 1,
-        "maxCount": 2,
+        "selectionType": "oneOf",
         "subgroups": [
           {
             "id": "ai-industry-6mth",
@@ -3038,9 +2988,7 @@
       {
         "id": "is-common-curriculum",
         "name": "Common Curriculum",
-        "isCompulsory": true,
-        "minCount": 3,
-        "maxCount": 3,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "is-ethics",
@@ -3281,9 +3229,7 @@
       {
         "id": "is-foundation",
         "name": "Computer Science Foundation",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "is-foundation-mods",
@@ -3339,9 +3285,7 @@
       {
         "id": "is-math",
         "name": "Mathematics & Sciences",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "is-math-mods",
@@ -3372,9 +3316,7 @@
       {
         "id": "is-major-reqs",
         "name": "Information Security Requirements",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "is-major-reqs-mods",
@@ -3420,9 +3362,7 @@
       {
         "id": "is-technical-electives",
         "name": "Information Security Electives",
-        "isCompulsory": true,
-        "minCount": 1,
-        "maxCount": 1,
+        "selectionType": "all",
         "subgroups": [
           {
             "id": "is-technical-electives-mods",
@@ -3539,9 +3479,7 @@
         "id": "is-industry-experience",
         "name": "Industry Experience",
         "description": "Choose 12 units of industry experience",
-        "isCompulsory": false,
-        "minCount": 1,
-        "maxCount": 2,
+        "selectionType": "oneOf",
         "subgroups": [
           {
             "id": "is-industry-6mth",

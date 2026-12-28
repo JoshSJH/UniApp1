@@ -1,4 +1,5 @@
 import type {
+    MajorSpecialisationsConfig,
     RequirementGroup,
     RequirementOptionNode,
 } from "../../types/AcademicRequirement";
@@ -12,4 +13,5 @@ export interface GetMajorRequirementsResponse {
     majorName: string;
     facultyCode: string;
     requirements: RequirementGroup[];
+    specialisations?: MajorSpecialisationsConfig;
 }

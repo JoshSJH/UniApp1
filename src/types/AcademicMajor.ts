@@ -1,6 +1,7 @@
 export interface AcademicMajor {
     name: string;
     code: string;
+    specIds: string[];
 }
 
 export function areMajorsEqual(m1: AcademicMajor, m2: AcademicMajor): boolean {

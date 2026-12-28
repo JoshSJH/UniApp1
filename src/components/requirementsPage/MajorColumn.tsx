@@ -28,7 +28,8 @@ export function MajorColumn() {
     const handleAddMajor = (majorOption: RequirementOptionNode) => {
         const major: AcademicMajor = {
             name: majorOption.name,
-            code: majorOption.code
+            code: majorOption.code,
+            specIds: []
         }
         majorHook.addMajor(major);
     }

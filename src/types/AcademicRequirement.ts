@@ -31,8 +31,15 @@ export interface RequirementGroup {
     id: string;
     name: string;
     description?: string;
-    isCompulsory: boolean;
+    selectionType: "all" | "oneOf";
+    subgroups: RequirementSubgroup[];
+}
+
+/**
+ * Major-only specialisation / focus area options.
+ */
+export interface MajorSpecialisationsConfig {
     minCount: number;
     maxCount: number;
-    subgroups: RequirementSubgroup[];
+    options: RequirementSubgroup[];
 }
