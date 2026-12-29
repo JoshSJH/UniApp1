@@ -3,19 +3,10 @@ import { Card, CloseButton } from '@chakra-ui/react';
 
 import { getMajorRequirements } from '../../api/getMajors';
 import { useAcademicPlanContext } from '../../context/academicPlanContext/AcademicPlanContext';
-import { ModSelectorsByRequirements } from './ModSelectorsByRequirements';
+import { RequirementGroupAccordion } from './RequirementGroupAccordion';
 import { AcademicMajor } from '../../types/AcademicMajor';
-import { AcademicModule } from '../../types/AcademicModule';
 import { MajorSpecialisationsConfig, RequirementGroup } from '../../types/AcademicRequirement';
-
-function getCompulsoryMods(groups: RequirementGroup[]): AcademicModule[] {
-    return groups.flatMap(group => {
-        if (group.selectionType === "oneOf") return [];
-        return group.subgroups.flatMap(subgroup =>
-            subgroup.isCompulsory ? subgroup.mods : []
-        );
-    });
-}
+import { getCompulsoryMods } from '../../util/getCompulsoryMods';
 
 export function MajorCard({ major }: { major: AcademicMajor }) {
     const { majorHook, selectedModsHook } = useAcademicPlanContext();
@@ -62,7 +53,7 @@ export function MajorCard({ major }: { major: AcademicMajor }) {
                 <Card.Body>
                     { 
                         majorSpecialisations 
-                            ? <ModSelectorsByRequirements 
+                            ? <RequirementGroupAccordion 
                                 requirements={majorRequirements} 
                                 specialisations={majorSpecialisations}
                                 specialisationHook={{
@@ -71,7 +62,7 @@ export function MajorCard({ major }: { major: AcademicMajor }) {
                                     removeSpec: (specId) => majorHook.removeSpecFromMajor(major, specId)
                                 }}
                             />
-                            : <ModSelectorsByRequirements requirements={majorRequirements}/>
+                            : <RequirementGroupAccordion requirements={majorRequirements}/>
                     }
                 </Card.Body>
             </Card.Root>

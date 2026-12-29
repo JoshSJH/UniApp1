@@ -1,4 +1,4 @@
-import type { ModuleDto } from "../api/schemas/majorSchemas";
+import type { ModuleDto } from "../api/schemas/requirementSchemas";
 import { SemesterCode } from "./AcademicSemester";
 
 export interface AcademicModule {

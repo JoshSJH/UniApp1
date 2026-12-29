@@ -1,7 +1,7 @@
 {
   "cs": {
-    "majorCode": "cs",
-    "majorName": "Computer Science",
+    "code": "cs",
+    "name": "Computer Science",
     "facultyCode": "soc",
     "requirements": [
       {
@@ -836,8 +836,8 @@
     }
   },
   "bza": {
-    "majorCode": "bza",
-    "majorName": "Business Analytics",
+    "code": "bza",
+    "name": "Business Analytics",
     "facultyCode": "soc",
     "requirements": [
       {
@@ -1386,7 +1386,8 @@
               }
             ]
           }
-        ]
+        ],
+        "maxTotalCount": 5
       },
       {
         "id": "bza-industry-experience",
@@ -1654,8 +1655,8 @@
     }
   },
   "bais": {
-    "majorCode": "bais",
-    "majorName": "Business Artificial Intelligence Systems",
+    "code": "bais",
+    "name": "Business Artificial Intelligence Systems",
     "facultyCode": "soc",
     "requirements": [
       {
@@ -2246,7 +2247,8 @@
               }
             ]
           }
-        ]
+        ],
+        "maxTotalCount": 5
       },
       {
         "id": "bais-industry-experience",
@@ -2489,8 +2491,8 @@
     }
   },
   "ai": {
-    "majorCode": "ai",
-    "majorName": "Artificial Intelligence",
+    "code": "ai",
+    "name": "Artificial Intelligence",
     "facultyCode": "soc",
     "requirements": [
       {
@@ -2981,8 +2983,8 @@
     ]
   },
   "is": {
-    "majorCode": "is",
-    "majorName": "Information Security",
+    "code": "is",
+    "name": "Information Security",
     "facultyCode": "soc",
     "requirements": [
       {

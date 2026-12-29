@@ -1,5 +1,3 @@
-import type { RequirementOptionNode } from "../../types/AcademicRequirement";
-
 /** Raw module shape returned by the API / JSON */
 export interface ModuleDto {
     code: string;
@@ -23,7 +21,8 @@ export interface RequirementGroupDto {
     id: string;
     name: string;
     description?: string;
-    selectionType: "all" | "oneOf";
+    selectionType: "all" | "oneOf" | "some";
+    maxTotalCount?: number;
     subgroups: RequirementSubgroupDto[];
 }
 
@@ -34,14 +33,11 @@ export interface MajorSpecialisationsDto {
     options: RequirementSubgroupDto[];
 }
 
-/** Response payload for GET /api/majors */
-export type GetMajorsListResponse = RequirementOptionNode[];
-
-/** Response payload for GET /api/majors/:majorCode/requirements */
-export interface GetMajorRequirementsResponse {
-    majorCode: string;
-    majorName: string;
-    facultyCode: string;
+/** Unified response payload for requirements configs (majors, minors, residences) */
+export interface GetRequirementsConfigResponse {
+    code: string;
+    name: string;
+    facultyCode?: string;
     requirements: RequirementGroupDto[];
     specialisations?: MajorSpecialisationsDto;
 }

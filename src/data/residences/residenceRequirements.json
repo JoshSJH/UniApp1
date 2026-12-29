@@ -1,0 +1,593 @@
+{
+  "rvrc": {
+    "code": "rvrc",
+    "name": "Ridge View Residential College",
+    "requirements": [
+      {
+        "id": "rvrc-pillars",
+        "name": "RVRC Programme Requirements",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "rvrc-cultures",
+            "name": "Cultures and Connections (RVRC)",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "RVC1000",
+                "name": "How in The World Do We Get Along?",
+                "credits": 4
+              },
+              {
+                "code": "RVC1001",
+                "name": "The Rocky Road to SDGs",
+                "credits": 4
+              },
+              {
+                "code": "RVC2000",
+                "name": "Culture and Sustainability in Southeast Asia",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "rvrc-critique",
+            "name": "Critique and Expression (RVRC)",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "RVX1000",
+                "name": "Citizen Speak: Persuasion and Polarization in Society",
+                "credits": 4
+              },
+              {
+                "code": "RVX1001",
+                "name": "Science Fiction and Society",
+                "credits": 4
+              },
+              {
+                "code": "RVX1002",
+                "name": "What Do You Mean? Meaning and Communication in Intercultural Contexts",
+                "credits": 4
+              },
+              {
+                "code": "RVX1003",
+                "name": "Print to Screen: Analysing Film Adaptation",
+                "credits": 4
+              },
+              {
+                "code": "RVX1004",
+                "name": "Cultural Expressions of Science, Technology and Warfare",
+                "credits": 4
+              },
+              {
+                "code": "RVX1005",
+                "name": "Intersectionality, Identity and Inequality in Asia",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "rvrc-sg",
+            "name": "Singapore Studies (RVRC)",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "RVSS1000",
+                "name": "Exploring Sense of Place",
+                "credits": 4
+              },
+              {
+                "code": "RVSS1001",
+                "name": "Imagining Wakanda: Cities for Work, Life, And Play",
+                "credits": 4
+              },
+              {
+                "code": "RVSS1002",
+                "name": "Feeding the Belly of a Nation",
+                "credits": 4
+              },
+              {
+                "code": "RVSS1003",
+                "name": "Communicating the Value of Singapore’s Natural Heritage",
+                "credits": 4
+              },
+              {
+                "code": "RVSS1004",
+                "name": "Uniquely Singapore: Regardless of Race",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "rvrc-community",
+            "name": "Communities and Engagement (RVRC)",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "RVN2000",
+                "name": "Engaging Communities in Sustainability",
+                "credits": 4
+              },
+              {
+                "code": "RVN2001",
+                "name": "The Great Extinction: Wildlife Matters",
+                "credits": 4
+              },
+              {
+                "code": "RVN2002",
+                "name": "Wild Asia: Conservation Matters",
+                "credits": 4
+              },
+              {
+                "code": "RVN2003",
+                "name": "Understanding Disability and Fostering Inclusivity",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "acacia": {
+    "code": "acacia",
+    "name": "Acacia College",
+    "requirements": [
+      {
+        "id": "acacia-pillars",
+        "name": "Acacia College Requirements",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "acacia-digi",
+            "name": "Digital Literacy (Acacia)",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "UTC2851",
+                "name": "Problem Solving for Computing and AI",
+                "credits": 4
+              },
+              {
+                "code": "UTC2852",
+                "name": "Computational Thinking with AI",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "nusc": {
+    "code": "nusc",
+    "name": "NUS College",
+    "requirements": [
+      {
+        "id": "nusc-foundation",
+        "name": "NUSC Core Courses",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "nusc-ntw",
+            "name": "Thinking With Writing",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "NTW2006",
+                "name": "Human Trafficking and Labour Migration",
+                "credits": 4
+              },
+              {
+                "code": "NTW2008",
+                "name": "Power, Place and Pleasure",
+                "credits": 4
+              },
+              {
+                "code": "NTW2010",
+                "name": "Sites of Tourism",
+                "credits": 4
+              },
+              {
+                "code": "NTW2018",
+                "name": "Danger and Security",
+                "credits": 4
+              },
+              {
+                "code": "NTW2029",
+                "name": "Evolutionary Psychology and Art",
+                "credits": 4
+              },
+              {
+                "code": "NTW2032",
+                "name": "Identity, Death and Immortality",
+                "credits": 4
+              },
+              {
+                "code": "NTW2034",
+                "name": "Wild and Simple: Living and Thinking Sustainably",
+                "credits": 4
+              },
+              {
+                "code": "NTW2035",
+                "name": "Art and the Attention Economy",
+                "credits": 4
+              },
+              {
+                "code": "NTW2037",
+                "name": "Absences: Beyond the Edges of the Material World",
+                "credits": 4
+              },
+              {
+                "code": "NTW2038",
+                "name": "Screening Historical Trauma",
+                "credits": 4
+              },
+              {
+                "code": "NTW2041",
+                "name": "The Popularity of Korean Culture",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "nusc-ngn",
+            "name": "Global Narratives",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "NGN2001%",
+                "name": "Global Narratives",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "nusc-nsw",
+            "name": "Understanding the Social World",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "NSW2001%",
+                "name": "Understanding the Social World: Singapore and Beyond",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "nusc-gea",
+            "name": "Reasoning with Data",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "GEA1000N",
+                "name": "Reasoning with Data",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "nusc-ngt",
+            "name": "Global Social Thought",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "NGT2001%",
+                "name": "Global Social Thought",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "nusc-nss",
+            "name": "Science and Society",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "NSS2001%",
+                "name": "Science and Society",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "nusc-nps",
+            "name": "Computational Problem Solving",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "NPS2001%",
+                "name": "Computational Problem Solving",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nusc-making-connections",
+        "name": "Making Connections",
+        "selectionType": "some",
+        "subgroups": [
+          {
+            "id": "nusc-mc-hss",
+            "name": "Making Connections: Humanities & Social Sciences",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 4,
+            "mods": [
+              {
+                "code": "NHS2048",
+                "name": "Situating Singapore in a Wider World",
+                "credits": 4
+              },
+              {
+                "code": "NHS2051",
+                "name": "Democracy and Inequality",
+                "credits": 4
+              },
+              {
+                "code": "NHS2053",
+                "name": "The Heterogeneous Indians of Contemporary Singapore",
+                "credits": 4
+              },
+              {
+                "code": "NHS2075",
+                "name": "Life at the Bottom",
+                "credits": 4
+              },
+              {
+                "code": "NHS2079",
+                "name": "Exhibitions and Their Audiences",
+                "credits": 4
+              },
+              {
+                "code": "NHS2085",
+                "name": "Fear and the Supernatural Landscape",
+                "credits": 4
+              },
+              {
+                "code": "NHS2093",
+                "name": "Telling Herstories: Recovering Forgotten Women Pioneers",
+                "credits": 4
+              },
+              {
+                "code": "NHS2095",
+                "name": "Be Water My Friend: Why We Fight the Way We Do",
+                "credits": 4
+              },
+              {
+                "code": "NHS2096",
+                "name": "How to Escape Despotism?",
+                "credits": 4
+              },
+              {
+                "code": "NHS2100",
+                "name": "Being and Becoming: Concepts and Practices of Childhood",
+                "credits": 4
+              },
+              {
+                "code": "NHS2102",
+                "name": "Polysemic Migration",
+                "credits": 4
+              },
+              {
+                "code": "NHS2105",
+                "name": "Amplify! The Craft of Podcasting Your Passion",
+                "credits": 4
+              },
+              {
+                "code": "NHS2106",
+                "name": "Wisdom: Concepts and Contemporary Contexts",
+                "credits": 4
+              },
+              {
+                "code": "NHS2108",
+                "name": "Morality: Fact or Fiction",
+                "credits": 4
+              },
+              {
+                "code": "NHS2110",
+                "name": "Heritage Management: Singapore and the SEA Region",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "nusc-mc-st",
+            "name": "Making Connections: Science & Technology",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 4,
+            "mods": [
+              {
+                "code": "NST2001",
+                "name": "The Biomolecular Revolution",
+                "credits": 4
+              },
+              {
+                "code": "NST2008",
+                "name": "Invertebrate Innovations",
+                "credits": 4
+              },
+              {
+                "code": "NST2026",
+                "name": "Modeling for Sustainability: A Pollution Control Perspective",
+                "credits": 4
+              },
+              {
+                "code": "NST2030",
+                "name": "Quantum Computation",
+                "credits": 4
+              },
+              {
+                "code": "NST2044",
+                "name": "Solving Energy and Environmental Problems",
+                "credits": 4
+              },
+              {
+                "code": "NST2046",
+                "name": "Deus Ex Machina: Generative AI and Society",
+                "credits": 4
+              },
+              {
+                "code": "NST2048",
+                "name": "Elixir of Life: Manufacturing Cells as Medicine",
+                "credits": 4
+              },
+              {
+                "code": "NST2051",
+                "name": "Friction: May the Force Be with You",
+                "credits": 4
+              },
+              {
+                "code": "NST2057",
+                "name": "Hormesis and Life",
+                "credits": 4
+              },
+              {
+                "code": "NST2060",
+                "name": "Knowing Me, Knowing You: Venturing Into the Genomic Age",
+                "credits": 4
+              },
+              {
+                "code": "NST2067",
+                "name": "Science, Technology & Modern Warfare",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "nusc-mc-creative",
+            "name": "Making Connections: Creative",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "NHT2210",
+                "name": "Dancing Communities",
+                "credits": 4
+              },
+              {
+                "code": "NHT2208",
+                "name": "The Power of Storytelling through Photography",
+                "credits": 4
+              },
+              {
+                "code": "NHT2213",
+                "name": "Writing Women: Friendships in Fiction",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "nusc-mc-gex",
+            "name": "Global Experience (GEx)",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "NEX3003,",
+                "name": "GEx New York",
+                "credits": 4
+              },
+              {
+                "code": "NEX3004,",
+                "name": "GEx Toronto",
+                "credits": 4
+              },
+              {
+                "code": "NEX3009,",
+                "name": "GEx Beijing",
+                "credits": 4
+              },
+              {
+                "code": "NEX3011,",
+                "name": "GEx Sulawesi",
+                "credits": 4
+              },
+              {
+                "code": "NEX3013,",
+                "name": "GEx Yogyakarta/Bandung",
+                "credits": 4
+              },
+              {
+                "code": "NEX3014,",
+                "name": "GEx Mekong Delta",
+                "credits": 4
+              },
+              {
+                "code": "NEX3015,",
+                "name": "GEx Chiang Mai",
+                "credits": 4
+              },
+              {
+                "code": "NEX3016,",
+                "name": "GEx Bangkok-KL",
+                "credits": 4
+              },
+              {
+                "code": "NEX3017,",
+                "name": "GEx Manila-Tacloban",
+                "credits": 4
+              },
+              {
+                "code": "NEX3018,",
+                "name": "GEx Shanghai",
+                "credits": 4
+              },
+              {
+                "code": "NEX30025,",
+                "name": "GEx Stockholm",
+                "credits": 4
+              },
+              {
+                "code": "NEX30075,",
+                "name": "GEx Nagoya, Sendai, Tokyo",
+                "credits": 4
+              },
+              {
+                "code": "NEX30085,",
+                "name": "GEx Bali/Lombok",
+                "credits": 4
+              },
+              {
+                "code": "NEX30105,",
+                "name": "GEx Chicago",
+                "credits": 4
+              }
+            ]
+          }
+        ],
+        "maxTotalCount": 6
+      }
+    ]
+  }
+}

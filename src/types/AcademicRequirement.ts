@@ -1,10 +1,10 @@
 import { createAcademicModuleFromDto, type AcademicModule } from "./AcademicModule";
 import type {
-    GetMajorRequirementsResponse,
+    GetRequirementsConfigResponse,
     MajorSpecialisationsDto,
     RequirementGroupDto,
     RequirementSubgroupDto,
-} from "../api/schemas/majorSchemas";
+} from "../api/schemas/requirementSchemas";
 import { POOL_SEMESTER } from "./AcademicSemester";
 
 export type RequirementType = "major" | "minor" | "residence";
@@ -38,7 +38,8 @@ export interface RequirementGroup {
     id: string;
     name: string;
     description: string;
-    selectionType: "all" | "oneOf";
+    selectionType: "all" | "oneOf" | "some";
+    maxTotalCount: number | null;
     subgroups: RequirementSubgroup[];
 }
 
@@ -84,6 +85,7 @@ export function createRequirementGroupFromDto(dto: RequirementGroupDto): Require
         name: dto.name,
         description: dto.description ?? "",
         selectionType: dto.selectionType,
+        maxTotalCount: dto.maxTotalCount ?? null,
         subgroups: dto.subgroups.map(createRequirementSubgroupFromDto),
     };
 }
@@ -99,12 +101,12 @@ export function createMajorSpecialisationsFromDto(
 }
 
 export function createRequirementsConfigFromDto(
-    dto: GetMajorRequirementsResponse
+    dto: GetRequirementsConfigResponse
 ): RequirementsConfig {
     return {
-        code: dto.majorCode,
-        name: dto.majorName,
-        facultyCode: dto.facultyCode,
+        code: dto.code,
+        name: dto.name,
+        facultyCode: dto.facultyCode ?? "",
         requirements: dto.requirements.map(createRequirementGroupFromDto),
         specialisations: dto.specialisations
             ? createMajorSpecialisationsFromDto(dto.specialisations)

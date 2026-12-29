@@ -1,0 +1,17 @@
+[
+  {
+    "name": "NUS College",
+    "code": "nusc",
+    "subtypes": []
+  },
+  {
+    "name": "Ridge View Residential College",
+    "code": "rvrc",
+    "subtypes": []
+  },
+  {
+    "name": "Acacia College",
+    "code": "acacia",
+    "subtypes": []
+  }
+]

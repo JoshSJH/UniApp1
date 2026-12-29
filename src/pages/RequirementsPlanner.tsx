@@ -1,6 +1,7 @@
-import { Box, SimpleGrid, VStack } from '@chakra-ui/react'
+import { Box, SimpleGrid } from '@chakra-ui/react'
 
 import { MajorColumn } from '../components/requirementsPage/MajorColumn'
+import { GeneralPillarsAndResidenceColumn } from '../components/requirementsPage/GeneralPillarsAndResidenceColumn'
 
 export function RequirementsPlanner() {
     return (
@@ -8,7 +9,7 @@ export function RequirementsPlanner() {
             <SimpleGrid columns={3} w="full">
                 <MajorColumn />
                 <Box>This is for the minors</Box>
-                <Box>This is for the residence</Box>
+                <GeneralPillarsAndResidenceColumn />
             </SimpleGrid>
         </div>
     )
