@@ -5,6 +5,7 @@ import type {
     RequirementGroupDto,
     RequirementSubgroupDto,
 } from "../api/schemas/majorSchemas";
+import { POOL_SEMESTER } from "./AcademicSemester";
 
 export type RequirementType = "major" | "minor" | "residence";
 
@@ -69,7 +70,12 @@ export function createRequirementSubgroupFromDto(dto: RequirementSubgroupDto): R
         isCompulsory: dto.isCompulsory,
         minCount: dto.minCount,
         maxCount: dto.maxCount,
-        mods: dto.mods.map(mod => createAcademicModuleFromDto(mod, dto.id, dto.isCompulsory)),
+        mods: dto.mods.map(mod => createAcademicModuleFromDto(
+            mod, 
+            dto.id, 
+            dto.isCompulsory, 
+            "pool"
+        )),
     };
 }
 

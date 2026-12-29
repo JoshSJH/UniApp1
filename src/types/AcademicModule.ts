@@ -1,4 +1,5 @@
 import type { ModuleDto } from "../api/schemas/majorSchemas";
+import { SemesterCode } from "./AcademicSemester";
 
 export interface AcademicModule {
     name: string;
@@ -6,12 +7,14 @@ export interface AcademicModule {
     credits: number;
     requirementId: string;
     isRequired: boolean;
+    semester: SemesterCode;
 }
 
 export function createAcademicModuleFromDto(
     dto: ModuleDto,
     requirementId: string,
-    isRequired: boolean
+    isRequired: boolean,
+    semester: SemesterCode
 ): AcademicModule {
     return {
         code: dto.code,
@@ -19,6 +22,7 @@ export function createAcademicModuleFromDto(
         credits: dto.credits ?? 4,
         requirementId,
         isRequired,
+        semester
     };
 }
 

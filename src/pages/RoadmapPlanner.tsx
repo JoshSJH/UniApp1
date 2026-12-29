@@ -1,9 +1,27 @@
+import { DragDropProvider, DragEndEvent } from "@dnd-kit/react";
 import { RoadmapModsPool } from "../components/roadmapPage/RoadmapModsPool";
+import { RoadmapSemesterSlots } from "../components/roadmapPage/RoadmapSemesterSlots";
+import { useAcademicPlanContext } from "../context/academicPlanContext/AcademicPlanContext";
+import { SemesterCode } from "../types/AcademicSemester";
 
 export function RoadmapPlanner() {
+    const { selectedModsHook } = useAcademicPlanContext();
+
+    const onDragEnd = (event: DragEndEvent) => {
+        if (event.canceled) return;
+        
+        const { source, target } = event.operation;
+        if (!source || !target) return; 
+        
+        selectedModsHook.setModSemester(source.id as string, target.id as SemesterCode);
+    }
+
     return (
         <div className="roadmapPlanner">
-            <RoadmapModsPool />
+            <DragDropProvider onDragEnd={onDragEnd}>
+                <RoadmapModsPool />
+                <RoadmapSemesterSlots />
+            </DragDropProvider>
         </div>
     )
 }

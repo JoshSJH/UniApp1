@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { AcademicModule, areModsEqual } from '../../types/AcademicModule';
+import { SemesterCode } from '../../types/AcademicSemester';
 
 
 export interface SelectedModsHookType {
@@ -7,6 +8,7 @@ export interface SelectedModsHookType {
     addMod: (mod: AcademicModule) => void;
     removeMod: (mod: AcademicModule) => void;
     setModsRequirementStatus: (requirementIds: string[], isRequired: boolean) => void;
+    setModSemester: (modId: string, semester: SemesterCode) => void;
 }
 
 export function useSelectedModsHook(): SelectedModsHookType {
@@ -42,5 +44,13 @@ export function useSelectedModsHook(): SelectedModsHookType {
         );
     }
 
-    return { mods, addMod, removeMod, setModsRequirementStatus };
+    const setModSemester = (modId: string, semester: SemesterCode) => {
+        setMods(currMods =>
+            currMods.map(mod => 
+                mod.code === modId ? { ...mod, semester: semester} : mod
+            )
+        );
+    }
+
+    return { mods, addMod, removeMod, setModsRequirementStatus, setModSemester };
 }

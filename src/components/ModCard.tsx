@@ -1,4 +1,5 @@
 import { Card, CloseButton } from '@chakra-ui/react';
+import { useDraggable } from '@dnd-kit/react';
 
 import { AcademicModule } from "../types/AcademicModule";
 import { useAcademicPlanContext } from '../context/academicPlanContext/AcademicPlanContext';
@@ -42,6 +43,16 @@ export function ModCard({
                     }
                 </Card.Footer>
             </Card.Root>
+        </div>
+    )
+}
+
+export function DraggableModCard({ mod }: { mod: AcademicModule }) {
+    const { ref } = useDraggable({ id: mod.code });
+
+    return (
+        <div ref={ref}>
+            <ModCard mod={mod} />
         </div>
     )
 }

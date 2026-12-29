@@ -1,21 +1,26 @@
 import { Card, ScrollArea, SimpleGrid } from "@chakra-ui/react";
 import { useAcademicPlanContext } from "../../context/academicPlanContext/AcademicPlanContext";
-import { ModCard } from "../ModCard";
+import { DraggableModCard } from "../ModCard";
+import { POOL_SEMESTER } from "../../types/AcademicSemester";
+import { useDroppable } from "@dnd-kit/react";
 
 export function RoadmapModsPool() {
     const { selectedModsHook } = useAcademicPlanContext();
+    const { ref } = useDroppable({ id: POOL_SEMESTER.code });
+
+    const poolMods = selectedModsHook.mods.filter(mod => mod.semester == "pool");
 
     return (
         <div className="roadmapModsPool">
-            <Card.Root overflowY="hidden">
+            <Card.Root ref={ref} overflowY="hidden">
                 <Card.Body>
                     <ScrollArea.Root maxH="30vh">
                         <ScrollArea.Viewport>
                             <ScrollArea.Content>
                                 <SimpleGrid columns={4} w="full">
                                     {
-                                        selectedModsHook.mods.map(mod => (
-                                            <ModCard mod={mod} />
+                                        poolMods.map(mod => (
+                                            <DraggableModCard mod={mod} />
                                         ))
                                     }
                                 </SimpleGrid>
