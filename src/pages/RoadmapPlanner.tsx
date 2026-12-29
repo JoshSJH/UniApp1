@@ -1,7 +1,9 @@
+import { RoadmapModsPool } from "../components/roadmapPage/RoadmapModsPool";
+
 export function RoadmapPlanner() {
     return (
         <div className="roadmapPlanner">
-            This is the roadmap planner
+            <RoadmapModsPool />
         </div>
     )
 }

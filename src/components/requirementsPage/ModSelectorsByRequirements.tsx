@@ -37,7 +37,6 @@ function ModSelectorByRequirementButton({ subgroup, selectedModsHook }: {
                                                 <Popover.CloseTrigger asChild>
                                                     <ModCard 
                                                         mod={mod} 
-                                                        enableClose={false}
                                                         onClick={() => handleAddMod(mod)}
                                                     />
                                                 </Popover.CloseTrigger>
@@ -78,7 +77,7 @@ function SubgroupCard({ subgroup, enableClose = true, onClose = () => {} }: {
                 }
             </Card.Header>
             <Card.Body>
-                { existingMods.map(mod => (<ModCard mod={mod} enableClose={!subgroup.isCompulsory}/>)) }
+                { existingMods.map(mod => (<ModCard mod={mod} />)) }
                 {
                     (existingMods.length < subgroup.maxCount) && (
                         <ModSelectorByRequirementButton subgroup={subgroup} selectedModsHook={selectedModsHook} />

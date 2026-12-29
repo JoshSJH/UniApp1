@@ -5,11 +5,9 @@ import { useAcademicPlanContext } from '../context/academicPlanContext/AcademicP
 
 export function ModCard({ 
     mod,
-    enableClose = true,
     onClick = () => {}
 }: {
      mod: AcademicModule;
-     enableClose?: boolean;
      onClick?: () => void;
 }) {
     const { selectedModsHook } = useAcademicPlanContext();
@@ -22,7 +20,7 @@ export function ModCard({
         <div className="modCard">
             <Card.Root m={1} onClick={onClick}>
                 {
-                    enableClose && (
+                    !mod.isRequired && (
                         <CloseButton
                             position="absolute"
                             top="2"

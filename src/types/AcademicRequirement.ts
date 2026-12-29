@@ -1,4 +1,10 @@
-import type { AcademicModule } from "./AcademicModule";
+import { createAcademicModuleFromDto, type AcademicModule } from "./AcademicModule";
+import type {
+    GetMajorRequirementsResponse,
+    MajorSpecialisationsDto,
+    RequirementGroupDto,
+    RequirementSubgroupDto,
+} from "../api/schemas/majorSchemas";
 
 export type RequirementType = "major" | "minor" | "residence";
 
@@ -17,7 +23,7 @@ export interface RequirementOptionNode {
 export interface RequirementSubgroup {
     id: string;
     name: string;
-    description?: string;
+    description: string;
     isCompulsory: boolean;
     minCount: number;
     maxCount: number;
@@ -30,7 +36,7 @@ export interface RequirementSubgroup {
 export interface RequirementGroup {
     id: string;
     name: string;
-    description?: string;
+    description: string;
     selectionType: "all" | "oneOf";
     subgroups: RequirementSubgroup[];
 }
@@ -42,4 +48,61 @@ export interface MajorSpecialisationsConfig {
     minCount: number;
     maxCount: number;
     options: RequirementSubgroup[];
+}
+
+/**
+ * Domain model for requirements (reusable across majors, minors, and residences).
+ */
+export interface RequirementsConfig {
+    code: string;
+    name: string;
+    facultyCode: string;
+    requirements: RequirementGroup[];
+    specialisations: MajorSpecialisationsConfig | null;
+}
+
+export function createRequirementSubgroupFromDto(dto: RequirementSubgroupDto): RequirementSubgroup {
+    return {
+        id: dto.id,
+        name: dto.name,
+        description: dto.description ?? "",
+        isCompulsory: dto.isCompulsory,
+        minCount: dto.minCount,
+        maxCount: dto.maxCount,
+        mods: dto.mods.map(mod => createAcademicModuleFromDto(mod, dto.id, dto.isCompulsory)),
+    };
+}
+
+export function createRequirementGroupFromDto(dto: RequirementGroupDto): RequirementGroup {
+    return {
+        id: dto.id,
+        name: dto.name,
+        description: dto.description ?? "",
+        selectionType: dto.selectionType,
+        subgroups: dto.subgroups.map(createRequirementSubgroupFromDto),
+    };
+}
+
+export function createMajorSpecialisationsFromDto(
+    dto: MajorSpecialisationsDto
+): MajorSpecialisationsConfig {
+    return {
+        minCount: dto.minCount,
+        maxCount: dto.maxCount,
+        options: dto.options.map(createRequirementSubgroupFromDto),
+    };
+}
+
+export function createRequirementsConfigFromDto(
+    dto: GetMajorRequirementsResponse
+): RequirementsConfig {
+    return {
+        code: dto.majorCode,
+        name: dto.majorName,
+        facultyCode: dto.facultyCode,
+        requirements: dto.requirements.map(createRequirementGroupFromDto),
+        specialisations: dto.specialisations
+            ? createMajorSpecialisationsFromDto(dto.specialisations)
+            : null,
+    };
 }

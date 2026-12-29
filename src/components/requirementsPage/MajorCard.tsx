@@ -10,11 +10,9 @@ import { MajorSpecialisationsConfig, RequirementGroup } from '../../types/Academ
 
 function getCompulsoryMods(groups: RequirementGroup[]): AcademicModule[] {
     return groups.flatMap(group => {
-        if (group.selectionType !== "all") return [];
+        if (group.selectionType === "oneOf") return [];
         return group.subgroups.flatMap(subgroup =>
-            subgroup.isCompulsory
-                ? subgroup.mods.map(mod => ({ ...mod, requirementId: subgroup.id }))
-                : []
+            subgroup.isCompulsory ? subgroup.mods : []
         );
     });
 }
@@ -41,6 +39,10 @@ export function MajorCard({ major }: { major: AcademicMajor }) {
     }, [major.code]);
 
     const handleRemoveMajor = () => {
+        const prevRequiredModIds = majorRequirements.flatMap(group =>
+            group.subgroups.map(subgroup => subgroup.id)
+        );
+        selectedModsHook.setModsRequirementStatus(prevRequiredModIds, false);
         majorHook.removeMajor(major);
     }
 
