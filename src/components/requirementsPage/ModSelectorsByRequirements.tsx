@@ -14,7 +14,7 @@ function ModSelectorByRequirementButton({ subgroup, selectedModsHook }: {
 }) {
 
     const handleAddMod = (mod: AcademicModule) => {
-        selectedModsHook.addMod({...mod, requirementId: subgroup.id});
+        selectedModsHook.addMod(mod);
     }
 
     return (
@@ -60,7 +60,9 @@ function SubgroupCard({ subgroup, enableClose = true, onClose = () => {} }: {
     onClose?: (id: string) => void 
 }) {
     const { selectedModsHook } = useAcademicPlanContext();
-    const existingMods = selectedModsHook.mods.filter(mod => mod.requirementId === subgroup.id);
+    const existingMods = selectedModsHook.mods.filter(selected =>
+        subgroup.mods.some(eligible => areModsEqual(eligible, selected))
+    );
 
     return (
         <Card.Root m={1}>

@@ -410,7 +410,7 @@
       "options": [
         {
           "id": "cs-focus-algoAndTheory",
-          "name": "Algorithms & Theory (Primaries)",
+          "name": "Algorithms & Theory",
           "isCompulsory": false,
           "minCount": 3,
           "maxCount": 3,
@@ -454,7 +454,7 @@
         },
         {
           "id": "cs-focus-ai",
-          "name": "Artificial Intelligence (Primaries)",
+          "name": "Artificial Intelligence",
           "isCompulsory": false,
           "minCount": 3,
           "maxCount": 3,
@@ -518,7 +518,7 @@
         },
         {
           "id": "cs-focus-compGames",
-          "name": "Computer Graphics and Games (Primaries)",
+          "name": "Computer Graphics and Games",
           "isCompulsory": false,
           "minCount": 3,
           "maxCount": 3,
@@ -552,7 +552,7 @@
         },
         {
           "id": "cs-focus-compSec",
-          "name": "Computer Security (Primaries)",
+          "name": "Computer Security",
           "isCompulsory": false,
           "minCount": 3,
           "maxCount": 3,
@@ -591,7 +591,7 @@
         },
         {
           "id": "cs-focus-database",
-          "name": "Database Systems (Primaries)",
+          "name": "Database Systems",
           "isCompulsory": false,
           "minCount": 3,
           "maxCount": 3,
@@ -625,7 +625,7 @@
         },
         {
           "id": "cs-focus-humanComp",
-          "name": "Human-Computer Interaction (Primaries)",
+          "name": "Human-Computer Interaction",
           "isCompulsory": false,
           "minCount": 3,
           "maxCount": 3,
@@ -659,7 +659,7 @@
         },
         {
           "id": "cs-focus-multimedia",
-          "name": "Multimedia Information Retrieval (Primaries)",
+          "name": "Multimedia Information Retrieval",
           "isCompulsory": false,
           "minCount": 3,
           "maxCount": 3,
@@ -693,7 +693,7 @@
         },
         {
           "id": "cs-focus-networking",
-          "name": "Networking and Distributed Systems (Primaries)",
+          "name": "Networking and Distributed Systems",
           "isCompulsory": false,
           "minCount": 3,
           "maxCount": 3,
@@ -727,7 +727,7 @@
         },
         {
           "id": "cs-focus-parallel",
-          "name": "Parallel Computing (Primaries)",
+          "name": "Parallel Computing",
           "isCompulsory": false,
           "minCount": 3,
           "maxCount": 3,
@@ -756,7 +756,7 @@
         },
         {
           "id": "cs-focus-progLang",
-          "name": "Programming Languages (Primaries)",
+          "name": "Programming Languages",
           "isCompulsory": false,
           "minCount": 3,
           "maxCount": 3,
@@ -785,13 +785,13 @@
         },
         {
           "id": "cs-focus-swe",
-          "name": "Software Engineering (Primaries)",
+          "name": "Software Engineering",
           "isCompulsory": false,
           "minCount": 3,
           "maxCount": 3,
           "mods": [
             {
-              "code": "CS2103/T",
+              "code": "CS2103T",
               "name": "Software Engineering",
               "credits": 4
             },

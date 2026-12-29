@@ -7,7 +7,7 @@ export interface SelectedModsHookType {
     mods: AcademicModule[];
     addMod: (mod: AcademicModule) => void;
     removeMod: (mod: AcademicModule) => void;
-    setModsRequirementStatus: (requirementIds: string[], isRequired: boolean) => void;
+    removeRequiredByIds: (requirementIds: string[]) => void;
     setModSemester: (modId: string, semester: SemesterCode) => void;
 }
 
@@ -16,17 +16,14 @@ export function useSelectedModsHook(): SelectedModsHookType {
 
     const addMod = (modToAdd: AcademicModule) => {
         setMods(currMods => {
-            const exists = currMods.some(
-                m => areModsEqual(m, modToAdd) && m.requirementId === modToAdd.requirementId
-            );
+            const exists = currMods.some(m => areModsEqual(m, modToAdd));
             if (exists) {
-                return modToAdd.isRequired
-                    ? currMods.map(m =>
-                        areModsEqual(m, modToAdd) && m.requirementId === modToAdd.requirementId
-                            ? { ...m, isRequired: true }
-                            : m
-                    )
-                    : currMods;
+                if (modToAdd.requiredByIds.length === 0) return currMods;
+                return currMods.map(m =>
+                    areModsEqual(m, modToAdd)
+                        ? { ...m, requiredByIds: Array.from(new Set([...m.requiredByIds, ...modToAdd.requiredByIds])) }
+                        : m
+                );
             }
             return [...currMods, modToAdd];
         });
@@ -36,11 +33,13 @@ export function useSelectedModsHook(): SelectedModsHookType {
         setMods(currMods => currMods.filter(mod => !areModsEqual(mod, modToRemove)));
     }
 
-    const setModsRequirementStatus = (requirementIds: string[], isRequired: boolean) => {
+    const removeRequiredByIds = (requirementIds: string[]) => {
+        const idSet = new Set(requirementIds);
         setMods(currMods =>
-            currMods.map(mod =>
-                requirementIds.includes(mod.requirementId) ? { ...mod, isRequired } : mod
-            )
+            currMods.map(mod => ({
+                ...mod,
+                requiredByIds: mod.requiredByIds.filter(id => !idSet.has(id)),
+            }))
         );
     }
 
@@ -52,5 +51,5 @@ export function useSelectedModsHook(): SelectedModsHookType {
         );
     }
 
-    return { mods, addMod, removeMod, setModsRequirementStatus, setModSemester };
+    return { mods, addMod, removeMod, removeRequiredByIds, setModSemester };
 }

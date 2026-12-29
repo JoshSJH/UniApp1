@@ -1,7 +1,7 @@
 import { Card, CloseButton } from '@chakra-ui/react';
 import { useDraggable } from '@dnd-kit/react';
 
-import { AcademicModule } from "../types/AcademicModule";
+import { AcademicModule, isModRequired } from "../types/AcademicModule";
 import { useAcademicPlanContext } from '../context/academicPlanContext/AcademicPlanContext';
 
 export function ModCard({ 
@@ -21,7 +21,7 @@ export function ModCard({
         <div className="modCard">
             <Card.Root m={1} onClick={onClick}>
                 {
-                    !mod.isRequired && (
+                    !isModRequired(mod) && (
                         <CloseButton
                             position="absolute"
                             top="2"

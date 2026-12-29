@@ -42,7 +42,7 @@ export function MajorCard({ major }: { major: AcademicMajor }) {
         const prevRequiredModIds = majorRequirements.flatMap(group =>
             group.subgroups.map(subgroup => subgroup.id)
         );
-        selectedModsHook.setModsRequirementStatus(prevRequiredModIds, false);
+        selectedModsHook.removeRequiredByIds(prevRequiredModIds);
         majorHook.removeMajor(major);
     }
 

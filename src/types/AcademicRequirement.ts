@@ -71,10 +71,9 @@ export function createRequirementSubgroupFromDto(dto: RequirementSubgroupDto): R
         minCount: dto.minCount,
         maxCount: dto.maxCount,
         mods: dto.mods.map(mod => createAcademicModuleFromDto(
-            mod, 
-            dto.id, 
-            dto.isCompulsory, 
-            "pool"
+            mod,
+            dto.isCompulsory ? [dto.id] : [],
+            POOL_SEMESTER.code
         )),
     };
 }
