@@ -1,0 +1,233 @@
+{
+  "jp-minor": {
+    "code": "jp-minor",
+    "name": "Japanese Language (Minor)",
+    "facultyCode": "chs",
+    "requirements": [
+      {
+        "id": "jp-minor-courses",
+        "name": "Japanese Language Courses",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "jp-minor-mods",
+            "name": "Complete 5 Japanese Language Courses",
+            "isCompulsory": false,
+            "minCount": 5,
+            "maxCount": 5,
+            "mods": [
+              { "code": "LAJ1201", "name": "Japanese 1", "credits": 4 },
+              { "code": "LAJ2201", "name": "Japanese 2", "credits": 4 },
+              { "code": "LAJ2202", "name": "Japanese 3", "credits": 4 },
+              { "code": "LAJ2203", "name": "Japanese 4", "credits": 4 },
+              { "code": "LAJ3201", "name": "Japanese 5", "credits": 4 },
+              { "code": "LAJ3202", "name": "Japanese 6", "credits": 4 },
+              { "code": "LAJ3203", "name": "Business Japanese 1", "credits": 4 },
+              { "code": "LAJ3204", "name": "Business Japanese 2", "credits": 4 },
+              { "code": "LAJ3205", "name": "Media Japanese", "credits": 4 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "psych-minor": {
+    "code": "psych-minor",
+    "name": "Psychology (Minor)",
+    "facultyCode": "chs",
+    "requirements": [
+      {
+        "id": "psych-minor-core",
+        "name": "Core Courses",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "psych-minor-core-mods",
+            "name": "Essential Psychology Courses",
+            "isCompulsory": true,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              { "code": "PL1101E", "name": "Introduction to Psychology", "credits": 4 },
+              { "code": "PL2131", "name": "Research and Statistical Methods I", "credits": 4 }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "psych-minor-electives",
+        "name": "Psychology Electives",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "psych-minor-electives-mods",
+            "name": "Level 3000 Psychology Courses",
+            "isCompulsory": false,
+            "minCount": 3,
+            "maxCount": 3,
+            "mods": [
+              { "code": "PL3102", "name": "Biological Psychology", "credits": 4 },
+              { "code": "PL3103", "name": "Cognitive Psychology", "credits": 4 },
+              { "code": "PL3104", "name": "Developmental Psychology", "credits": 4 },
+              { "code": "PL3105", "name": "Social Psychology", "credits": 4 },
+              { "code": "PL3106", "name": "Mental Health and Distress", "credits": 4 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "econ-minor": {
+    "code": "econ-minor",
+    "name": "Economics (Minor)",
+    "facultyCode": "chs",
+    "requirements": [
+      {
+        "id": "econ-minor-core",
+        "name": "Core Courses",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "econ-minor-core-mods",
+            "name": "Essential Economics Courses",
+            "isCompulsory": true,
+            "minCount": 3,
+            "maxCount": 3,
+            "mods": [
+              { "code": "EC1101E", "name": "Introduction to Economic Analysis", "credits": 4 },
+              { "code": "EC2101", "name": "Microeconomic Analysis I", "credits": 4 },
+              { "code": "EC2102", "name": "Macroeconomic Analysis I", "credits": 4 }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "econ-minor-electives",
+        "name": "Economics Electives",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "econ-minor-electives-mods",
+            "name": "EC Electives",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              { "code": "EC2303", "name": "Foundations for Econometrics", "credits": 4 },
+              { "code": "EC3101", "name": "Microeconomic Analysis II", "credits": 4 },
+              { "code": "EC3102", "name": "Macroeconomic Analysis II", "credits": 4 },
+              { "code": "EC3312", "name": "Game Theory & Applications to Economics", "credits": 4 },
+              { "code": "EC3333", "name": "Financial Economics I", "credits": 4 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "mgt-minor": {
+    "code": "mgt-minor",
+    "name": "Management (Minor)",
+    "facultyCode": "biz",
+    "requirements": [
+      {
+        "id": "mgt-minor-courses",
+        "name": "Management Courses",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "mgt-minor-mods",
+            "name": "Choose 5 Management Courses",
+            "isCompulsory": false,
+            "minCount": 5,
+            "maxCount": 5,
+            "mods": [
+              { "code": "ACC1701X", "name": "Accounting for Decision Makers", "credits": 4 },
+              { "code": "BSP1702X", "name": "Legal Environment of Business", "credits": 4 },
+              { "code": "DAO1704X", "name": "Decision Analytics using Spreadsheets", "credits": 4 },
+              { "code": "FIN2704X", "name": "Finance", "credits": 4 },
+              { "code": "MKT1705X", "name": "Principles of Marketing", "credits": 4 },
+              { "code": "MNO1706X", "name": "Organisational Behavior", "credits": 4 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "imd-minor": {
+    "code": "imd-minor",
+    "name": "Interactive Media Development (Minor)",
+    "facultyCode": "cde",
+    "requirements": [
+      {
+        "id": "imd-minor-courses",
+        "name": "Interactive Media Courses",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "imd-minor-mods",
+            "name": "Choose 5 Interactive Media Courses",
+            "isCompulsory": false,
+            "minCount": 5,
+            "maxCount": 5,
+            "mods": [
+              { "code": "NM2207", "name": "Computational Media Literacy", "credits": 4 },
+              { "code": "NM3217", "name": "Principles of Communication Design", "credits": 4 },
+              { "code": "NM3222", "name": "Interactive Storytelling", "credits": 4 },
+              { "code": "NM3230", "name": "Digital Storytelling", "credits": 4 },
+              { "code": "CS3240", "name": "Interaction Design", "credits": 4 },
+              { "code": "CS3247", "name": "Game Development", "credits": 4 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cs-minor": {
+    "code": "cs-minor",
+    "name": "Computer Science (Minor)",
+    "facultyCode": "soc",
+    "requirements": [
+      {
+        "id": "cs-minor-core",
+        "name": "Core Courses",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "cs-minor-core-mods",
+            "name": "Essential CS Courses",
+            "isCompulsory": true,
+            "minCount": 4,
+            "maxCount": 4,
+            "mods": [
+              { "code": "CS1101S", "name": "Programming Methodology", "credits": 4 },
+              { "code": "CS1231S", "name": "Discrete Structures", "credits": 4 },
+              { "code": "CS2030S", "name": "Programming Methodology II", "credits": 4 },
+              { "code": "CS2040S", "name": "Data Structures and Algorithms", "credits": 4 }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cs-minor-electives",
+        "name": "CS Elective",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "cs-minor-electives-mods",
+            "name": "Choose 1 CS Elective",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              { "code": "CS2100", "name": "Computer Organisation", "credits": 4 },
+              { "code": "CS2103T", "name": "Software Engineering", "credits": 4 },
+              { "code": "CS2105", "name": "Introduction to Computer Networks", "credits": 4 },
+              { "code": "CS2106", "name": "Introduction to Operating Systems", "credits": 4 },
+              { "code": "CS2109S", "name": "Introduction to AI and Machine Learning", "credits": 4 }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

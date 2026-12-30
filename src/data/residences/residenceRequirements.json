@@ -587,6 +587,27 @@
           }
         ],
         "maxTotalCount": 6
+      },
+      {
+        "id": "nusc-iex",
+        "name": "Impact Experience (IEx)",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "nusc-iex-mods",
+            "name": "Impact Experience Project",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "NEP3002%",
+                "name": "Impact Experience Project",
+                "credits": 8
+              }
+            ]
+          }
+        ]
       }
     ]
   }

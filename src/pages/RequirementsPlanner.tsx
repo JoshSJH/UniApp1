@@ -1,16 +1,17 @@
-import { Box, SimpleGrid } from '@chakra-ui/react'
+import { SimpleGrid } from '@chakra-ui/react';
 
-import { MajorColumn } from '../components/requirementsPage/MajorColumn'
-import { GeneralPillarsAndResidenceColumn } from '../components/requirementsPage/GeneralPillarsAndResidenceColumn'
+import { GeneralPillarsAndResidenceColumn } from '../components/requirementsPage/GeneralPillarsAndResidenceColumn';
+import { DegreeProgrammeColumn } from '../components/requirementsPage/DegreeProgrammeColumn';
+import { SecondMajorAndMinorColumn } from '../components/requirementsPage/SecondMajorAndMinorColumn';
 
 export function RequirementsPlanner() {
     return (
         <div className="requirementsPlanner">
             <SimpleGrid columns={3} w="full">
-                <MajorColumn />
-                <Box>This is for the minors</Box>
                 <GeneralPillarsAndResidenceColumn />
+                <DegreeProgrammeColumn />
+                <SecondMajorAndMinorColumn />
             </SimpleGrid>
         </div>
-    )
+    );
 }

@@ -8,10 +8,10 @@ import { RequirementGroup } from '../../types/AcademicRequirement';
 import { getCompulsoryMods } from '../../util/getCompulsoryMods';
 
 export function GeneralPillarsCard() {
-    const { majorHook, residenceHook, selectedModsHook } = useAcademicPlanContext();
+    const { degreeProgrammeHook, residenceHook, selectedModsHook } = useAcademicPlanContext();
     const [ pillarRequirements, setPillarRequirements ] = useState<RequirementGroup[]>([]);
 
-    const majorCodesKey = majorHook.majors.map(m => m.code).join(",");
+    const programmeCodesKey = degreeProgrammeHook.degreeProgrammes.map(p => p.code).join(",");
 
     useEffect(() => {
         let cancelled = false;
@@ -19,8 +19,8 @@ export function GeneralPillarsCard() {
 
         async function fetchGeneralPillars() {
             try {
-                const majorCodes = majorHook.majors.map(m => m.code);
-                const data = await getGeneralPillars(residenceHook.residence.code, majorCodes);
+                const programmeCodes = degreeProgrammeHook.degreeProgrammes.map(p => p.code);
+                const data = await getGeneralPillars(residenceHook.residence.code, programmeCodes);
                 if (cancelled) return;
 
                 loadedSubgroupIds = data.flatMap(group =>
@@ -40,7 +40,7 @@ export function GeneralPillarsCard() {
                 selectedModsHook.removeRequiredByIds(loadedSubgroupIds);
             }
         };
-    }, [residenceHook.residence.code, majorCodesKey]);
+    }, [residenceHook.residence.code, programmeCodesKey]);
 
     return (
         <div className="generalPillarsCard">

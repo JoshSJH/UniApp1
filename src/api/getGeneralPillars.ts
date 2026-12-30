@@ -1,5 +1,5 @@
 import generalPillars from '../data/pillars/generalPillars.json';
-import majorsList from '../data/majors/majorsList.json';
+import degreeProgrammesList from '../data/degreeProgrammes/degreeProgrammesList.json';
 import {
     createRequirementGroupFromDto,
     type RequirementGroup,
@@ -7,29 +7,29 @@ import {
 import type { GeneralPillarDto } from './schemas/pillarSchemas';
 import type { ModuleDto } from './schemas/requirementSchemas';
 
-const majorToFaculty = new Map<string, string>(
-    majorsList.flatMap(faculty =>
-        faculty.subtypes.map(major => [major.code, faculty.code] as const)
+const programmeToFaculty = new Map<string, string>(
+    degreeProgrammesList.flatMap(faculty =>
+        faculty.subtypes.map(programme => [programme.code, faculty.code] as const)
     )
 );
 
 function resolvePillarMods(
     pillar: GeneralPillarDto,
     residenceCode: string,
-    majorCodes: string[]
+    programmeCodes: string[]
 ): ModuleDto[] {
     if (residenceCode !== "none" && pillar.overrides[residenceCode]) {
         return pillar.overrides[residenceCode];
     }
 
-    for (const majorCode of majorCodes) {
-        if (pillar.overrides[majorCode]) {
-            return pillar.overrides[majorCode];
+    for (const programmeCode of programmeCodes) {
+        if (pillar.overrides[programmeCode]) {
+            return pillar.overrides[programmeCode];
         }
     }
 
-    for (const majorCode of majorCodes) {
-        const facultyCode = majorToFaculty.get(majorCode);
+    for (const programmeCode of programmeCodes) {
+        const facultyCode = programmeToFaculty.get(programmeCode);
         if (facultyCode && pillar.overrides[facultyCode]) {
             return pillar.overrides[facultyCode];
         }
@@ -40,7 +40,7 @@ function resolvePillarMods(
 
 export async function getGeneralPillars(
     residenceCode: string,
-    majorCodes: string[]
+    programmeCodes: string[]
 ): Promise<RequirementGroup[]> {
     const pillars = generalPillars as GeneralPillarDto[];
 
@@ -50,7 +50,7 @@ export async function getGeneralPillars(
             name: "University General Pillars",
             selectionType: "all",
             subgroups: pillars.map(pillar => {
-                const mods = resolvePillarMods(pillar, residenceCode, majorCodes);
+                const mods = resolvePillarMods(pillar, residenceCode, programmeCodes);
                 return {
                     id: `${pillar.id}-mods`,
                     name: pillar.name,

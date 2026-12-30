@@ -7,7 +7,7 @@ import type {
 } from "../api/schemas/requirementSchemas";
 import { POOL_SEMESTER } from "./AcademicSemester";
 
-export type RequirementType = "major" | "minor" | "residence";
+export type RequirementType = "degree programme" | "second major" | "minor" | "residence";
 
 /**
  * Tree node for nested requirement selection menus (e.g. Faculty -> Major).

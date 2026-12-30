@@ -1,5 +1,6 @@
 import { ReactNode, createContext, useContext } from 'react';
-import { MajorHookType, useMajorHook } from './useMajorHook';
+import { DegreeProgrammeHookType, useDegreeProgrammeHook } from './useDegreeProgrammeHook';
+import { SecondMajorHookType, useSecondMajorHook } from './useSecondMajorHook';
 import { MinorHookType, useMinorHook } from './useMinorHook';
 import { ResidenceHookType, useResidenceHook } from './useResidenceHook';
 import { SelectedModsHookType, useSelectedModsHook } from './useSelectedModsHook';
@@ -10,8 +11,10 @@ import { SelectedModsHookType, useSelectedModsHook } from './useSelectedModsHook
  * @interface
  */
 interface AcademicPlanContextType {
-    // Manages the majors that the user is planning to read
-    majorHook: MajorHookType;
+    // Manages the primary degree programmes that the user is planning to read
+    degreeProgrammeHook: DegreeProgrammeHookType;
+    // Manages any second majors that the user is planning to read
+    secondMajorHook: SecondMajorHookType;
     // Manages the minors that the user is planning to read
     minorHook: MinorHookType;
     // Manages any residences that the user
@@ -26,16 +29,19 @@ const AcademicPlanContext = createContext<AcademicPlanContextType | null>(null);
  * Component to wrap the app in the user context provider
  */
 export function AcademicPlanContextProvider({ children }: { children: ReactNode }) {
-    const majorHook = useMajorHook();
+    const degreeProgrammeHook = useDegreeProgrammeHook();
+    const secondMajorHook = useSecondMajorHook();
     const minorHook = useMinorHook();
     const residenceHook = useResidenceHook();
     const selectedModsHook = useSelectedModsHook();
-    
+
     return (
-        <AcademicPlanContext.Provider value={{ majorHook, minorHook, residenceHook, selectedModsHook }}>
+        <AcademicPlanContext.Provider
+            value={{ degreeProgrammeHook, secondMajorHook, minorHook, residenceHook, selectedModsHook }}
+        >
             {children}
         </AcademicPlanContext.Provider>
-    )
+    );
 }
 
 /**
