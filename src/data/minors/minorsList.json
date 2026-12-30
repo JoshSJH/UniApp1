@@ -1,0 +1,32 @@
+[
+  {
+    "name": "College of Humanities and Sciences",
+    "code": "chs",
+    "subtypes": [
+      { "name": "Japanese Language", "code": "jp-minor", "subtypes": [] },
+      { "name": "Psychology", "code": "psych-minor", "subtypes": [] },
+      { "name": "Economics", "code": "econ-minor", "subtypes": [] }
+    ]
+  },
+  {
+    "name": "NUS Business School",
+    "code": "biz",
+    "subtypes": [
+      { "name": "Management", "code": "mgt-minor", "subtypes": [] }
+    ]
+  },
+  {
+    "name": "College of Design and Engineering",
+    "code": "cde",
+    "subtypes": [
+      { "name": "Interactive Media Development", "code": "imd-minor", "subtypes": [] }
+    ]
+  },
+  {
+    "name": "School of Computing",
+    "code": "soc",
+    "subtypes": [
+      { "name": "Computer Science", "code": "cs-minor", "subtypes": [] }
+    ]
+  }
+]

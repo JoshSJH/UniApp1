@@ -1,0 +1,3543 @@
+{
+  "cs": {
+    "code": "cs",
+    "name": "Computer Science",
+    "facultyCode": "soc",
+    "requirements": [
+      {
+        "id": "cs-common-curriculum",
+        "name": "Common Curriculum",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "cs-ethics",
+            "name": "Computing Ethics",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "IS1108",
+                "name": "Digital and AI Ethics",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "cs-interdisciplinary",
+            "name": "Interdisciplinary Courses",
+            "description": "Complete 2 interdisciplinary courses",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "CDE2501/EG2501",
+                "name": "Liveable Cities",
+                "credits": 4
+              },
+              {
+                "code": "DTK1234",
+                "name": "Design Thinking",
+                "credits": 4
+              },
+              {
+                "code": "EG1311",
+                "name": "Design and Make",
+                "credits": 4
+              },
+              {
+                "code": "IE2141",
+                "name": "Systems Thinking and Dynamics",
+                "credits": 4
+              },
+              {
+                "code": "PF1101A",
+                "name": "Project Management and Finance",
+                "credits": 4
+              },
+              {
+                "code": "IS1128",
+                "name": "IT, Management and Organisation",
+                "credits": 4
+              },
+              {
+                "code": "IS2218",
+                "name": "Digital Platforms for Businesses",
+                "credits": 4
+              },
+              {
+                "code": "IS2238",
+                "name": "Economics of IT and AI",
+                "credits": 4
+              },
+              {
+                "code": "HSH1000",
+                "name": "The Human Condition",
+                "credits": 4
+              },
+              {
+                "code": "HSS1000",
+                "name": "Understanding Social Complexity",
+                "credits": 4
+              },
+              {
+                "code": "HSA1000",
+                "name": "Asian Interconnections",
+                "credits": 4
+              },
+              {
+                "code": "HSI1000",
+                "name": "How Science Works, Why Science Works",
+                "credits": 4
+              },
+              {
+                "code": "HSI2001",
+                "name": "Scientific Inquiry & Health: Good Science, Bad Science",
+                "credits": 4
+              },
+              {
+                "code": "HSI2002",
+                "name": "Inquiry into Current Sporting Beliefs and Practices",
+                "credits": 4
+              },
+              {
+                "code": "HSI2003",
+                "name": "From DNA to Gene Therapy",
+                "credits": 4
+              },
+              {
+                "code": "HSI2004",
+                "name": "Cell Based Proteins for a Sustainable Future",
+                "credits": 4
+              },
+              {
+                "code": "HSI2005",
+                "name": "Our Science Stories and You",
+                "credits": 4
+              },
+              {
+                "code": "HSI2007",
+                "name": "Deconstructing Food",
+                "credits": 4
+              },
+              {
+                "code": "HSI2008",
+                "name": "A Brief History of Science & Why Things Often Go Wrong",
+                "credits": 4
+              },
+              {
+                "code": "HSI2009",
+                "name": "What is a Planet?",
+                "credits": 4
+              },
+              {
+                "code": "HSI2010",
+                "name": "New Worlds Beyond Earth",
+                "credits": 4
+              },
+              {
+                "code": "HSI2011",
+                "name": "The World of Quantum",
+                "credits": 4
+              },
+              {
+                "code": "HSI2013",
+                "name": "The Science of Music",
+                "credits": 4
+              },
+              {
+                "code": "HSI2014",
+                "name": "Science. Medical Technology and Society",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "cs-crossdisciplinary",
+            "name": "Cross-disciplinary Course",
+            "description": "Complete 1 cross-disciplinary course",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "ACC1701/X/XA-XD",
+                "name": "Accounting for Decision Makers",
+                "credits": 4
+              },
+              {
+                "code": "DAO2703",
+                "name": "Operations and Technology Management",
+                "credits": 4
+              },
+              {
+                "code": "MNO1706X",
+                "name": "Organisational Behavior",
+                "credits": 4
+              },
+              {
+                "code": "SC1101E",
+                "name": "Making Sense of Society",
+                "credits": 4
+              },
+              {
+                "code": "EL1101E",
+                "name": "The Nature of Language",
+                "credits": 4
+              },
+              {
+                "code": "PE2101P",
+                "name": "Introduction to Philosophy, Politics and Economics",
+                "credits": 4
+              },
+              {
+                "code": "GE2103",
+                "name": "Our Planet: An Earth System Science Perspective",
+                "credits": 4
+              },
+              {
+                "code": "XD3103",
+                "name": "Planet Earth",
+                "credits": 4
+              },
+              {
+                "code": "GE3253",
+                "name": "Weather and Climate",
+                "credits": 4
+              },
+              {
+                "code": "GE3255",
+                "name": "Aquatic, Riparian and Coastal Systems",
+                "credits": 4
+              },
+              {
+                "code": "GE3256",
+                "name": "Earth Surface Processes, Landforms and Ecosystems",
+                "credits": 4
+              },
+              {
+                "code": "SPH2002",
+                "name": "Public Health and Epidemiology",
+                "credits": 4
+              },
+              {
+                "code": "SC2226",
+                "name": "Sociology of Mental Health",
+                "credits": 4
+              },
+              {
+                "code": "NUR1113A",
+                "name": "Healthy Ageing and Well-being",
+                "credits": 4
+              },
+              {
+                "code": "CDE2300",
+                "name": "Product Design and Innovation",
+                "credits": 4
+              },
+              {
+                "code": "CDE2310",
+                "name": "Fundamentals of Systems Design",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cs-foundation",
+        "name": "Computer Science Foundation",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "cs-foundation-mods",
+            "name": "Computer Science Foundation",
+            "isCompulsory": true,
+            "minCount": 9,
+            "maxCount": 9,
+            "mods": [
+              {
+                "code": "CS1231S",
+                "name": "Discrete Structures",
+                "credits": 4
+              },
+              {
+                "code": "CS2030S",
+                "name": "Programming Methodology II",
+                "credits": 4
+              },
+              {
+                "code": "CS2040S",
+                "name": "Data Structures and Algorithms",
+                "credits": 4
+              },
+              {
+                "code": "CS2100",
+                "name": "Computer Organisation",
+                "credits": 4
+              },
+              {
+                "code": "CS2101",
+                "name": "Effective Communication for Computing Professionals",
+                "credits": 4
+              },
+              {
+                "code": "CS2103T",
+                "name": "Software Engineering",
+                "credits": 4
+              },
+              {
+                "code": "CS2106",
+                "name": "Introduction to Operating Systems",
+                "credits": 4
+              },
+              {
+                "code": "CS2109S",
+                "name": "Introduction to AI and Machine Learning",
+                "credits": 4
+              },
+              {
+                "code": "CS3230",
+                "name": "Design and Analysis of Algorithms",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cs-math",
+        "name": "Mathematics & Sciences",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "cs-math-mods",
+            "name": "Mathematics & Sciences",
+            "isCompulsory": true,
+            "minCount": 3,
+            "maxCount": 3,
+            "mods": [
+              {
+                "code": "MA1521",
+                "name": "Calculus for Computing",
+                "credits": 4
+              },
+              {
+                "code": "MA1522",
+                "name": "Linear Algebra for Computing",
+                "credits": 4
+              },
+              {
+                "code": "ST2334",
+                "name": "Probability and Statistics",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cs-industry-experience",
+        "name": "Industry Experience",
+        "description": "Choose 12 units of industry experience",
+        "selectionType": "oneOf",
+        "subgroups": [
+          {
+            "id": "cs-industry-6mth",
+            "name": "6-Month Internship (12 units)",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "CP3880",
+                "name": "Advanced Technology Attachment Programme",
+                "credits": 12
+              },
+              {
+                "code": "IS4010",
+                "name": "Digital Transformation Leadership Programme",
+                "credits": 12
+              },
+              {
+                "code": "ETP3201L",
+                "name": "Innovation & Enterprise Internship",
+                "credits": 12
+              }
+            ]
+          },
+          {
+            "id": "cs-industry-3mth",
+            "name": "3-Month Internship (6 units each)",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "CP3200",
+                "name": "Internship",
+                "credits": 6
+              },
+              {
+                "code": "CP3202",
+                "name": "Internship II",
+                "credits": 6
+              },
+              {
+                "code": "CP3107",
+                "name": "Computing for Social Service Agencies I",
+                "credits": 6
+              },
+              {
+                "code": "CP3110",
+                "name": "Computing for Social Service Agencies II",
+                "credits": 6
+              },
+              {
+                "code": "ETP3205",
+                "name": "Innovation & Enterprise Internship",
+                "credits": 6
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "specialisations": {
+      "minCount": 1,
+      "maxCount": 3,
+      "options": [
+        {
+          "id": "cs-focus-algoAndTheory",
+          "name": "Algorithms & Theory",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS3230",
+              "name": "Design and Analysis of Algorithms",
+              "credits": 4
+            },
+            {
+              "code": "CS3231",
+              "name": "Theory of Computation",
+              "credits": 4
+            },
+            {
+              "code": "CS3236",
+              "name": "Introduction to Information Theory",
+              "credits": 4
+            },
+            {
+              "code": "CS4231",
+              "name": "Parallel and Distributed Algorithms",
+              "credits": 4
+            },
+            {
+              "code": "CS4234",
+              "name": "Optimisation Algorithms",
+              "credits": 4
+            },
+            {
+              "code": "CS4330",
+              "name": "Combinatorial Methods in Bioinformatics",
+              "credits": 4
+            },
+            {
+              "code": "CS4430",
+              "name": "Computational Complexity",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-ai",
+          "name": "Artificial Intelligence",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2109S",
+              "name": "Introduction to AI and Machine Learning",
+              "credits": 4
+            },
+            {
+              "code": "CS3243",
+              "name": "Introduction to Artificial Intelligence",
+              "credits": 4
+            },
+            {
+              "code": "CS3244",
+              "name": "Machine Learning",
+              "credits": 4
+            },
+            {
+              "code": "CS3263",
+              "name": "Foundations of Artificial Intelligence",
+              "credits": 4
+            },
+            {
+              "code": "CS3264",
+              "name": "Foundations of Machine Learning",
+              "credits": 4
+            },
+            {
+              "code": "CS3268",
+              "name": "Responsible AI: From Algorithms to Impact",
+              "credits": 4
+            },
+            {
+              "code": "CS4243",
+              "name": "Computer Vision and Pattern Recognition",
+              "credits": 4
+            },
+            {
+              "code": "CS4244",
+              "name": "Knowledge Representation and Reasoning",
+              "credits": 4
+            },
+            {
+              "code": "CS4246",
+              "name": "AI Planning and Decision Making",
+              "credits": 4
+            },
+            {
+              "code": "CS4248",
+              "name": "Natural Language Processing",
+              "credits": 4
+            },
+            {
+              "code": "CS4262",
+              "name": "Machine Learning Systems",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-compGames",
+          "name": "Computer Graphics and Games",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS3241",
+              "name": "Computer Graphics",
+              "credits": 4
+            },
+            {
+              "code": "CS3242",
+              "name": "3D Modelling and Animation",
+              "credits": 4
+            },
+            {
+              "code": "CS3247",
+              "name": "Game Development",
+              "credits": 4
+            },
+            {
+              "code": "CS4247",
+              "name": "Graphics Rendering Techniques",
+              "credits": 4
+            },
+            {
+              "code": "CS4350",
+              "name": "Game Development Project",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-compSec",
+          "name": "Computer Security",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2107",
+              "name": "Introduction to Information Security",
+              "credits": 4
+            },
+            {
+              "code": "CS3235",
+              "name": "Computer Security",
+              "credits": 4
+            },
+            {
+              "code": "CS4236",
+              "name": "Cryptography Theory and Practice",
+              "credits": 4
+            },
+            {
+              "code": "CS4230",
+              "name": "Foundations of Modern Cryptography",
+              "credits": 4
+            },
+            {
+              "code": "CS4238",
+              "name": "Computer Security Practice",
+              "credits": 4
+            },
+            {
+              "code": "CS4239",
+              "name": "Software Security",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-database",
+          "name": "Database Systems",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2102",
+              "name": "Database Systems",
+              "credits": 4
+            },
+            {
+              "code": "CS3223",
+              "name": "Database Systems Implementation",
+              "credits": 4
+            },
+            {
+              "code": "CS4221",
+              "name": "Database Applications Design and Tuning",
+              "credits": 4
+            },
+            {
+              "code": "CS4224",
+              "name": "Distributed Databases",
+              "credits": 4
+            },
+            {
+              "code": "CS4225",
+              "name": "Big Data Systems for Data Science",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-humanComp",
+          "name": "Human-Computer Interaction",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2111",
+              "name": "Human-centred Computing",
+              "credits": 4
+            },
+            {
+              "code": "CS3240",
+              "name": "Interaction Design",
+              "credits": 4
+            },
+            {
+              "code": "CS3249",
+              "name": "Conversational User Interface",
+              "credits": 4
+            },
+            {
+              "code": "CS4249",
+              "name": "Quantitative Methods of Human-Computer Interaction",
+              "credits": 4
+            },
+            {
+              "code": "CS4353",
+              "name": "Interactive Systems Development Project",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-multimedia",
+          "name": "Multimedia Information Retrieval",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2108",
+              "name": "Introduction to Media Computing",
+              "credits": 4
+            },
+            {
+              "code": "CS3245",
+              "name": "Information Retrieval",
+              "credits": 4
+            },
+            {
+              "code": "CS4242",
+              "name": "Social Media Computing",
+              "credits": 4
+            },
+            {
+              "code": "CS4248",
+              "name": "Natural Language Processing",
+              "credits": 4
+            },
+            {
+              "code": "CS4347",
+              "name": "Sound and Music Computing",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-networking",
+          "name": "Networking and Distributed Systems",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2105",
+              "name": "Introduction to Computer Networks",
+              "credits": 4
+            },
+            {
+              "code": "CS3103",
+              "name": "Computer Networks Practice",
+              "credits": 4
+            },
+            {
+              "code": "CS4222",
+              "name": "Wireless Networking",
+              "credits": 4
+            },
+            {
+              "code": "CS4226",
+              "name": "Internet Architecture",
+              "credits": 4
+            },
+            {
+              "code": "CS4231",
+              "name": "Parallel and Distributed Algorithms",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-parallel",
+          "name": "Parallel Computing",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS3210",
+              "name": "Parallel Computing",
+              "credits": 4
+            },
+            {
+              "code": "CS3211",
+              "name": "Parallel and Concurrent Programming",
+              "credits": 4
+            },
+            {
+              "code": "CS4231",
+              "name": "Parallel and Distributed Algorithms",
+              "credits": 4
+            },
+            {
+              "code": "CS4223",
+              "name": "Multi-core Architecture",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-progLang",
+          "name": "Programming Languages",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2104",
+              "name": "Programming Language Concepts",
+              "credits": 4
+            },
+            {
+              "code": "CS3211",
+              "name": "Parallel and Concurrent Programming",
+              "credits": 4
+            },
+            {
+              "code": "CS4212",
+              "name": "Compiler Design",
+              "credits": 4
+            },
+            {
+              "code": "CS4215",
+              "name": "Programming Language Implementation",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "cs-focus-swe",
+          "name": "Software Engineering",
+          "isCompulsory": false,
+          "minCount": 3,
+          "maxCount": 3,
+          "mods": [
+            {
+              "code": "CS2103T",
+              "name": "Software Engineering",
+              "credits": 4
+            },
+            {
+              "code": "CS3213",
+              "name": "Foundations of Software Engineering",
+              "credits": 4
+            },
+            {
+              "code": "CS3217",
+              "name": "Software Engineering on Modern Application Platforms",
+              "credits": 4
+            },
+            {
+              "code": "CS3219",
+              "name": "Software Engineering Principles and Patterns",
+              "credits": 4
+            },
+            {
+              "code": "CS3282",
+              "name": "Thematic Systems Project II",
+              "credits": 4
+            },
+            {
+              "code": "CS4211",
+              "name": "Formal Methods for Software Engineering",
+              "credits": 4
+            },
+            {
+              "code": "CS4218",
+              "name": "Software Testing",
+              "credits": 4
+            },
+            {
+              "code": "CS4239",
+              "name": "Software Security",
+              "credits": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "bza": {
+    "code": "bza",
+    "name": "Business Analytics",
+    "facultyCode": "soc",
+    "requirements": [
+      {
+        "id": "bza-common-curriculum",
+        "name": "Common Curriculum",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "bza-ethics",
+            "name": "Computing Ethics",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "IS1108",
+                "name": "Digital and AI Ethics",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "bza-interdisciplinary",
+            "name": "Interdisciplinary Courses",
+            "description": "Complete 2 interdisciplinary courses",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "CDE2501/EG2501",
+                "name": "Liveable Cities",
+                "credits": 4
+              },
+              {
+                "code": "DTK1234",
+                "name": "Design Thinking",
+                "credits": 4
+              },
+              {
+                "code": "EG1311",
+                "name": "Design and Make",
+                "credits": 4
+              },
+              {
+                "code": "IE2141",
+                "name": "Systems Thinking and Dynamics",
+                "credits": 4
+              },
+              {
+                "code": "PF1101A",
+                "name": "Project Management and Finance",
+                "credits": 4
+              },
+              {
+                "code": "IS1128",
+                "name": "IT, Management and Organisation",
+                "credits": 4
+              },
+              {
+                "code": "IS2218",
+                "name": "Digital Platforms for Businesses",
+                "credits": 4
+              },
+              {
+                "code": "IS2238",
+                "name": "Economics of IT and AI",
+                "credits": 4
+              },
+              {
+                "code": "HSH1000",
+                "name": "The Human Condition",
+                "credits": 4
+              },
+              {
+                "code": "HSS1000",
+                "name": "Understanding Social Complexity",
+                "credits": 4
+              },
+              {
+                "code": "HSA1000",
+                "name": "Asian Interconnections",
+                "credits": 4
+              },
+              {
+                "code": "HSI1000",
+                "name": "How Science Works, Why Science Works",
+                "credits": 4
+              },
+              {
+                "code": "HSI2001",
+                "name": "Scientific Inquiry & Health: Good Science, Bad Science",
+                "credits": 4
+              },
+              {
+                "code": "HSI2002",
+                "name": "Inquiry into Current Sporting Beliefs and Practices",
+                "credits": 4
+              },
+              {
+                "code": "HSI2003",
+                "name": "From DNA to Gene Therapy",
+                "credits": 4
+              },
+              {
+                "code": "HSI2004",
+                "name": "Cell Based Proteins for a Sustainable Future",
+                "credits": 4
+              },
+              {
+                "code": "HSI2005",
+                "name": "Our Science Stories and You",
+                "credits": 4
+              },
+              {
+                "code": "HSI2007",
+                "name": "Deconstructing Food",
+                "credits": 4
+              },
+              {
+                "code": "HSI2008",
+                "name": "A Brief History of Science & Why Things Often Go Wrong",
+                "credits": 4
+              },
+              {
+                "code": "HSI2009",
+                "name": "What is a Planet?",
+                "credits": 4
+              },
+              {
+                "code": "HSI2010",
+                "name": "New Worlds Beyond Earth",
+                "credits": 4
+              },
+              {
+                "code": "HSI2011",
+                "name": "The World of Quantum",
+                "credits": 4
+              },
+              {
+                "code": "HSI2013",
+                "name": "The Science of Music",
+                "credits": 4
+              },
+              {
+                "code": "HSI2014",
+                "name": "Science. Medical Technology and Society",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "bza-crossdisciplinary",
+            "name": "Cross-disciplinary Course",
+            "description": "Complete 1 cross-disciplinary course",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "ACC1701/X/XA-XD",
+                "name": "Accounting for Decision Makers",
+                "credits": 4
+              },
+              {
+                "code": "DAO2703",
+                "name": "Operations and Technology Management",
+                "credits": 4
+              },
+              {
+                "code": "MNO1706X",
+                "name": "Organisational Behavior",
+                "credits": 4
+              },
+              {
+                "code": "SC1101E",
+                "name": "Making Sense of Society",
+                "credits": 4
+              },
+              {
+                "code": "EL1101E",
+                "name": "The Nature of Language",
+                "credits": 4
+              },
+              {
+                "code": "PE2101P",
+                "name": "Introduction to Philosophy, Politics and Economics",
+                "credits": 4
+              },
+              {
+                "code": "GE2103",
+                "name": "Our Planet: An Earth System Science Perspective",
+                "credits": 4
+              },
+              {
+                "code": "XD3103",
+                "name": "Planet Earth",
+                "credits": 4
+              },
+              {
+                "code": "GE3253",
+                "name": "Weather and Climate",
+                "credits": 4
+              },
+              {
+                "code": "GE3255",
+                "name": "Aquatic, Riparian and Coastal Systems",
+                "credits": 4
+              },
+              {
+                "code": "GE3256",
+                "name": "Earth Surface Processes, Landforms and Ecosystems",
+                "credits": 4
+              },
+              {
+                "code": "SPH2002",
+                "name": "Public Health and Epidemiology",
+                "credits": 4
+              },
+              {
+                "code": "SC2226",
+                "name": "Sociology of Mental Health",
+                "credits": 4
+              },
+              {
+                "code": "NUR1113A",
+                "name": "Healthy Ageing and Well-being",
+                "credits": 4
+              },
+              {
+                "code": "CDE2300",
+                "name": "Product Design and Innovation",
+                "credits": 4
+              },
+              {
+                "code": "CDE2310",
+                "name": "Fundamentals of Systems Design",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bza-foundation",
+        "name": "Programme Foundation",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "bza-foundation-mods",
+            "name": "Programme Foundation",
+            "isCompulsory": true,
+            "minCount": 8,
+            "maxCount": 9,
+            "mods": [
+              {
+                "code": "BT2101",
+                "name": "Econometrics Modeling for Business Analytics",
+                "credits": 4
+              },
+              {
+                "code": "BT2102",
+                "name": "Data Management and Visualisation",
+                "credits": 4
+              },
+              {
+                "code": "CS2030",
+                "name": "Programming Methodology II",
+                "credits": 4
+              },
+              {
+                "code": "CS2040",
+                "name": "Data Structures and Algorithms",
+                "credits": 4
+              },
+              {
+                "code": "IS2101",
+                "name": "Business and Technical Communication",
+                "credits": 4
+              },
+              {
+                "code": "BT3103",
+                "name": "Application Systems Development for Business Analytics",
+                "credits": 4
+              },
+              {
+                "code": "IS3103",
+                "name": "Information Systems Leadership and Communication",
+                "credits": 4
+              },
+              {
+                "code": "BT4103",
+                "name": "Business Analytics Capstone Project",
+                "credits": 8
+              },
+              {
+                "code": "BT4101",
+                "name": "B.Sc. Dissertation",
+                "credits": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bza-math",
+        "name": "Mathematics & Sciences",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "bza-math-mods",
+            "name": "Mathematics & Sciences",
+            "isCompulsory": true,
+            "minCount": 3,
+            "maxCount": 3,
+            "mods": [
+              {
+                "code": "MA1521",
+                "name": "Calculus for Computing",
+                "credits": 4
+              },
+              {
+                "code": "MA1522",
+                "name": "Linear Algebra for Computing",
+                "credits": 4
+              },
+              {
+                "code": "ST2334",
+                "name": "Probability and Statistics",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bza-electives",
+        "name": "Programme Electives",
+        "description": "Complete 5 courses (at least 3 at level 4000, at least 3 BT-coded)",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "bza-elec-bizApp",
+            "name": "Business Applications",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 5,
+            "mods": [
+              {
+                "code": "IE3120",
+                "name": "Manufacturing Logistics",
+                "credits": 4
+              },
+              {
+                "code": "IS3150",
+                "name": "Digital Media Marketing",
+                "credits": 4
+              },
+              {
+                "code": "IS3240",
+                "name": "Digital Platform Strategy and Architecture",
+                "credits": 4
+              },
+              {
+                "code": "BT4013",
+                "name": "Analytics for Capital Market Trading and Investment",
+                "credits": 4
+              },
+              {
+                "code": "BT4016",
+                "name": "Risk Analytics for Financial Services",
+                "credits": 4
+              },
+              {
+                "code": "BT4211",
+                "name": "Data-Driven Marketing",
+                "credits": 4
+              },
+              {
+                "code": "BT4212",
+                "name": "Search Engine Optimization and Analytics",
+                "credits": 4
+              },
+              {
+                "code": "DBA4811",
+                "name": "Analytical Tools for Consulting",
+                "credits": 4
+              },
+              {
+                "code": "IS4241",
+                "name": "Social Media Network Analysis",
+                "credits": 4
+              },
+              {
+                "code": "IS4242",
+                "name": "Intelligent Systems and Techniques",
+                "credits": 4
+              },
+              {
+                "code": "IS4250",
+                "name": "IT-enabled Healthcare Solutioning",
+                "credits": 4
+              },
+              {
+                "code": "IS4262",
+                "name": "Digital Product Management",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "bza-elec-analyticsMethods",
+            "name": "Analytics Methods",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 5,
+            "mods": [
+              {
+                "code": "BT3017",
+                "name": "Feature Engineering for Machine Learning",
+                "credits": 4
+              },
+              {
+                "code": "BT3102",
+                "name": "Computational Methods for Business Analytics",
+                "credits": 4
+              },
+              {
+                "code": "BT3104",
+                "name": "Optimization Methods for Business Analytics",
+                "credits": 4
+              },
+              {
+                "code": "CS3243",
+                "name": "Introduction to Artificial Intelligence",
+                "credits": 4
+              },
+              {
+                "code": "CS3244",
+                "name": "Machine Learning",
+                "credits": 4
+              },
+              {
+                "code": "CS4248",
+                "name": "Natural Language Processing",
+                "credits": 4
+              },
+              {
+                "code": "BT4012",
+                "name": "Fraud Analytics",
+                "credits": 4
+              },
+              {
+                "code": "BT4015",
+                "name": "Geospatial Analytics",
+                "credits": 4
+              },
+              {
+                "code": "BT4221",
+                "name": "Advanced Analytics with Big Data Technologies",
+                "credits": 4
+              },
+              {
+                "code": "BT4222",
+                "name": "Mining Web Data for Business Insights",
+                "credits": 4
+              },
+              {
+                "code": "BT4240",
+                "name": "Machine Learning for Predictive Data Analytics",
+                "credits": 4
+              },
+              {
+                "code": "BT4241",
+                "name": "Causal Impact Analytics for Business Applications",
+                "credits": 4
+              },
+              {
+                "code": "IS4241",
+                "name": "Social Media Network Analysis",
+                "credits": 4
+              },
+              {
+                "code": "ST4245",
+                "name": "Statistical Methods for Finance",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "bza-elec-techImplementation",
+            "name": "Technology Implementation",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 5,
+            "mods": [
+              {
+                "code": "IS3107",
+                "name": "Data Engineering",
+                "credits": 4
+              },
+              {
+                "code": "IS3221",
+                "name": "ERP Systems with Analytics Solutions",
+                "credits": 4
+              },
+              {
+                "code": "BT4014",
+                "name": "Analytics Driven Design of Adaptive Systems",
+                "credits": 4
+              },
+              {
+                "code": "BT4301",
+                "name": "Business Analytics Solutions Development and Deployment",
+                "credits": 4
+              },
+              {
+                "code": "IS4226",
+                "name": "Systematic Trading Strategies and Systems",
+                "credits": 4
+              },
+              {
+                "code": "IS4228",
+                "name": "Information Technologies in Financial Services",
+                "credits": 4
+              },
+              {
+                "code": "IS4234",
+                "name": "Governance, Regulation, and Compliance Technology",
+                "credits": 4
+              },
+              {
+                "code": "IS4246",
+                "name": "Smart Systems and AI Governance",
+                "credits": 4
+              },
+              {
+                "code": "IS4302",
+                "name": "Blockchain and Distributed Ledger Technologies",
+                "credits": 4
+              },
+              {
+                "code": "IS4303",
+                "name": "IT-Mediated Financial Solutions and Platforms",
+                "credits": 4
+              }
+            ]
+          }
+        ],
+        "maxTotalCount": 5
+      },
+      {
+        "id": "bza-industry-experience",
+        "name": "Industry Experience",
+        "description": "Choose 12 units of industry experience",
+        "selectionType": "oneOf",
+        "subgroups": [
+          {
+            "id": "bza-industry-6mth",
+            "name": "6-Month Internship (12 units)",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "CP3880",
+                "name": "Advanced Technology Attachment Programme",
+                "credits": 12
+              },
+              {
+                "code": "IS4010",
+                "name": "Digital Transformation Leadership Programme",
+                "credits": 12
+              }
+            ]
+          },
+          {
+            "id": "bza-industry-3mth",
+            "name": "3-Month Internship (6 units each)",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "CP3200",
+                "name": "Internship",
+                "credits": 6
+              },
+              {
+                "code": "CP3202",
+                "name": "Internship II",
+                "credits": 6
+              }
+            ]
+          },
+          {
+            "id": "bza-industry-addon",
+            "name": "Add-on to Internship",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 5,
+            "mods": [
+              {
+                "code": "CP3201",
+                "name": "Industry Seminar",
+                "credits": 2
+              },
+              {
+                "code": "CS4352",
+                "name": "Industry Seminar in Cybersecurity",
+                "credits": 2
+              },
+              {
+                "code": "IS4236",
+                "name": "Cloud Services and Infrastructure Management",
+                "credits": 4
+              },
+              {
+                "code": "IS4243",
+                "name": "Digital Transformation Consulting",
+                "credits": 4
+              },
+              {
+                "code": "BT4301",
+                "name": "Business Analytics Solutions Development and Deployment",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "specialisations": {
+      "minCount": 0,
+      "maxCount": 1,
+      "options": [
+        {
+          "id": "bza-spec-finAnalytics",
+          "name": "Financial Analytics",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "BT3102",
+              "name": "Computational Methods for Business Applications",
+              "credits": 4
+            },
+            {
+              "code": "BT4012",
+              "name": "Fraud Analytics",
+              "credits": 4
+            },
+            {
+              "code": "BT4013",
+              "name": "Analytics for Capital Market Trading and Investment",
+              "credits": 4
+            },
+            {
+              "code": "BT4016",
+              "name": "Risk Analytics for Financial Services",
+              "credits": 4
+            },
+            {
+              "code": "BT4221",
+              "name": "Advanced Analytics with Big Data Technologies",
+              "credits": 4
+            },
+            {
+              "code": "IS4226",
+              "name": "Systematic Trading Strategies and Systems",
+              "credits": 4
+            },
+            {
+              "code": "IS4228",
+              "name": "Information Technologies in Financial Services",
+              "credits": 4
+            },
+            {
+              "code": "IS4234",
+              "name": "Governance, Regulation, and Compliance Technology",
+              "credits": 4
+            },
+            {
+              "code": "IS4302",
+              "name": "Blockchain and Distributed Ledger Technologies",
+              "credits": 4
+            },
+            {
+              "code": "IS4303",
+              "name": "IT-mediated Financial Solutions and Platforms",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "bza-spec-mlAnalytics",
+          "name": "Machine Learning-based Analytics",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "BT3017",
+              "name": "Feature Engineering for Machine Learning",
+              "credits": 4
+            },
+            {
+              "code": "BT4012",
+              "name": "Fraud Analytics",
+              "credits": 4
+            },
+            {
+              "code": "BT4014",
+              "name": "Analytics Driven Design of Adaptive Systems",
+              "credits": 4
+            },
+            {
+              "code": "BT4221",
+              "name": "Advanced Analytics with Big Data Technologies",
+              "credits": 4
+            },
+            {
+              "code": "BT4222",
+              "name": "Mining Web Data for Business Insights",
+              "credits": 4
+            },
+            {
+              "code": "BT4240",
+              "name": "Machine Learning for Predictive Data Analytics",
+              "credits": 4
+            },
+            {
+              "code": "BT4241",
+              "name": "Causal Impact Analytics for Business Applications",
+              "credits": 4
+            },
+            {
+              "code": "BT4301",
+              "name": "Business Analytics Solutions Development and Deployment",
+              "credits": 4
+            },
+            {
+              "code": "CS3243",
+              "name": "Introduction to Artificial Intelligence",
+              "credits": 4
+            },
+            {
+              "code": "CS4248",
+              "name": "Natural Language Processing",
+              "credits": 4
+            },
+            {
+              "code": "IS4246",
+              "name": "Smart Systems and AI Governance",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "bza-spec-marketAnalytics",
+          "name": "Marketing Analytics",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "BT3017",
+              "name": "Feature Engineering for Machine Learning",
+              "credits": 4
+            },
+            {
+              "code": "BT4014",
+              "name": "Analytics Driven Design of Adaptive Systems",
+              "credits": 4
+            },
+            {
+              "code": "BT4015",
+              "name": "Geospatial Analytics",
+              "credits": 4
+            },
+            {
+              "code": "BT4211",
+              "name": "Data-Driven Marketing",
+              "credits": 4
+            },
+            {
+              "code": "BT4212",
+              "name": "Search Engine Optimization and Analytics",
+              "credits": 4
+            },
+            {
+              "code": "BT4222",
+              "name": "Mining Web Data for Business Insights",
+              "credits": 4
+            },
+            {
+              "code": "IS3150",
+              "name": "Digital Media Marketing",
+              "credits": 4
+            },
+            {
+              "code": "IS4241",
+              "name": "Social Media Network Analysis",
+              "credits": 4
+            },
+            {
+              "code": "IS4262",
+              "name": "Digital Product Management",
+              "credits": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "bais": {
+    "code": "bais",
+    "name": "Business Artificial Intelligence Systems",
+    "facultyCode": "soc",
+    "requirements": [
+      {
+        "id": "bais-common-curriculum",
+        "name": "Common Curriculum",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "bais-ethics",
+            "name": "Computing Ethics",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "IS1108",
+                "name": "Digital and AI Ethics",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "bais-interdisciplinary",
+            "name": "Interdisciplinary Courses",
+            "description": "Complete 2 interdisciplinary courses",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "CDE2501/EG2501",
+                "name": "Liveable Cities",
+                "credits": 4
+              },
+              {
+                "code": "DTK1234",
+                "name": "Design Thinking",
+                "credits": 4
+              },
+              {
+                "code": "EG1311",
+                "name": "Design and Make",
+                "credits": 4
+              },
+              {
+                "code": "IE2141",
+                "name": "Systems Thinking and Dynamics",
+                "credits": 4
+              },
+              {
+                "code": "PF1101A",
+                "name": "Project Management and Finance",
+                "credits": 4
+              },
+              {
+                "code": "IS1128",
+                "name": "IT, Management and Organisation",
+                "credits": 4
+              },
+              {
+                "code": "IS2218",
+                "name": "Digital Platforms for Businesses",
+                "credits": 4
+              },
+              {
+                "code": "IS2238",
+                "name": "Economics of IT and AI",
+                "credits": 4
+              },
+              {
+                "code": "HSH1000",
+                "name": "The Human Condition",
+                "credits": 4
+              },
+              {
+                "code": "HSS1000",
+                "name": "Understanding Social Complexity",
+                "credits": 4
+              },
+              {
+                "code": "HSA1000",
+                "name": "Asian Interconnections",
+                "credits": 4
+              },
+              {
+                "code": "HSI1000",
+                "name": "How Science Works, Why Science Works",
+                "credits": 4
+              },
+              {
+                "code": "HSI2001",
+                "name": "Scientific Inquiry & Health: Good Science, Bad Science",
+                "credits": 4
+              },
+              {
+                "code": "HSI2002",
+                "name": "Inquiry into Current Sporting Beliefs and Practices",
+                "credits": 4
+              },
+              {
+                "code": "HSI2003",
+                "name": "From DNA to Gene Therapy",
+                "credits": 4
+              },
+              {
+                "code": "HSI2004",
+                "name": "Cell Based Proteins for a Sustainable Future",
+                "credits": 4
+              },
+              {
+                "code": "HSI2005",
+                "name": "Our Science Stories and You",
+                "credits": 4
+              },
+              {
+                "code": "HSI2007",
+                "name": "Deconstructing Food",
+                "credits": 4
+              },
+              {
+                "code": "HSI2008",
+                "name": "A Brief History of Science & Why Things Often Go Wrong",
+                "credits": 4
+              },
+              {
+                "code": "HSI2009",
+                "name": "What is a Planet?",
+                "credits": 4
+              },
+              {
+                "code": "HSI2010",
+                "name": "New Worlds Beyond Earth",
+                "credits": 4
+              },
+              {
+                "code": "HSI2011",
+                "name": "The World of Quantum",
+                "credits": 4
+              },
+              {
+                "code": "HSI2013",
+                "name": "The Science of Music",
+                "credits": 4
+              },
+              {
+                "code": "HSI2014",
+                "name": "Science. Medical Technology and Society",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "bais-crossdisciplinary",
+            "name": "Cross-disciplinary Course",
+            "description": "Complete 1 cross-disciplinary course",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "ACC1701/X/XA-XD",
+                "name": "Accounting for Decision Makers",
+                "credits": 4
+              },
+              {
+                "code": "DAO2703",
+                "name": "Operations and Technology Management",
+                "credits": 4
+              },
+              {
+                "code": "MNO1706X",
+                "name": "Organisational Behavior",
+                "credits": 4
+              },
+              {
+                "code": "SC1101E",
+                "name": "Making Sense of Society",
+                "credits": 4
+              },
+              {
+                "code": "EL1101E",
+                "name": "The Nature of Language",
+                "credits": 4
+              },
+              {
+                "code": "PE2101P",
+                "name": "Introduction to Philosophy, Politics and Economics",
+                "credits": 4
+              },
+              {
+                "code": "GE2103",
+                "name": "Our Planet: An Earth System Science Perspective",
+                "credits": 4
+              },
+              {
+                "code": "XD3103",
+                "name": "Planet Earth",
+                "credits": 4
+              },
+              {
+                "code": "GE3253",
+                "name": "Weather and Climate",
+                "credits": 4
+              },
+              {
+                "code": "GE3255",
+                "name": "Aquatic, Riparian and Coastal Systems",
+                "credits": 4
+              },
+              {
+                "code": "GE3256",
+                "name": "Earth Surface Processes, Landforms and Ecosystems",
+                "credits": 4
+              },
+              {
+                "code": "SPH2002",
+                "name": "Public Health and Epidemiology",
+                "credits": 4
+              },
+              {
+                "code": "SC2226",
+                "name": "Sociology of Mental Health",
+                "credits": 4
+              },
+              {
+                "code": "NUR1113A",
+                "name": "Healthy Ageing and Well-being",
+                "credits": 4
+              },
+              {
+                "code": "CDE2300",
+                "name": "Product Design and Innovation",
+                "credits": 4
+              },
+              {
+                "code": "CDE2310",
+                "name": "Fundamentals of Systems Design",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bais-foundation",
+        "name": "Programme Foundation",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "bais-foundation-mods",
+            "name": "Programme Foundation",
+            "isCompulsory": true,
+            "minCount": 8,
+            "maxCount": 9,
+            "mods": [
+              {
+                "code": "BT2102",
+                "name": "Data Management and Visualisation",
+                "credits": 4
+              },
+              {
+                "code": "CS2030",
+                "name": "Programming Methodology II",
+                "credits": 4
+              },
+              {
+                "code": "CS2040",
+                "name": "Data Structures and Algorithms",
+                "credits": 4
+              },
+              {
+                "code": "IS2101",
+                "name": "Business and Technical Communication",
+                "credits": 4
+              },
+              {
+                "code": "IS2108",
+                "name": "Full-stack Software Engineering for AI Solutions I",
+                "credits": 4
+              },
+              {
+                "code": "IS2109",
+                "name": "AI and Machine Learning Techniques I",
+                "credits": 4
+              },
+              {
+                "code": "IS3103",
+                "name": "Digital Transformation and Leadership Communication",
+                "credits": 4
+              },
+              {
+                "code": "IS4108",
+                "name": "AI Solutioning Capstone Project",
+                "credits": 8
+              },
+              {
+                "code": "CP4101",
+                "name": "B.Comp Dissertation",
+                "credits": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bais-math",
+        "name": "Mathematics & Sciences",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "bais-math-mods",
+            "name": "Mathematics & Sciences",
+            "isCompulsory": true,
+            "minCount": 3,
+            "maxCount": 3,
+            "mods": [
+              {
+                "code": "MA1521",
+                "name": "Calculus for Computing",
+                "credits": 4
+              },
+              {
+                "code": "MA1522",
+                "name": "Linear Algebra for Computing",
+                "credits": 4
+              },
+              {
+                "code": "ST2334",
+                "name": "Probability and Statistics",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bais-electives",
+        "name": "Programme Electives",
+        "description": "Complete 5 courses (at least 3 at level 4000)",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "bais-elec-digitalBiz",
+            "name": "Digital Business",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 5,
+            "mods": [
+              {
+                "code": "IS3150",
+                "name": "Digital Media Marketing",
+                "credits": 4
+              },
+              {
+                "code": "IS3240",
+                "name": "Digital Platform Strategy and Architecture",
+                "credits": 4
+              },
+              {
+                "code": "IS4262",
+                "name": "Digital Product Management",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "bais-elec-finTech",
+            "name": "Financial Technology",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 5,
+            "mods": [
+              {
+                "code": "IS4226",
+                "name": "Systematic Trading Strategies and Systems",
+                "credits": 4
+              },
+              {
+                "code": "IS4228",
+                "name": "Information Technologies in Financial Services",
+                "credits": 4
+              },
+              {
+                "code": "IS4302",
+                "name": "Blockchain and Distributed Ledger Technologies",
+                "credits": 4
+              },
+              {
+                "code": "IS4303",
+                "name": "IT-Mediated Financial Solutions and Platforms",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "bais-elec-itSolutioning",
+            "name": "IT Solutioning",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 5,
+            "mods": [
+              {
+                "code": "CS2105",
+                "name": "Introduction to Computer Networks",
+                "credits": 4
+              },
+              {
+                "code": "IS2102",
+                "name": "Requirements Analysis for Business IT Systems",
+                "credits": 4
+              },
+              {
+                "code": "IS3108",
+                "name": "Full-stack Software Engineering for AI Solutions II",
+                "credits": 4
+              },
+              {
+                "code": "IS3221",
+                "name": "ERP Systems with Analytics Solutions",
+                "credits": 4
+              },
+              {
+                "code": "IS4100",
+                "name": "IT Project Management",
+                "credits": 4
+              },
+              {
+                "code": "IS4234",
+                "name": "Governance, Regulation, and Compliance Technology",
+                "credits": 4
+              },
+              {
+                "code": "IS4236",
+                "name": "Cloud Services and Infrastructure Management",
+                "credits": 4
+              },
+              {
+                "code": "IS4243",
+                "name": "Digital Transformation Consulting",
+                "credits": 4
+              },
+              {
+                "code": "IS4248",
+                "name": "Digital Business and the Metaverse",
+                "credits": 4
+              },
+              {
+                "code": "IS4250",
+                "name": "IT-enabled Healthcare Solutioning",
+                "credits": 4
+              },
+              {
+                "code": "IS4301",
+                "name": "Agile IT with DevOps",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "bais-elec-aiSolutioning",
+            "name": "AI Solutioning",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 5,
+            "mods": [
+              {
+                "code": "BT3017",
+                "name": "Feature Engineering for Machine Learning",
+                "credits": 4
+              },
+              {
+                "code": "BT4014",
+                "name": "Analytics Driven Design of Adaptive Systems",
+                "credits": 4
+              },
+              {
+                "code": "BT4221",
+                "name": "Advanced Analytics with Big Data Technologies",
+                "credits": 4
+              },
+              {
+                "code": "BT4301",
+                "name": "Business Analytics Solutions and Development",
+                "credits": 4
+              },
+              {
+                "code": "IS3107",
+                "name": "Data Engineering",
+                "credits": 4
+              },
+              {
+                "code": "IS3109",
+                "name": "AI and Machine Learning Techniques II",
+                "credits": 4
+              },
+              {
+                "code": "IS4151",
+                "name": "AIoT Solutions and Development",
+                "credits": 4
+              },
+              {
+                "code": "IS4246",
+                "name": "Smart Systems and AI Governance",
+                "credits": 4
+              },
+              {
+                "code": "IS4400",
+                "name": "Human-AI Interaction",
+                "credits": 4
+              },
+              {
+                "code": "IS4401",
+                "name": "Generative AI and Business Applications",
+                "credits": 4
+              },
+              {
+                "code": "IS4402",
+                "name": "Machine Learning with Unstructured Data",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "bais-elec-itBizInnoEntr",
+            "name": "IT Business Innovation and Entrepreneurship",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 5,
+            "mods": [
+              {
+                "code": "CP3100",
+                "name": "Information Systems and Analytics Research Methodology",
+                "credits": 4
+              },
+              {
+                "code": "IS3251",
+                "name": "Principles of Technology Entrepreneurship",
+                "credits": 4
+              },
+              {
+                "code": "IS4152",
+                "name": "Affective Computing",
+                "credits": 4
+              },
+              {
+                "code": "IS4241",
+                "name": "Social Media Network Analysis",
+                "credits": 4
+              },
+              {
+                "code": "IS4261",
+                "name": "Designing AI-driven Business Innovations",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "bais-elec-itSecAndLegal",
+            "name": "IT Security and Legal Aspects",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 5,
+            "mods": [
+              {
+                "code": "CS2107",
+                "name": "Introduction to Information Security",
+                "credits": 4
+              },
+              {
+                "code": "IFS4101",
+                "name": "Legal Aspects of Information Security",
+                "credits": 4
+              },
+              {
+                "code": "IS4231",
+                "name": "Information Security Management",
+                "credits": 4
+              },
+              {
+                "code": "IS4233",
+                "name": "Legal Aspects of Information Technology",
+                "credits": 4
+              },
+              {
+                "code": "IS4238",
+                "name": "Strategic Cybersecurity",
+                "credits": 4
+              }
+            ]
+          }
+        ],
+        "maxTotalCount": 5
+      },
+      {
+        "id": "bais-industry-experience",
+        "name": "Industry Experience",
+        "description": "Choose 12 units of industry experience",
+        "selectionType": "oneOf",
+        "subgroups": [
+          {
+            "id": "bais-industry-6mth",
+            "name": "6-Month Internship (12 units)",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "CP3880",
+                "name": "Advanced Technology Attachment Programme",
+                "credits": 12
+              },
+              {
+                "code": "IS4010",
+                "name": "Digital Transformation Leadership Programme",
+                "credits": 12
+              }
+            ]
+          },
+          {
+            "id": "bais-industry-3mth",
+            "name": "3-Month Internship (6 units each)",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "CP3200",
+                "name": "Internship",
+                "credits": 6
+              },
+              {
+                "code": "CP3202",
+                "name": "Internship II",
+                "credits": 6
+              }
+            ]
+          },
+          {
+            "id": "bais-industry-addon",
+            "name": "Add-on to Internship",
+            "isCompulsory": false,
+            "minCount": 0,
+            "maxCount": 6,
+            "mods": [
+              {
+                "code": "CP3201",
+                "name": "Industry Seminar",
+                "credits": 2
+              },
+              {
+                "code": "CS4352",
+                "name": "Industry Seminar in Cybersecurity",
+                "credits": 2
+              },
+              {
+                "code": "IS4236",
+                "name": "Cloud Services and Infrastructure Management",
+                "credits": 4
+              },
+              {
+                "code": "IS4243",
+                "name": "Digital Transformation Consulting",
+                "credits": 4
+              },
+              {
+                "code": "IS4301",
+                "name": "Agile IT with DevOps",
+                "credits": 4
+              },
+              {
+                "code": "BT4301",
+                "name": "Business Analytics Solutions Development and Deployment",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "specialisations": {
+      "minCount": 0,
+      "maxCount": 1,
+      "options": [
+        {
+          "id": "bais-spec-aiGovAndMgt",
+          "name": "Artificial Intelligence (AI) Governance and Management",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "IS4233",
+              "name": "Legal Aspects of Information Technology",
+              "credits": 4
+            },
+            {
+              "code": "IS4234",
+              "name": "Governance, Regulation, and Compliance Technology",
+              "credits": 4
+            },
+            {
+              "code": "IS4236",
+              "name": "Cloud Services and Infrastructure Management",
+              "credits": 4
+            },
+            {
+              "code": "IS4238",
+              "name": "Strategic Cybersecurity",
+              "credits": 4
+            },
+            {
+              "code": "IS4243",
+              "name": "Digital Transformation Consulting",
+              "credits": 4
+            },
+            {
+              "code": "IS4246",
+              "name": "Smart Systems and AI Governance",
+              "credits": 4
+            },
+            {
+              "code": "IS4400",
+              "name": "Human-AI Interaction",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "bais-spec-digiProdAndPlatformMgt",
+          "name": "Digital Product and Platform Management",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "IS3150",
+              "name": "Digital Media Marketing",
+              "credits": 4
+            },
+            {
+              "code": "IS3240",
+              "name": "Digital Platform Strategy and Architecture",
+              "credits": 4
+            },
+            {
+              "code": "IS4233",
+              "name": "Legal Aspects of Information Technology",
+              "credits": 4
+            },
+            {
+              "code": "IS4236",
+              "name": "Cloud Services and Infrastructure Management",
+              "credits": 4
+            },
+            {
+              "code": "IS4241",
+              "name": "Social Media Network Analysis",
+              "credits": 4
+            },
+            {
+              "code": "IS4243",
+              "name": "Digital Transformation Consulting",
+              "credits": 4
+            },
+            {
+              "code": "IS4250",
+              "name": "IT-enabled Healthcare Solutioning",
+              "credits": 4
+            },
+            {
+              "code": "IS4261",
+              "name": "Designing AI-driven Business Innovations",
+              "credits": 4
+            },
+            {
+              "code": "IS4262",
+              "name": "Digital Product Management",
+              "credits": 4
+            }
+          ]
+        },
+        {
+          "id": "bais-spec-finTech",
+          "name": "Financial Technology",
+          "isCompulsory": false,
+          "minCount": 0,
+          "maxCount": 5,
+          "mods": [
+            {
+              "code": "BT4014",
+              "name": "Analytics Driven Design of Adaptive Systems",
+              "credits": 4
+            },
+            {
+              "code": "IS3107",
+              "name": "Data Engineering",
+              "credits": 4
+            },
+            {
+              "code": "IS4226",
+              "name": "Systematic Trading Strategies and Systems",
+              "credits": 4
+            },
+            {
+              "code": "IS4228",
+              "name": "Information Technologies in Financial Services",
+              "credits": 4
+            },
+            {
+              "code": "IS4234",
+              "name": "Governance, Regulation, and Compliance Technology",
+              "credits": 4
+            },
+            {
+              "code": "IS4246",
+              "name": "Smart Systems and AI Governance",
+              "credits": 4
+            },
+            {
+              "code": "IS4302",
+              "name": "Blockchain and Distributed Ledger Technologies",
+              "credits": 4
+            },
+            {
+              "code": "IS4303",
+              "name": "IT-Mediated Financial Solutions and Platforms",
+              "credits": 4
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ai": {
+    "code": "ai",
+    "name": "Artificial Intelligence",
+    "facultyCode": "soc",
+    "requirements": [
+      {
+        "id": "ai-common-curriculum",
+        "name": "Common Curriculum",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "ai-ethics",
+            "name": "Computing Ethics",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "IS1108",
+                "name": "Digital and AI Ethics",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "ai-interdisciplinary",
+            "name": "Interdisciplinary Courses",
+            "description": "Complete 2 interdisciplinary courses",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "CDE2501/EG2501",
+                "name": "Liveable Cities",
+                "credits": 4
+              },
+              {
+                "code": "DTK1234",
+                "name": "Design Thinking",
+                "credits": 4
+              },
+              {
+                "code": "EG1311",
+                "name": "Design and Make",
+                "credits": 4
+              },
+              {
+                "code": "IE2141",
+                "name": "Systems Thinking and Dynamics",
+                "credits": 4
+              },
+              {
+                "code": "PF1101A",
+                "name": "Project Management and Finance",
+                "credits": 4
+              },
+              {
+                "code": "IS1128",
+                "name": "IT, Management and Organisation",
+                "credits": 4
+              },
+              {
+                "code": "IS2218",
+                "name": "Digital Platforms for Businesses",
+                "credits": 4
+              },
+              {
+                "code": "IS2238",
+                "name": "Economics of IT and AI",
+                "credits": 4
+              },
+              {
+                "code": "HSH1000",
+                "name": "The Human Condition",
+                "credits": 4
+              },
+              {
+                "code": "HSS1000",
+                "name": "Understanding Social Complexity",
+                "credits": 4
+              },
+              {
+                "code": "HSA1000",
+                "name": "Asian Interconnections",
+                "credits": 4
+              },
+              {
+                "code": "HSI1000",
+                "name": "How Science Works, Why Science Works",
+                "credits": 4
+              },
+              {
+                "code": "HSI2001",
+                "name": "Scientific Inquiry & Health: Good Science, Bad Science",
+                "credits": 4
+              },
+              {
+                "code": "HSI2002",
+                "name": "Inquiry into Current Sporting Beliefs and Practices",
+                "credits": 4
+              },
+              {
+                "code": "HSI2003",
+                "name": "From DNA to Gene Therapy",
+                "credits": 4
+              },
+              {
+                "code": "HSI2004",
+                "name": "Cell Based Proteins for a Sustainable Future",
+                "credits": 4
+              },
+              {
+                "code": "HSI2005",
+                "name": "Our Science Stories and You",
+                "credits": 4
+              },
+              {
+                "code": "HSI2007",
+                "name": "Deconstructing Food",
+                "credits": 4
+              },
+              {
+                "code": "HSI2008",
+                "name": "A Brief History of Science & Why Things Often Go Wrong",
+                "credits": 4
+              },
+              {
+                "code": "HSI2009",
+                "name": "What is a Planet?",
+                "credits": 4
+              },
+              {
+                "code": "HSI2010",
+                "name": "New Worlds Beyond Earth",
+                "credits": 4
+              },
+              {
+                "code": "HSI2011",
+                "name": "The World of Quantum",
+                "credits": 4
+              },
+              {
+                "code": "HSI2013",
+                "name": "The Science of Music",
+                "credits": 4
+              },
+              {
+                "code": "HSI2014",
+                "name": "Science. Medical Technology and Society",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "ai-crossdisciplinary",
+            "name": "Cross-disciplinary Course",
+            "description": "Complete 1 cross-disciplinary course",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "ACC1701/X/XA-XD",
+                "name": "Accounting for Decision Makers",
+                "credits": 4
+              },
+              {
+                "code": "DAO2703",
+                "name": "Operations and Technology Management",
+                "credits": 4
+              },
+              {
+                "code": "MNO1706X",
+                "name": "Organisational Behavior",
+                "credits": 4
+              },
+              {
+                "code": "SC1101E",
+                "name": "Making Sense of Society",
+                "credits": 4
+              },
+              {
+                "code": "EL1101E",
+                "name": "The Nature of Language",
+                "credits": 4
+              },
+              {
+                "code": "PE2101P",
+                "name": "Introduction to Philosophy, Politics and Economics",
+                "credits": 4
+              },
+              {
+                "code": "GE2103",
+                "name": "Our Planet: An Earth System Science Perspective",
+                "credits": 4
+              },
+              {
+                "code": "XD3103",
+                "name": "Planet Earth",
+                "credits": 4
+              },
+              {
+                "code": "GE3253",
+                "name": "Weather and Climate",
+                "credits": 4
+              },
+              {
+                "code": "GE3255",
+                "name": "Aquatic, Riparian and Coastal Systems",
+                "credits": 4
+              },
+              {
+                "code": "GE3256",
+                "name": "Earth Surface Processes, Landforms and Ecosystems",
+                "credits": 4
+              },
+              {
+                "code": "SPH2002",
+                "name": "Public Health and Epidemiology",
+                "credits": 4
+              },
+              {
+                "code": "SC2226",
+                "name": "Sociology of Mental Health",
+                "credits": 4
+              },
+              {
+                "code": "NUR1113A",
+                "name": "Healthy Ageing and Well-being",
+                "credits": 4
+              },
+              {
+                "code": "CDE2300",
+                "name": "Product Design and Innovation",
+                "credits": 4
+              },
+              {
+                "code": "CDE2310",
+                "name": "Fundamentals of Systems Design",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ai-foundation",
+        "name": "AI Foundation",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "ai-foundation-mods",
+            "name": "AI Foundation",
+            "isCompulsory": true,
+            "minCount": 10,
+            "maxCount": 11,
+            "mods": [
+              {
+                "code": "CS2030S",
+                "name": "Programming Methodology II",
+                "credits": 4
+              },
+              {
+                "code": "CS2040S",
+                "name": "Data Structures and Algorithms",
+                "credits": 4
+              },
+              {
+                "code": "CS2101",
+                "name": "Effective Communication for Computing Professionals",
+                "credits": 4
+              },
+              {
+                "code": "CS2103T",
+                "name": "Software Engineering",
+                "credits": 4
+              },
+              {
+                "code": "CS3230",
+                "name": "Design and Analysis of Algorithms",
+                "credits": 4
+              },
+              {
+                "code": "CS2109S",
+                "name": "Introduction to AI and Machine Learning",
+                "credits": 4
+              },
+              {
+                "code": "CS3263",
+                "name": "Foundations of Artificial Intelligence",
+                "credits": 4
+              },
+              {
+                "code": "CS3264",
+                "name": "Foundations of Machine Learning",
+                "credits": 4
+              },
+              {
+                "code": "CS3268",
+                "name": "Responsible AI: from Algorithms to Impact",
+                "credits": 4
+              },
+              {
+                "code": "CS4243",
+                "name": "Computer Vision and Pattern Recognition",
+                "credits": 4
+              },
+              {
+                "code": "CS4248",
+                "name": "Natural Language Processing",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ai-math",
+        "name": "Mathematics & Sciences",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "ai-math-mods",
+            "name": "Mathematics & Sciences",
+            "isCompulsory": true,
+            "minCount": 5,
+            "maxCount": 5,
+            "mods": [
+              {
+                "code": "CS1231S",
+                "name": "Discrete Structures",
+                "credits": 4
+              },
+              {
+                "code": "CS2251",
+                "name": "Optimization for Machine Learning",
+                "credits": 4
+              },
+              {
+                "code": "MA1521",
+                "name": "Calculus for Computing",
+                "credits": 4
+              },
+              {
+                "code": "MA1522",
+                "name": "Linear Algebra for Computing",
+                "credits": 4
+              },
+              {
+                "code": "ST2334",
+                "name": "Probability and Statistics",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ai-technical-electives",
+        "name": "Technical Electives",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "ai-technical-electives-mods",
+            "name": "Technical Electives",
+            "isCompulsory": false,
+            "minCount": 3,
+            "maxCount": 10,
+            "mods": [
+              {
+                "code": "CS4220",
+                "name": "Knowledge Discovery Methods in Bioinformatics",
+                "credits": 4
+              },
+              {
+                "code": "CS4225",
+                "name": "Big Data Systems for Data Science",
+                "credits": 4
+              },
+              {
+                "code": "CS4240",
+                "name": "Interaction Design for Virtual and Augmented Reality",
+                "credits": 4
+              },
+              {
+                "code": "CS4244",
+                "name": "Knowledge Representation and Reasoning",
+                "credits": 4
+              },
+              {
+                "code": "CS4246",
+                "name": "AI Planning and Decision Making",
+                "credits": 4
+              },
+              {
+                "code": "CS4261",
+                "name": "Algorithmic Mechanism Design",
+                "credits": 4
+              },
+              {
+                "code": "CS4262",
+                "name": "Machine Learning Systems",
+                "credits": 4
+              },
+              {
+                "code": "CS4347",
+                "name": "Sound and Music Computing",
+                "credits": 4
+              },
+              {
+                "code": "CS4277",
+                "name": "3D Computer Vision",
+                "credits": 4
+              },
+              {
+                "code": "CS4278",
+                "name": "Intelligent Robots: Algorithms and Systems",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ai-industry-experience",
+        "name": "Industry Experience",
+        "description": "Choose 12 units of industry experience",
+        "selectionType": "oneOf",
+        "subgroups": [
+          {
+            "id": "ai-industry-6mth",
+            "name": "6-Month Internship (12 units)",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "CP3880",
+                "name": "Advanced Technology Attachment Programme",
+                "credits": 12
+              },
+              {
+                "code": "IS4010",
+                "name": "Digital Transformation Leadership Programme",
+                "credits": 12
+              },
+              {
+                "code": "ETP3201L",
+                "name": "Innovation & Enterprise Internship",
+                "credits": 12
+              }
+            ]
+          },
+          {
+            "id": "ai-industry-3mth",
+            "name": "3-Month Internship (6 units each)",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "CP3200",
+                "name": "Internship",
+                "credits": 6
+              },
+              {
+                "code": "CP3202",
+                "name": "Internship II",
+                "credits": 6
+              },
+              {
+                "code": "CP3107",
+                "name": "Computing for Social Service Agencies I",
+                "credits": 6
+              },
+              {
+                "code": "CP3110",
+                "name": "Computing for Social Service Agencies II",
+                "credits": 6
+              },
+              {
+                "code": "ETP3205",
+                "name": "Innovation & Enterprise Internship",
+                "credits": 6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "is": {
+    "code": "is",
+    "name": "Information Security",
+    "facultyCode": "soc",
+    "requirements": [
+      {
+        "id": "is-common-curriculum",
+        "name": "Common Curriculum",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "is-ethics",
+            "name": "Computing Ethics",
+            "isCompulsory": true,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "IS1108",
+                "name": "Digital and AI Ethics",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "is-interdisciplinary",
+            "name": "Interdisciplinary Courses",
+            "description": "Complete 2 interdisciplinary courses",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "CDE2501/EG2501",
+                "name": "Liveable Cities",
+                "credits": 4
+              },
+              {
+                "code": "DTK1234",
+                "name": "Design Thinking",
+                "credits": 4
+              },
+              {
+                "code": "EG1311",
+                "name": "Design and Make",
+                "credits": 4
+              },
+              {
+                "code": "IE2141",
+                "name": "Systems Thinking and Dynamics",
+                "credits": 4
+              },
+              {
+                "code": "PF1101A",
+                "name": "Project Management and Finance",
+                "credits": 4
+              },
+              {
+                "code": "IS1128",
+                "name": "IT, Management and Organisation",
+                "credits": 4
+              },
+              {
+                "code": "IS2218",
+                "name": "Digital Platforms for Businesses",
+                "credits": 4
+              },
+              {
+                "code": "IS2238",
+                "name": "Economics of IT and AI",
+                "credits": 4
+              },
+              {
+                "code": "HSH1000",
+                "name": "The Human Condition",
+                "credits": 4
+              },
+              {
+                "code": "HSS1000",
+                "name": "Understanding Social Complexity",
+                "credits": 4
+              },
+              {
+                "code": "HSA1000",
+                "name": "Asian Interconnections",
+                "credits": 4
+              },
+              {
+                "code": "HSI1000",
+                "name": "How Science Works, Why Science Works",
+                "credits": 4
+              },
+              {
+                "code": "HSI2001",
+                "name": "Scientific Inquiry & Health: Good Science, Bad Science",
+                "credits": 4
+              },
+              {
+                "code": "HSI2002",
+                "name": "Inquiry into Current Sporting Beliefs and Practices",
+                "credits": 4
+              },
+              {
+                "code": "HSI2003",
+                "name": "From DNA to Gene Therapy",
+                "credits": 4
+              },
+              {
+                "code": "HSI2004",
+                "name": "Cell Based Proteins for a Sustainable Future",
+                "credits": 4
+              },
+              {
+                "code": "HSI2005",
+                "name": "Our Science Stories and You",
+                "credits": 4
+              },
+              {
+                "code": "HSI2007",
+                "name": "Deconstructing Food",
+                "credits": 4
+              },
+              {
+                "code": "HSI2008",
+                "name": "A Brief History of Science & Why Things Often Go Wrong",
+                "credits": 4
+              },
+              {
+                "code": "HSI2009",
+                "name": "What is a Planet?",
+                "credits": 4
+              },
+              {
+                "code": "HSI2010",
+                "name": "New Worlds Beyond Earth",
+                "credits": 4
+              },
+              {
+                "code": "HSI2011",
+                "name": "The World of Quantum",
+                "credits": 4
+              },
+              {
+                "code": "HSI2013",
+                "name": "The Science of Music",
+                "credits": 4
+              },
+              {
+                "code": "HSI2014",
+                "name": "Science. Medical Technology and Society",
+                "credits": 4
+              }
+            ]
+          },
+          {
+            "id": "is-crossdisciplinary",
+            "name": "Cross-disciplinary Course",
+            "description": "Complete 1 cross-disciplinary course",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "ACC1701/X/XA-XD",
+                "name": "Accounting for Decision Makers",
+                "credits": 4
+              },
+              {
+                "code": "DAO2703",
+                "name": "Operations and Technology Management",
+                "credits": 4
+              },
+              {
+                "code": "MNO1706X",
+                "name": "Organisational Behavior",
+                "credits": 4
+              },
+              {
+                "code": "SC1101E",
+                "name": "Making Sense of Society",
+                "credits": 4
+              },
+              {
+                "code": "EL1101E",
+                "name": "The Nature of Language",
+                "credits": 4
+              },
+              {
+                "code": "PE2101P",
+                "name": "Introduction to Philosophy, Politics and Economics",
+                "credits": 4
+              },
+              {
+                "code": "GE2103",
+                "name": "Our Planet: An Earth System Science Perspective",
+                "credits": 4
+              },
+              {
+                "code": "XD3103",
+                "name": "Planet Earth",
+                "credits": 4
+              },
+              {
+                "code": "GE3253",
+                "name": "Weather and Climate",
+                "credits": 4
+              },
+              {
+                "code": "GE3255",
+                "name": "Aquatic, Riparian and Coastal Systems",
+                "credits": 4
+              },
+              {
+                "code": "GE3256",
+                "name": "Earth Surface Processes, Landforms and Ecosystems",
+                "credits": 4
+              },
+              {
+                "code": "SPH2002",
+                "name": "Public Health and Epidemiology",
+                "credits": 4
+              },
+              {
+                "code": "SC2226",
+                "name": "Sociology of Mental Health",
+                "credits": 4
+              },
+              {
+                "code": "NUR1113A",
+                "name": "Healthy Ageing and Well-being",
+                "credits": 4
+              },
+              {
+                "code": "CDE2300",
+                "name": "Product Design and Innovation",
+                "credits": 4
+              },
+              {
+                "code": "CDE2310",
+                "name": "Fundamentals of Systems Design",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "is-foundation",
+        "name": "Computer Science Foundation",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "is-foundation-mods",
+            "name": "Computer Science Foundation",
+            "isCompulsory": true,
+            "minCount": 8,
+            "maxCount": 8,
+            "mods": [
+              {
+                "code": "CS1231S",
+                "name": "Discrete Structures",
+                "credits": 4
+              },
+              {
+                "code": "CS2030",
+                "name": "Programming Methodology II",
+                "credits": 4
+              },
+              {
+                "code": "CS2040C",
+                "name": "Data Structures and Algorithms",
+                "credits": 4
+              },
+              {
+                "code": "CS2100",
+                "name": "Computer Organisation",
+                "credits": 4
+              },
+              {
+                "code": "CS2101",
+                "name": "Effective Communication for Computing Professionals",
+                "credits": 4
+              },
+              {
+                "code": "CS2103T",
+                "name": "Software Engineering",
+                "credits": 4
+              },
+              {
+                "code": "CS2105",
+                "name": "Introduction to Computer Networks",
+                "credits": 4
+              },
+              {
+                "code": "CS2106",
+                "name": "Introduction to Operating Systems",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "is-math",
+        "name": "Mathematics & Sciences",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "is-math-mods",
+            "name": "Mathematics & Sciences",
+            "isCompulsory": true,
+            "minCount": 3,
+            "maxCount": 3,
+            "mods": [
+              {
+                "code": "MA1521",
+                "name": "Calculus for Computing",
+                "credits": 4
+              },
+              {
+                "code": "MA1522",
+                "name": "Linear Algebra for Computing",
+                "credits": 4
+              },
+              {
+                "code": "ST2334",
+                "name": "Probability and Statistics",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "is-major-reqs",
+        "name": "Information Security Requirements",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "is-major-reqs-mods",
+            "name": "Information Security Requirements",
+            "isCompulsory": true,
+            "minCount": 4,
+            "maxCount": 6,
+            "mods": [
+              {
+                "code": "CS2107",
+                "name": "Introduction to Information Security",
+                "credits": 4
+              },
+              {
+                "code": "CS3235",
+                "name": "Computer Security",
+                "credits": 4
+              },
+              {
+                "code": "IFS4205",
+                "name": "Information Security Capstone Project",
+                "credits": 8
+              },
+              {
+                "code": "CS4238",
+                "name": "Computer Security Practice",
+                "credits": 4
+              },
+              {
+                "code": "IFS4103",
+                "name": "Penetration Testing Practice",
+                "credits": 4
+              },
+              {
+                "code": "IS4231",
+                "name": "Information Security Management",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "is-technical-electives",
+        "name": "Information Security Electives",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "is-technical-electives-mods",
+            "name": "Information Security Electives",
+            "isCompulsory": false,
+            "minCount": 3,
+            "maxCount": 20,
+            "mods": [
+              {
+                "code": "CS4230",
+                "name": "Foundations of Modern Cryptography",
+                "credits": 4
+              },
+              {
+                "code": "CS4236",
+                "name": "Cryptography Theory and Practice",
+                "credits": 4
+              },
+              {
+                "code": "MA4261",
+                "name": "Coding and Cryptography",
+                "credits": 4
+              },
+              {
+                "code": "CS4238",
+                "name": "Computer Security Practice",
+                "credits": 4
+              },
+              {
+                "code": "CS4239",
+                "name": "Software Security",
+                "credits": 4
+              },
+              {
+                "code": "CS4257",
+                "name": "Algorithmic Foundations of Privacy",
+                "credits": 4
+              },
+              {
+                "code": "CS4276",
+                "name": "IoT Security",
+                "credits": 4
+              },
+              {
+                "code": "CS5231",
+                "name": "Systems Security",
+                "credits": 4
+              },
+              {
+                "code": "CS5321",
+                "name": "Network Security",
+                "credits": 4
+              },
+              {
+                "code": "CS5322",
+                "name": "Database Security",
+                "credits": 4
+              },
+              {
+                "code": "CS5331",
+                "name": "Web Security",
+                "credits": 4
+              },
+              {
+                "code": "CS5332",
+                "name": "Biometric Authentication",
+                "credits": 4
+              },
+              {
+                "code": "IFS4101",
+                "name": "Legal Aspects of Information Security",
+                "credits": 4
+              },
+              {
+                "code": "IFS4102",
+                "name": "Digital Forensics",
+                "credits": 4
+              },
+              {
+                "code": "IFS4103",
+                "name": "Penetration Testing Practice",
+                "credits": 4
+              },
+              {
+                "code": "IS4204",
+                "name": "IT Governance",
+                "credits": 4
+              },
+              {
+                "code": "IS4233",
+                "name": "Legal Aspects of Information Technology",
+                "credits": 4
+              },
+              {
+                "code": "IS4234",
+                "name": "Governance, Regulation, and Compliance Technology",
+                "credits": 4
+              },
+              {
+                "code": "IS4238",
+                "name": "Strategic Cybersecurity",
+                "credits": 4
+              },
+              {
+                "code": "IS4302",
+                "name": "Blockchain and Distributed Ledger Technologies",
+                "credits": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "is-industry-experience",
+        "name": "Industry Experience",
+        "description": "Choose 12 units of industry experience",
+        "selectionType": "oneOf",
+        "subgroups": [
+          {
+            "id": "is-industry-6mth",
+            "name": "6-Month Internship (12 units)",
+            "isCompulsory": false,
+            "minCount": 1,
+            "maxCount": 1,
+            "mods": [
+              {
+                "code": "CP3880",
+                "name": "Advanced Technology Attachment Programme",
+                "credits": 12
+              },
+              {
+                "code": "IS4010",
+                "name": "Digital Transformation Leadership Programme",
+                "credits": 12
+              },
+              {
+                "code": "TR3202",
+                "name": "Start-up Internship Programme",
+                "credits": 12
+              }
+            ]
+          },
+          {
+            "id": "is-industry-3mth",
+            "name": "3-Month Internship (6 units each)",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              {
+                "code": "CP3200",
+                "name": "Internship",
+                "credits": 6
+              },
+              {
+                "code": "CP3202",
+                "name": "Internship II",
+                "credits": 6
+              },
+              {
+                "code": "CP3107",
+                "name": "Computing for Social Service Agencies I",
+                "credits": 6
+              },
+              {
+                "code": "CP3110",
+                "name": "Computing for Social Service Agencies II",
+                "credits": 6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

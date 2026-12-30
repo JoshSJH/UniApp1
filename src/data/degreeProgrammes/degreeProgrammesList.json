@@ -1,0 +1,29 @@
+[
+  {
+    "name": "School of Computing",
+    "code": "soc",
+    "subtypes": [
+      { "name": "Computer Science", "code": "cs", "subtypes": [] },
+      { "name": "Business Analytics", "code": "bza", "subtypes": [] },
+      { "name": "Business Artificial Intelligence Systems", "code": "bais", "subtypes": [] },
+      { "name": "Artificial Intelligence", "code": "ai", "subtypes": [] },
+      { "name": "Information Security", "code": "is", "subtypes": [] }
+    ]
+  },
+  {
+    "name": "College of Humanities and Sciences",
+    "code": "chs",
+    "subtypes": [
+      { "name": "Data Science and Analytics", "code": "dsa", "subtypes": [] },
+      { "name": "Economics", "code": "econ", "subtypes": [] }
+    ]
+  },
+  {
+    "name": "College of Design and Engineering",
+    "code": "cde",
+    "subtypes": [
+      { "name": "Computer Engineering", "code": "ceg", "subtypes": [] },
+      { "name": "Industrial and Systems Engineering", "code": "ise", "subtypes": [] }
+    ]
+  }
+]

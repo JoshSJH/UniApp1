@@ -1,0 +1,259 @@
+{
+  "econ-2m": {
+    "code": "econ-2m",
+    "name": "Economics (Second Major)",
+    "facultyCode": "chs",
+    "requirements": [
+      {
+        "id": "econ-2m-core",
+        "name": "Core Courses",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "econ-2m-core-mods",
+            "name": "Essential Economics Courses",
+            "isCompulsory": true,
+            "minCount": 8,
+            "maxCount": 8,
+            "mods": [
+              { "code": "EC1101E", "name": "Introduction to Economic Analysis", "credits": 4 },
+              { "code": "EC2101", "name": "Microeconomic Analysis I", "credits": 4 },
+              { "code": "EC2102", "name": "Macroeconomic Analysis I", "credits": 4 },
+              { "code": "EC2104", "name": "Quantitative Methods for Economic Analysis", "credits": 4 },
+              { "code": "EC2303", "name": "Foundations for Econometrics", "credits": 4 },
+              { "code": "EC3101", "name": "Microeconomic Analysis II", "credits": 4 },
+              { "code": "EC3102", "name": "Macroeconomic Analysis II", "credits": 4 },
+              { "code": "EC3303", "name": "Econometrics I", "credits": 4 }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "econ-2m-electives",
+        "name": "Economics Electives",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "econ-2m-electives-mods",
+            "name": "Level 3000/4000 EC Electives",
+            "isCompulsory": false,
+            "minCount": 2,
+            "maxCount": 2,
+            "mods": [
+              { "code": "EC3304", "name": "Econometrics II", "credits": 4 },
+              { "code": "EC3312", "name": "Game Theory & Applications to Economics", "credits": 4 },
+              { "code": "EC3332", "name": "Money and Banking I", "credits": 4 },
+              { "code": "EC3333", "name": "Financial Economics I", "credits": 4 },
+              { "code": "EC3342", "name": "International Trade I", "credits": 4 },
+              { "code": "EC4303", "name": "Econometrics III", "credits": 4 },
+              { "code": "EC4333", "name": "Financial Economics II", "credits": 4 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "qf-2m": {
+    "code": "qf-2m",
+    "name": "Quantitative Finance (Second Major)",
+    "facultyCode": "chs",
+    "requirements": [
+      {
+        "id": "qf-2m-core",
+        "name": "Core Courses",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "qf-2m-core-mods",
+            "name": "Essential Quantitative Finance Courses",
+            "isCompulsory": true,
+            "minCount": 7,
+            "maxCount": 7,
+            "mods": [
+              { "code": "QF1100", "name": "Introduction to Quantitative Finance", "credits": 4 },
+              { "code": "MA2001", "name": "Linear Algebra I", "credits": 4 },
+              { "code": "MA2002", "name": "Calculus", "credits": 4 },
+              { "code": "ST2131", "name": "Probability", "credits": 4 },
+              { "code": "QF2104", "name": "Fundamentals of Quantitative Finance", "credits": 4 },
+              { "code": "QF3101", "name": "Investment Instruments: Theory and Computation", "credits": 4 },
+              { "code": "QF3103", "name": "Advanced Mathematics in Quantitative Finance", "credits": 4 }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "qf-2m-electives",
+        "name": "QF Electives",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "qf-2m-electives-mods",
+            "name": "Elective Courses",
+            "isCompulsory": false,
+            "minCount": 3,
+            "maxCount": 3,
+            "mods": [
+              { "code": "QF4102", "name": "Financial Modelling and Computation", "credits": 4 },
+              { "code": "QF4103", "name": "Mathematical Models of Assets and Derivatives", "credits": 4 },
+              { "code": "QF4205", "name": "Quantitative Risk Management", "credits": 4 },
+              { "code": "ST3131", "name": "Regression Analysis", "credits": 4 },
+              { "code": "ST4245", "name": "Statistical Methods for Finance", "credits": 4 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "da-2m": {
+    "code": "da-2m",
+    "name": "Data Analytics (Second Major)",
+    "facultyCode": "chs",
+    "requirements": [
+      {
+        "id": "da-2m-core",
+        "name": "Core Courses",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "da-2m-core-mods",
+            "name": "Essential Data Analytics Courses",
+            "isCompulsory": true,
+            "minCount": 6,
+            "maxCount": 6,
+            "mods": [
+              { "code": "DSA1101", "name": "Introduction to Data Science", "credits": 4 },
+              { "code": "CS2040", "name": "Data Structures and Algorithms", "credits": 4 },
+              { "code": "ST2131", "name": "Probability", "credits": 4 },
+              { "code": "DSA2101", "name": "Essential Data Analytics Tools: Data Visualisation", "credits": 4 },
+              { "code": "DSA2102", "name": "Essential Data Analytics Tools: Numerical Computation", "credits": 4 },
+              { "code": "DSA3101", "name": "Data Science in Practice", "credits": 4 }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "da-2m-electives",
+        "name": "Data Analytics Electives",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "da-2m-electives-mods",
+            "name": "Elective Courses",
+            "isCompulsory": false,
+            "minCount": 4,
+            "maxCount": 4,
+            "mods": [
+              { "code": "DSA3102", "name": "Essential Data Analytics Tools: Convex Optimisation", "credits": 4 },
+              { "code": "DSA4211", "name": "High-Dimensional Statistical Analysis", "credits": 4 },
+              { "code": "DSA4212", "name": "Optimisation for Large-Scale Data-Driven Inference", "credits": 4 },
+              { "code": "ST3131", "name": "Regression Analysis", "credits": 4 },
+              { "code": "ST3248", "name": "Statistical Learning I", "credits": 4 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "mgt-2m": {
+    "code": "mgt-2m",
+    "name": "Management (Second Major)",
+    "facultyCode": "biz",
+    "requirements": [
+      {
+        "id": "mgt-2m-core",
+        "name": "Business Core",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "mgt-2m-core-mods",
+            "name": "Essential Management Courses",
+            "isCompulsory": true,
+            "minCount": 6,
+            "maxCount": 6,
+            "mods": [
+              { "code": "ACC1701X", "name": "Accounting for Decision Makers", "credits": 4 },
+              { "code": "BSP1702X", "name": "Legal Environment of Business", "credits": 4 },
+              { "code": "DAO1704X", "name": "Decision Analytics using Spreadsheets", "credits": 4 },
+              { "code": "FIN2704X", "name": "Finance", "credits": 4 },
+              { "code": "MKT1705X", "name": "Principles of Marketing", "credits": 4 },
+              { "code": "MNO1706X", "name": "Organisational Behavior", "credits": 4 }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mgt-2m-electives",
+        "name": "Business Electives",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "mgt-2m-electives-mods",
+            "name": "Level 2000/3000 Business Electives",
+            "isCompulsory": false,
+            "minCount": 4,
+            "maxCount": 4,
+            "mods": [
+              { "code": "BSP2701", "name": "Global Economy", "credits": 4 },
+              { "code": "DAO2703", "name": "Operations and Technology Management", "credits": 4 },
+              { "code": "FIN3701", "name": "Corporate Finance", "credits": 4 },
+              { "code": "FIN3702", "name": "Investment Analysis and Portfolio Management", "credits": 4 },
+              { "code": "MKT2711", "name": "Marketing Venture Challenge", "credits": 4 },
+              { "code": "MNO2705", "name": "Leadership and Decision Making under Uncertainty", "credits": 4 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cs-2m": {
+    "code": "cs-2m",
+    "name": "Computer Science (Second Major)",
+    "facultyCode": "soc",
+    "requirements": [
+      {
+        "id": "cs-2m-core",
+        "name": "Core Courses",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "cs-2m-core-mods",
+            "name": "Essential CS Courses",
+            "isCompulsory": true,
+            "minCount": 6,
+            "maxCount": 6,
+            "mods": [
+              { "code": "CS1101S", "name": "Programming Methodology", "credits": 4 },
+              { "code": "CS1231S", "name": "Discrete Structures", "credits": 4 },
+              { "code": "CS2030S", "name": "Programming Methodology II", "credits": 4 },
+              { "code": "CS2040S", "name": "Data Structures and Algorithms", "credits": 4 },
+              { "code": "CS2100", "name": "Computer Organisation", "credits": 4 },
+              { "code": "CS2103T", "name": "Software Engineering", "credits": 4 }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cs-2m-electives",
+        "name": "CS Electives",
+        "selectionType": "all",
+        "subgroups": [
+          {
+            "id": "cs-2m-electives-mods",
+            "name": "Level 2000/3000/4000 CS Electives",
+            "isCompulsory": false,
+            "minCount": 4,
+            "maxCount": 4,
+            "mods": [
+              { "code": "CS2105", "name": "Introduction to Computer Networks", "credits": 4 },
+              { "code": "CS2106", "name": "Introduction to Operating Systems", "credits": 4 },
+              { "code": "CS2109S", "name": "Introduction to AI and Machine Learning", "credits": 4 },
+              { "code": "CS3230", "name": "Design and Analysis of Algorithms", "credits": 4 },
+              { "code": "CS3243", "name": "Introduction to Artificial Intelligence", "credits": 4 },
+              { "code": "CS3244", "name": "Machine Learning", "credits": 4 }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

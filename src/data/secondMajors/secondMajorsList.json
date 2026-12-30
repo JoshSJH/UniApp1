@@ -1,0 +1,25 @@
+[
+  {
+    "name": "College of Humanities and Sciences",
+    "code": "chs",
+    "subtypes": [
+      { "name": "Economics", "code": "econ-2m", "subtypes": [] },
+      { "name": "Quantitative Finance", "code": "qf-2m", "subtypes": [] },
+      { "name": "Data Analytics", "code": "da-2m", "subtypes": [] }
+    ]
+  },
+  {
+    "name": "NUS Business School",
+    "code": "biz",
+    "subtypes": [
+      { "name": "Management", "code": "mgt-2m", "subtypes": [] }
+    ]
+  },
+  {
+    "name": "School of Computing",
+    "code": "soc",
+    "subtypes": [
+      { "name": "Computer Science", "code": "cs-2m", "subtypes": [] }
+    ]
+  }
+]
