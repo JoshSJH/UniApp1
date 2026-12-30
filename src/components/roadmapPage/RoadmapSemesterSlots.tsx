@@ -20,7 +20,7 @@ function RoadmapSemesterCard({ semester }: { semester: AcademicSemester }) {
             <Card.Body>
                 {
                     semesterMods.map(mod => (
-                        <DraggableModCard mod={mod} />
+                        <DraggableModCard key={mod.code} mod={mod} />
                     ))
                 }
             </Card.Body>
@@ -61,7 +61,7 @@ export function RoadmapSemesterSlots() {
                                 <HStack justify="center">
                                     {
                                         year.semesters.map(sem => (
-                                            <RoadmapSemesterCard semester={sem} />
+                                            <RoadmapSemesterCard key={sem.code} semester={sem} />
                                         ))
                                     }
                                 </HStack>

@@ -48,10 +48,10 @@ export function ModCard({
 }
 
 export function DraggableModCard({ mod }: { mod: AcademicModule }) {
-    const { ref } = useDraggable({ id: mod.code });
+    const { ref, isDragging } = useDraggable({ id: mod.code, data: { mod } });
 
     return (
-        <div ref={ref}>
+        <div ref={ref} style={{ opacity: isDragging ? 0.4 : 1 }}>
             <ModCard mod={mod} />
         </div>
     )

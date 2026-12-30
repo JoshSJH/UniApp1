@@ -12,7 +12,7 @@ export function RoadmapModsPool() {
 
     return (
         <div className="roadmapModsPool">
-            <Card.Root ref={ref} overflowY="hidden">
+            <Card.Root ref={ref} minH="120px" overflowY="hidden">
                 <Card.Body>
                     <ScrollArea.Root maxH="30vh">
                         <ScrollArea.Viewport>
@@ -20,7 +20,7 @@ export function RoadmapModsPool() {
                                 <SimpleGrid columns={4} w="full">
                                     {
                                         poolMods.map(mod => (
-                                            <DraggableModCard mod={mod} />
+                                            <DraggableModCard key={mod.code} mod={mod} />
                                         ))
                                     }
                                 </SimpleGrid>

@@ -1,7 +1,9 @@
-import { DragDropProvider, DragEndEvent } from "@dnd-kit/react";
+import { DragDropProvider, DragEndEvent, DragOverlay } from "@dnd-kit/react";
+import { ModCard } from "../components/ModCard";
 import { RoadmapModsPool } from "../components/roadmapPage/RoadmapModsPool";
 import { RoadmapSemesterSlots } from "../components/roadmapPage/RoadmapSemesterSlots";
 import { useAcademicPlanContext } from "../context/academicPlanContext/AcademicPlanContext";
+import { AcademicModule } from "../types/AcademicModule";
 import { SemesterCode } from "../types/AcademicSemester";
 
 export function RoadmapPlanner() {
@@ -21,6 +23,13 @@ export function RoadmapPlanner() {
             <DragDropProvider onDragEnd={onDragEnd}>
                 <RoadmapModsPool />
                 <RoadmapSemesterSlots />
+                <DragOverlay>
+                    {(source) =>
+                        source.data?.mod
+                            ? <ModCard mod={source.data.mod as AcademicModule} />
+                            : null
+                    }
+                </DragOverlay>
             </DragDropProvider>
         </div>
     )
