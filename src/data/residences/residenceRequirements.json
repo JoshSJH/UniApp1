@@ -597,13 +597,32 @@
             "id": "nusc-iex-mods",
             "name": "Impact Experience Project",
             "isCompulsory": true,
-            "minCount": 1,
-            "maxCount": 1,
+            "minCount": 4,
+            "maxCount": 4,
             "mods": [
               {
-                "code": "NEP3002%",
-                "name": "Impact Experience Project",
-                "credits": 8
+                "code": "NEP3002%(1)",
+                "name": "Impact Experience Project (Part 1)",
+                "credits": 2,
+                "defaultSemester": "y1s2"
+              },
+              {
+                "code": "NEP3002%(2)",
+                "name": "Impact Experience Project (Part 2)",
+                "credits": 2,
+                "defaultSemester": "y2s1"
+              },
+              {
+                "code": "NEP3002%(3)",
+                "name": "Impact Experience Project (Part 3)",
+                "credits": 2,
+                "defaultSemester": "y2s2"
+              },
+              {
+                "code": "NEP3002%(4)",
+                "name": "Impact Experience Project (Part 4)",
+                "credits": 2,
+                "defaultSemester": "y3s1"
               }
             ]
           }

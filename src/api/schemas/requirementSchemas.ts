@@ -1,8 +1,11 @@
+import type { SemesterCode } from "../../types/AcademicSemester";
+
 /** Raw module shape returned by the API / JSON */
 export interface ModuleDto {
     code: string;
     name: string;
     credits?: number;
+    defaultSemester?: SemesterCode;
 }
 
 /** Raw requirement subgroup shape returned by the API / JSON */

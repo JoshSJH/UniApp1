@@ -7,6 +7,7 @@ export interface AcademicModule {
     credits: number;
     requiredByIds: string[];
     semester: SemesterCode;
+    isSemesterLocked: boolean;
 }
 
 export function createAcademicModuleFromDto(
@@ -19,7 +20,8 @@ export function createAcademicModuleFromDto(
         name: dto.name,
         credits: dto.credits ?? 4,
         requiredByIds,
-        semester
+        semester,
+        isSemesterLocked: Boolean(dto.defaultSemester),
     };
 }
 
