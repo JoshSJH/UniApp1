@@ -9,13 +9,24 @@ import { Residence, noResidence } from '../../types/Residence';
 import { getCompulsoryMods } from '../../util/getCompulsoryMods';
 
 export function ResidenceCard({ residence }: { residence: Residence }) {
-    const { residenceHook, selectedModsHook } = useAcademicPlanContext();
+    const { degreeProgrammeHook, residenceHook, selectedModsHook } = useAcademicPlanContext();
     const [ residenceRequirements, setResidenceRequirements ] = useState<RequirementGroup[]>([]);
 
+    const programmeCodesKey = degreeProgrammeHook.degreeProgrammes.map(p => p.code).join(",");
+
     useEffect(() => {
+        let cancelled = false;
+        let loadedSubgroupIds: string[] = [];
+
         async function fetchResidenceRequirements() {
             try {
-                const data = await getResidenceRequirements(residence.code);
+                const programmeCodes = degreeProgrammeHook.degreeProgrammes.map(p => p.code);
+                const data = await getResidenceRequirements(residence.code, programmeCodes);
+                if (cancelled) return;
+
+                loadedSubgroupIds = data.requirements.flatMap(group =>
+                    group.subgroups.map(subgroup => subgroup.id)
+                );
                 setResidenceRequirements(data.requirements);
                 getCompulsoryMods(data.requirements).forEach(mod => selectedModsHook.addMod(mod));
             } catch (err) {
@@ -23,7 +34,14 @@ export function ResidenceCard({ residence }: { residence: Residence }) {
             }
         }
         fetchResidenceRequirements();
-    }, [residence.code]);
+
+        return () => {
+            cancelled = true;
+            if (loadedSubgroupIds.length > 0) {
+                selectedModsHook.removeRequiredByIds(loadedSubgroupIds);
+            }
+        };
+    }, [residence.code, programmeCodesKey]);
 
     const handleRemoveResidence = () => {
         const prevRequiredModIds = residenceRequirements.flatMap(group =>

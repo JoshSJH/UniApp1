@@ -283,7 +283,51 @@
                 "name": "Reasoning with Data",
                 "credits": 4
               }
-            ]
+            ],
+            "overrides": {
+              "bza": [
+                {
+                  "code": "BT1101",
+                  "name": "Introduction to Business Analytics",
+                  "credits": 4
+                }
+              ],
+              "bais": [
+                {
+                  "code": "BT1101",
+                  "name": "Introduction to Business Analytics",
+                  "credits": 4
+                }
+              ],
+              "dsa": [
+                {
+                  "code": "DSA1101",
+                  "name": "Introduction to Data Science",
+                  "credits": 4
+                }
+              ],
+              "dse": [
+                {
+                  "code": "DSE1101",
+                  "name": "Introduction to Data Science for Economics",
+                  "credits": 4
+                }
+              ],
+              "stats": [
+                {
+                  "code": "ST1131",
+                  "name": "Introduction to Statistics and Statistical Computing",
+                  "credits": 4
+                }
+              ],
+              "ise": [
+                {
+                  "code": "IE1111R",
+                  "name": "Industrial and Systems Engineering Principles and Practice I",
+                  "credits": 4
+                }
+              ]
+            }
           },
           {
             "id": "nusc-ngt",
@@ -325,7 +369,56 @@
                 "name": "Computational Problem Solving",
                 "credits": 4
               }
-            ]
+            ],
+            "overrides": {
+              "cs": [
+                {
+                  "code": "CS1101S",
+                  "name": "Programming Methodology",
+                  "credits": 4
+                }
+              ],
+              "ai": [
+                {
+                  "code": "CS1101S",
+                  "name": "Programming Methodology",
+                  "credits": 4
+                }
+              ],
+              "bza": [
+                {
+                  "code": "CS1010A/CS1010S",
+                  "name": "Programming Methodology",
+                  "credits": 4
+                }
+              ],
+              "bais": [
+                {
+                  "code": "CS1010A",
+                  "name": "Programming Methodology",
+                  "credits": 4
+                }
+              ],
+              "is": [
+                {
+                  "code": "CS1010",
+                  "name": "Programming Methodology",
+                  "credits": 4
+                },
+                {
+                  "code": "CS1101S",
+                  "name": "Programming Methodology",
+                  "credits": 4
+                }
+              ],
+              "cde": [
+                {
+                  "code": "CS1010%",
+                  "name": "Programming Methodology",
+                  "credits": 4
+                }
+              ]
+            }
           }
         ]
       },

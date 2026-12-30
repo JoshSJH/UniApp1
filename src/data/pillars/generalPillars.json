@@ -1,785 +1,752 @@
-[
-  {
-    "id": "ge-cultures",
-    "name": "Cultures and Connections",
-    "standard": [
-      {
-        "code": "GEC1000",
-        "name": "Globalisation and New Media",
-        "credits": 4
-      },
-      {
-        "code": "GEC1001",
-        "name": "Chinese Music, Language and Literature (In English)",
-        "credits": 4
-      },
-      {
-        "code": "GEC1002",
-        "name": "Nations & Nationalism in South Asia",
-        "credits": 4
-      },
-      {
-        "code": "GEC1003",
-        "name": "Pirates, Oceans and The Maritime World",
-        "credits": 4
-      },
-      {
-        "code": "GEC1004",
-        "name": "Samurai, Geisha, Yakuza as Self or Other",
-        "credits": 4
-      },
-      {
-        "code": "GEC1005",
-        "name": "Cultural Borrowing: Japan And China",
-        "credits": 4
-      },
-      {
-        "code": "GEC1006",
-        "name": "Understanding Consumption",
-        "credits": 4
-      },
-      {
-        "code": "GEC1007",
-        "name": "Geopolitics: Geographies of War & Peace",
-        "credits": 4
-      },
-      {
-        "code": "GEC1008",
-        "name": "Exploring Chinese Cinema: Shanghai-Hong Kong-Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GEC1009",
-        "name": "Drugs and Society",
-        "credits": 4
-      },
-      {
-        "code": "GEC1010",
-        "name": "Clean Energy and Storage",
-        "credits": 4
-      },
-      {
-        "code": "GEC1011",
-        "name": "Microbes Which Changed Human History",
-        "credits": 4
-      },
-      {
-        "code": "GEC1012",
-        "name": "Understanding Globalisation",
-        "credits": 4
-      },
-      {
-        "code": "GEC1013",
-        "name": "World Religions",
-        "credits": 4
-      },
-      {
-        "code": "GEC1014",
-        "name": "Social and Cultural Studies Through Music",
-        "credits": 4
-      },
-      {
-        "code": "GEC1015",
-        "name": "Public Health in Action",
-        "credits": 4
-      },
-      {
-        "code": "GEC1016",
-        "name": "Plants and Society",
-        "credits": 4
-      },
-      {
-        "code": "GEC1017",
-        "name": "Film Art and Human Concerns",
-        "credits": 4
-      },
-      {
-        "code": "GEC1018",
-        "name": "Names as Markers of Socio-Cultural Identity",
-        "credits": 4
-      },
-      {
-        "code": "GEC1019",
-        "name": "Religion and Film",
-        "credits": 4
-      },
-      {
-        "code": "GEC1020",
-        "name": "Cultural Diversity in The Contemporary World",
-        "credits": 4
-      },
-      {
-        "code": "GEC1021",
-        "name": "The Theatre Experience",
-        "credits": 4
-      },
-      {
-        "code": "GEC1023",
-        "name": "Social History of The Piano",
-        "credits": 4
-      },
-      {
-        "code": "GEC1024",
-        "name": "Ghosts and Spirits in Society and Culture",
-        "credits": 4
-      },
-      {
-        "code": "GEC1025",
-        "name": "The Life Aquatic: Machines and The Making of The Ocean",
-        "credits": 4
-      },
-      {
-        "code": "GEC1026",
-        "name": "Art in Asia: Through Media, Style, Space and Time",
-        "credits": 4
-      },
-      {
-        "code": "GEC1027",
-        "name": "Culture in Action",
-        "credits": 4
-      },
-      {
-        "code": "GEC1028",
-        "name": "Luck",
-        "credits": 4
-      },
-      {
-        "code": "GEC1029",
-        "name": "Worlds of Football",
-        "credits": 4
-      },
-      {
-        "code": "GEC1030",
-        "name": "Metropolis: The City in World History",
-        "credits": 4
-      },
-      {
-        "code": "GEC1031",
-        "name": "Whatever It Takes? Making War on Civilians",
-        "credits": 4
-      },
-      {
-        "code": "GEC1032",
-        "name": "Home",
-        "credits": 4
-      },
-      {
-        "code": "GEC1033",
-        "name": "Maverick or Mahatma? Gandhi's Life & Legacy",
-        "credits": 4
-      },
-      {
-        "code": "GEC1034/GEC1034T",
-        "name": "Understanding the Changing Global Economic Landscape",
-        "credits": 4
-      },
-      {
-        "code": "GEC1035",
-        "name": "Patrons of The Arts",
-        "credits": 4
-      },
-      {
-        "code": "GEC1036",
-        "name": "Radiation-Scientific Understanding and Public Perception",
-        "credits": 4
-      },
-      {
-        "code": "GEC1037",
-        "name": "Big Picture History",
-        "credits": 4
-      },
-      {
-        "code": "GEC1038",
-        "name": "Asian Cinema: The Silent Era",
-        "credits": 4
-      },
-      {
-        "code": "GEC1039",
-        "name": "International Relations of Asia",
-        "credits": 4
-      },
-      {
-        "code": "GEC1040/GEC1040T",
-        "name": "A Culture of Sustainability",
-        "credits": 4
-      },
-      {
-        "code": "GEC1041",
-        "name": "Crime Fiction and Film across Space & Time",
-        "credits": 4
-      },
-      {
-        "code": "GEC1042",
-        "name": "Fashion: East and West",
-        "credits": 4
-      },
-      {
-        "code": "GEC1043",
-        "name": "Feasting and Fasting: Global Histories of Food",
-        "credits": 4
-      },
-      {
-        "code": "GEC1044",
-        "name": "Chinese Medicine: Theory and Practice",
-        "credits": 4
-      },
-      {
-        "code": "GEC1045",
-        "name": "Forbidden Romance in Modern Times: East and West",
-        "credits": 4
-      },
-      {
-        "code": "GEC1046",
-        "name": "Magic, Myths and Society in Southeast Asia",
-        "credits": 4
-      },
-      {
-        "code": "GEC1048",
-        "name": "Death and Dying in the Human Experience",
-        "credits": 4
-      },
-      {
-        "code": "GEC1049",
-        "name": "Powerful Court Women from Qing China and Other Cultures",
-        "credits": 4
-      },
-      {
-        "code": "GEC1050",
-        "name": "Skyscapes: Cultural Interpretations of the Sky",
-        "credits": 4
-      },
-      {
-        "code": "GEC1051",
-        "name": "Merchants, Guns and Money: The Economics of War",
-        "credits": 4
-      },
-      {
-        "code": "GEC1052",
-        "name": "From Traveller to Tourist",
-        "credits": 4
-      },
-      {
-        "code": "GEC1053",
-        "name": "Rome and the Genealogy of Urban Life",
-        "credits": 4
-      },
-      {
-        "code": "GEC1054",
-        "name": "Fungi and Society",
-        "credits": 4
+{
+  "id": "university-general-pillars",
+  "name": "University General Pillars",
+  "selectionType": "all",
+  "subgroups": [
+    {
+      "id": "ge-cultures-mods",
+      "name": "Cultures and Connections",
+      "isCompulsory": false,
+      "minCount": 1,
+      "maxCount": 1,
+      "mods": [
+        {
+          "code": "GEC1000",
+          "name": "Globalisation and New Media",
+          "credits": 4
+        },
+        {
+          "code": "GEC1001",
+          "name": "Chinese Music, Language and Literature (In English)",
+          "credits": 4
+        },
+        {
+          "code": "GEC1002",
+          "name": "Nations & Nationalism in South Asia",
+          "credits": 4
+        },
+        {
+          "code": "GEC1003",
+          "name": "Pirates, Oceans and The Maritime World",
+          "credits": 4
+        },
+        {
+          "code": "GEC1004",
+          "name": "Samurai, Geisha, Yakuza as Self or Other",
+          "credits": 4
+        },
+        {
+          "code": "GEC1005",
+          "name": "Cultural Borrowing: Japan And China",
+          "credits": 4
+        },
+        {
+          "code": "GEC1006",
+          "name": "Understanding Consumption",
+          "credits": 4
+        },
+        {
+          "code": "GEC1007",
+          "name": "Geopolitics: Geographies of War & Peace",
+          "credits": 4
+        },
+        {
+          "code": "GEC1008",
+          "name": "Exploring Chinese Cinema: Shanghai-Hong Kong-Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GEC1009",
+          "name": "Drugs and Society",
+          "credits": 4
+        },
+        {
+          "code": "GEC1010",
+          "name": "Clean Energy and Storage",
+          "credits": 4
+        },
+        {
+          "code": "GEC1011",
+          "name": "Microbes Which Changed Human History",
+          "credits": 4
+        },
+        {
+          "code": "GEC1012",
+          "name": "Understanding Globalisation",
+          "credits": 4
+        },
+        {
+          "code": "GEC1013",
+          "name": "World Religions",
+          "credits": 4
+        },
+        {
+          "code": "GEC1014",
+          "name": "Social and Cultural Studies Through Music",
+          "credits": 4
+        },
+        {
+          "code": "GEC1015",
+          "name": "Public Health in Action",
+          "credits": 4
+        },
+        {
+          "code": "GEC1016",
+          "name": "Plants and Society",
+          "credits": 4
+        },
+        {
+          "code": "GEC1017",
+          "name": "Film Art and Human Concerns",
+          "credits": 4
+        },
+        {
+          "code": "GEC1018",
+          "name": "Names as Markers of Socio-Cultural Identity",
+          "credits": 4
+        },
+        {
+          "code": "GEC1019",
+          "name": "Religion and Film",
+          "credits": 4
+        },
+        {
+          "code": "GEC1020",
+          "name": "Cultural Diversity in The Contemporary World",
+          "credits": 4
+        },
+        {
+          "code": "GEC1021",
+          "name": "The Theatre Experience",
+          "credits": 4
+        },
+        {
+          "code": "GEC1023",
+          "name": "Social History of The Piano",
+          "credits": 4
+        },
+        {
+          "code": "GEC1024",
+          "name": "Ghosts and Spirits in Society and Culture",
+          "credits": 4
+        },
+        {
+          "code": "GEC1025",
+          "name": "The Life Aquatic: Machines and The Making of The Ocean",
+          "credits": 4
+        },
+        {
+          "code": "GEC1026",
+          "name": "Art in Asia: Through Media, Style, Space and Time",
+          "credits": 4
+        },
+        {
+          "code": "GEC1027",
+          "name": "Culture in Action",
+          "credits": 4
+        },
+        {
+          "code": "GEC1028",
+          "name": "Luck",
+          "credits": 4
+        },
+        {
+          "code": "GEC1029",
+          "name": "Worlds of Football",
+          "credits": 4
+        },
+        {
+          "code": "GEC1030",
+          "name": "Metropolis: The City in World History",
+          "credits": 4
+        },
+        {
+          "code": "GEC1031",
+          "name": "Whatever It Takes? Making War on Civilians",
+          "credits": 4
+        },
+        {
+          "code": "GEC1032",
+          "name": "Home",
+          "credits": 4
+        },
+        {
+          "code": "GEC1033",
+          "name": "Maverick or Mahatma? Gandhi's Life & Legacy",
+          "credits": 4
+        },
+        {
+          "code": "GEC1034/GEC1034T",
+          "name": "Understanding the Changing Global Economic Landscape",
+          "credits": 4
+        },
+        {
+          "code": "GEC1035",
+          "name": "Patrons of The Arts",
+          "credits": 4
+        },
+        {
+          "code": "GEC1036",
+          "name": "Radiation-Scientific Understanding and Public Perception",
+          "credits": 4
+        },
+        {
+          "code": "GEC1037",
+          "name": "Big Picture History",
+          "credits": 4
+        },
+        {
+          "code": "GEC1038",
+          "name": "Asian Cinema: The Silent Era",
+          "credits": 4
+        },
+        {
+          "code": "GEC1039",
+          "name": "International Relations of Asia",
+          "credits": 4
+        },
+        {
+          "code": "GEC1040/GEC1040T",
+          "name": "A Culture of Sustainability",
+          "credits": 4
+        },
+        {
+          "code": "GEC1041",
+          "name": "Crime Fiction and Film across Space & Time",
+          "credits": 4
+        },
+        {
+          "code": "GEC1042",
+          "name": "Fashion: East and West",
+          "credits": 4
+        },
+        {
+          "code": "GEC1043",
+          "name": "Feasting and Fasting: Global Histories of Food",
+          "credits": 4
+        },
+        {
+          "code": "GEC1044",
+          "name": "Chinese Medicine: Theory and Practice",
+          "credits": 4
+        },
+        {
+          "code": "GEC1045",
+          "name": "Forbidden Romance in Modern Times: East and West",
+          "credits": 4
+        },
+        {
+          "code": "GEC1046",
+          "name": "Magic, Myths and Society in Southeast Asia",
+          "credits": 4
+        },
+        {
+          "code": "GEC1048",
+          "name": "Death and Dying in the Human Experience",
+          "credits": 4
+        },
+        {
+          "code": "GEC1049",
+          "name": "Powerful Court Women from Qing China and Other Cultures",
+          "credits": 4
+        },
+        {
+          "code": "GEC1050",
+          "name": "Skyscapes: Cultural Interpretations of the Sky",
+          "credits": 4
+        },
+        {
+          "code": "GEC1051",
+          "name": "Merchants, Guns and Money: The Economics of War",
+          "credits": 4
+        },
+        {
+          "code": "GEC1052",
+          "name": "From Traveller to Tourist",
+          "credits": 4
+        },
+        {
+          "code": "GEC1053",
+          "name": "Rome and the Genealogy of Urban Life",
+          "credits": 4
+        },
+        {
+          "code": "GEC1054",
+          "name": "Fungi and Society",
+          "credits": 4
+        }
+      ],
+      "overrides": {
+        "rvrc": [
+          {
+            "code": "RVC1000",
+            "name": "How in The World Do We Get Along?",
+            "credits": 4
+          },
+          {
+            "code": "RVC1001",
+            "name": "The Rocky Road to SDGs",
+            "credits": 4
+          },
+          {
+            "code": "RVC2000",
+            "name": "Culture and Sustainability in Southeast Asia",
+            "credits": 4
+          }
+        ],
+        "chs": [
+          {
+            "code": "HSA1000",
+            "name": "Asian Interconnections",
+            "credits": 4
+          }
+        ],
+        "nusc": [
+          {
+            "code": "NHS2048",
+            "name": "Situating Singapore in a Wider World",
+            "credits": 4
+          },
+          {
+            "code": "NHS2051",
+            "name": "Democracy and Inequality",
+            "credits": 4
+          },
+          {
+            "code": "NHS2053",
+            "name": "The Heterogeneous Indians of Contemporary Singapore",
+            "credits": 4
+          },
+          {
+            "code": "NHS2075",
+            "name": "Life at the Bottom",
+            "credits": 4
+          },
+          {
+            "code": "NHS2079",
+            "name": "Exhibitions and Their Audiences",
+            "credits": 4
+          },
+          {
+            "code": "NHS2085",
+            "name": "Fear and the Supernatural Landscape",
+            "credits": 4
+          },
+          {
+            "code": "NHS2093",
+            "name": "Telling Herstories: Recovering Forgotten Women Pioneers",
+            "credits": 4
+          },
+          {
+            "code": "NHS2095",
+            "name": "Be Water My Friend: Why We Fight the Way We Do",
+            "credits": 4
+          },
+          {
+            "code": "NHS2096",
+            "name": "How to Escape Despotism?",
+            "credits": 4
+          },
+          {
+            "code": "NHS2100",
+            "name": "Being and Becoming: Concepts and Practices of Childhood",
+            "credits": 4
+          },
+          {
+            "code": "NHS2102",
+            "name": "Polysemic Migration",
+            "credits": 4
+          },
+          {
+            "code": "NHS2105",
+            "name": "Amplify! The Craft of Podcasting Your Passion",
+            "credits": 4
+          },
+          {
+            "code": "NHS2106",
+            "name": "Wisdom: Concepts and Contemporary Contexts",
+            "credits": 4
+          },
+          {
+            "code": "NHS2108",
+            "name": "Morality: Fact or Fiction",
+            "credits": 4
+          },
+          {
+            "code": "NHS2110",
+            "name": "Heritage Management: Singapore and the SEA Region",
+            "credits": 4
+          }
+        ]
       }
-    ],
-    "overrides": {
-      "rvrc": [
+    },
+    {
+      "id": "ge-critique-mods",
+      "name": "Critique and Expression",
+      "isCompulsory": false,
+      "minCount": 1,
+      "maxCount": 1,
+      "mods": [
         {
-          "code": "RVC1000",
-          "name": "How in The World Do We Get Along?",
+          "code": "GEX1000/GEX1000T",
+          "name": "Framing Bollywood: Unpacking the Magic",
           "credits": 4
         },
         {
-          "code": "RVC1001",
-          "name": "The Rocky Road to SDGs",
+          "code": "GEX1001",
+          "name": "Representation and Media",
           "credits": 4
         },
         {
-          "code": "RVC2000",
-          "name": "Culture and Sustainability in Southeast Asia",
+          "code": "GEX1002",
+          "name": "Life, Disrupted: The Sharing Revolution",
+          "credits": 4
+        },
+        {
+          "code": "GEX1003",
+          "name": "Seeing the World Through Maps",
+          "credits": 4
+        },
+        {
+          "code": "GEX1004",
+          "name": "Bridging East and West: Exploring Chinese Communication",
+          "credits": 4
+        },
+        {
+          "code": "GEX1005/GEX1005T",
+          "name": "Public Speaking and Critical Reasoning",
+          "credits": 4
+        },
+        {
+          "code": "GEX1006",
+          "name": "The Art of Science, The Science of Art",
+          "credits": 4
+        },
+        {
+          "code": "GEX1009/GEX1009T",
+          "name": "Understanding Your Brain",
+          "credits": 4
+        },
+        {
+          "code": "GEX1010",
+          "name": "Thinking Like An Economist",
+          "credits": 4
+        },
+        {
+          "code": "GEX1011",
+          "name": "Science Fiction and Philosophy",
+          "credits": 4
+        },
+        {
+          "code": "GEX1012",
+          "name": "Effective Reasoning",
+          "credits": 4
+        },
+        {
+          "code": "GEX1013",
+          "name": "Reason and Persuasion",
+          "credits": 4
+        },
+        {
+          "code": "GEX1014",
+          "name": "Logic",
+          "credits": 4
+        },
+        {
+          "code": "GEX1015",
+          "name": "Life, The Universe, And Everything",
+          "credits": 4
+        },
+        {
+          "code": "GEX1016",
+          "name": "Building Relationship : Theories and Practice",
+          "credits": 4
+        },
+        {
+          "code": "GEX1017",
+          "name": "Communication and Critical Thinking for Community Leadership",
+          "credits": 4
+        },
+        {
+          "code": "GEX1018",
+          "name": "Critical Perspectives in Advertising",
+          "credits": 4
+        },
+        {
+          "code": "GEX1019",
+          "name": "The Logic of Language",
+          "credits": 4
+        },
+        {
+          "code": "GEX1020",
+          "name": "Communication in Small Groups",
+          "credits": 4
+        },
+        {
+          "code": "GEX1021",
+          "name": "What, When and Where Is Art?",
+          "credits": 4
+        },
+        {
+          "code": "GEX1022",
+          "name": "Communicating About the Arts",
+          "credits": 4
+        },
+        {
+          "code": "GEX1023/GEX1023T",
+          "name": "Disney And the Theme Park World",
+          "credits": 4
+        },
+        {
+          "code": "GEX1024/GEX1024T",
+          "name": "Universe, Big Bang, And Unsolved Mysteries",
+          "credits": 4
+        },
+        {
+          "code": "GEX1025",
+          "name": "Structures of Conversation",
+          "credits": 4
+        },
+        {
+          "code": "GEX1026",
+          "name": "I Do Not Think Therefore I Am",
+          "credits": 4
+        },
+        {
+          "code": "GEX1027",
+          "name": "Art and Identity",
+          "credits": 4
+        },
+        {
+          "code": "GEX1029",
+          "name": "Narrative",
+          "credits": 4
+        },
+        {
+          "code": "GEX1030",
+          "name": "Standard English Across Cultures",
+          "credits": 4
+        },
+        {
+          "code": "GEX1031",
+          "name": "Hollywood Cinema: Constructing the Realistic",
+          "credits": 4
+        },
+        {
+          "code": "GEX1032",
+          "name": "“Fake News” In the Public Sphere",
           "credits": 4
         }
       ],
-      "chs": [
-        {
-          "code": "HSA1000",
-          "name": "Asian Interconnections",
-          "credits": 4
-        }
-      ],
-      "nusc": [
-        {
-          "code": "NHS2048",
-          "name": "Situating Singapore in a Wider World",
-          "credits": 4
-        },
-        {
-          "code": "NHS2051",
-          "name": "Democracy and Inequality",
-          "credits": 4
-        },
-        {
-          "code": "NHS2053",
-          "name": "The Heterogeneous Indians of Contemporary Singapore",
-          "credits": 4
-        },
-        {
-          "code": "NHS2075",
-          "name": "Life at the Bottom",
-          "credits": 4
-        },
-        {
-          "code": "NHS2079",
-          "name": "Exhibitions and Their Audiences",
-          "credits": 4
-        },
-        {
-          "code": "NHS2085",
-          "name": "Fear and the Supernatural Landscape",
-          "credits": 4
-        },
-        {
-          "code": "NHS2093",
-          "name": "Telling Herstories: Recovering Forgotten Women Pioneers",
-          "credits": 4
-        },
-        {
-          "code": "NHS2095",
-          "name": "Be Water My Friend: Why We Fight the Way We Do",
-          "credits": 4
-        },
-        {
-          "code": "NHS2096",
-          "name": "How to Escape Despotism?",
-          "credits": 4
-        },
-        {
-          "code": "NHS2100",
-          "name": "Being and Becoming: Concepts and Practices of Childhood",
-          "credits": 4
-        },
-        {
-          "code": "NHS2102",
-          "name": "Polysemic Migration",
-          "credits": 4
-        },
-        {
-          "code": "NHS2105",
-          "name": "Amplify! The Craft of Podcasting Your Passion",
-          "credits": 4
-        },
-        {
-          "code": "NHS2106",
-          "name": "Wisdom: Concepts and Contemporary Contexts",
-          "credits": 4
-        },
-        {
-          "code": "NHS2108",
-          "name": "Morality: Fact or Fiction",
-          "credits": 4
-        },
-        {
-          "code": "NHS2110",
-          "name": "Heritage Management: Singapore and the SEA Region",
-          "credits": 4
-        }
-      ]
-    }
-  },
-  {
-    "id": "ge-critique",
-    "name": "Critique and Expression",
-    "standard": [
-      {
-        "code": "GEX1000/GEX1000T",
-        "name": "Framing Bollywood: Unpacking the Magic",
-        "credits": 4
-      },
-      {
-        "code": "GEX1001",
-        "name": "Representation and Media",
-        "credits": 4
-      },
-      {
-        "code": "GEX1002",
-        "name": "Life, Disrupted: The Sharing Revolution",
-        "credits": 4
-      },
-      {
-        "code": "GEX1003",
-        "name": "Seeing the World Through Maps",
-        "credits": 4
-      },
-      {
-        "code": "GEX1004",
-        "name": "Bridging East and West: Exploring Chinese Communication",
-        "credits": 4
-      },
-      {
-        "code": "GEX1005/GEX1005T",
-        "name": "Public Speaking and Critical Reasoning",
-        "credits": 4
-      },
-      {
-        "code": "GEX1006",
-        "name": "The Art of Science, The Science of Art",
-        "credits": 4
-      },
-      {
-        "code": "GEX1009/GEX1009T",
-        "name": "Understanding Your Brain",
-        "credits": 4
-      },
-      {
-        "code": "GEX1010",
-        "name": "Thinking Like An Economist",
-        "credits": 4
-      },
-      {
-        "code": "GEX1011",
-        "name": "Science Fiction and Philosophy",
-        "credits": 4
-      },
-      {
-        "code": "GEX1012",
-        "name": "Effective Reasoning",
-        "credits": 4
-      },
-      {
-        "code": "GEX1013",
-        "name": "Reason and Persuasion",
-        "credits": 4
-      },
-      {
-        "code": "GEX1014",
-        "name": "Logic",
-        "credits": 4
-      },
-      {
-        "code": "GEX1015",
-        "name": "Life, The Universe, And Everything",
-        "credits": 4
-      },
-      {
-        "code": "GEX1016",
-        "name": "Building Relationship : Theories and Practice",
-        "credits": 4
-      },
-      {
-        "code": "GEX1017",
-        "name": "Communication and Critical Thinking for Community Leadership",
-        "credits": 4
-      },
-      {
-        "code": "GEX1018",
-        "name": "Critical Perspectives in Advertising",
-        "credits": 4
-      },
-      {
-        "code": "GEX1019",
-        "name": "The Logic of Language",
-        "credits": 4
-      },
-      {
-        "code": "GEX1020",
-        "name": "Communication in Small Groups",
-        "credits": 4
-      },
-      {
-        "code": "GEX1021",
-        "name": "What, When and Where Is Art?",
-        "credits": 4
-      },
-      {
-        "code": "GEX1022",
-        "name": "Communicating About the Arts",
-        "credits": 4
-      },
-      {
-        "code": "GEX1023/GEX1023T",
-        "name": "Disney And the Theme Park World",
-        "credits": 4
-      },
-      {
-        "code": "GEX1024/GEX1024T",
-        "name": "Universe, Big Bang, And Unsolved Mysteries",
-        "credits": 4
-      },
-      {
-        "code": "GEX1025",
-        "name": "Structures of Conversation",
-        "credits": 4
-      },
-      {
-        "code": "GEX1026",
-        "name": "I Do Not Think Therefore I Am",
-        "credits": 4
-      },
-      {
-        "code": "GEX1027",
-        "name": "Art and Identity",
-        "credits": 4
-      },
-      {
-        "code": "GEX1029",
-        "name": "Narrative",
-        "credits": 4
-      },
-      {
-        "code": "GEX1030",
-        "name": "Standard English Across Cultures",
-        "credits": 4
-      },
-      {
-        "code": "GEX1031",
-        "name": "Hollywood Cinema: Constructing the Realistic",
-        "credits": 4
-      },
-      {
-        "code": "GEX1032",
-        "name": "“Fake News” In the Public Sphere",
-        "credits": 4
+      "overrides": {
+        "rvrc": [
+          {
+            "code": "RVX1000",
+            "name": "Citizen Speak: Persuasion and Polarization in Society",
+            "credits": 4
+          },
+          {
+            "code": "RVX1001",
+            "name": "Science Fiction and Society",
+            "credits": 4
+          },
+          {
+            "code": "RVX1002",
+            "name": "What Do You Mean? Meaning and Communication in Intercultural Contexts",
+            "credits": 4
+          },
+          {
+            "code": "RVX1003",
+            "name": "Print to Screen: Analysing Film Adaptation",
+            "credits": 4
+          },
+          {
+            "code": "RVX1004",
+            "name": "Cultural Expressions of Science, Technology and Warfare",
+            "credits": 4
+          },
+          {
+            "code": "RVX1005",
+            "name": "Intersectionality, Identity and Inequality in Asia",
+            "credits": 4
+          }
+        ],
+        "chs": [
+          {
+            "code": "HSH1000",
+            "name": "The Human Condition",
+            "credits": 4
+          }
+        ],
+        "cde": [
+          {
+            "code": "ES2631",
+            "name": "Critique and Communication of Thinking and Design",
+            "credits": 4
+          }
+        ],
+        "soc": [
+          {
+            "code": "ES2660",
+            "name": "Communicating in the Information Age",
+            "credits": 4
+          }
+        ],
+        "music": [
+          {
+            "code": "MUH1101",
+            "name": "Critical Approaches to Musical Discovery",
+            "credits": 4
+          }
+        ],
+        "nusc": [
+          {
+            "code": "NTW2006",
+            "name": "Human Trafficking and Labour Migration",
+            "credits": 4
+          },
+          {
+            "code": "NTW2008",
+            "name": "Power, Place and Pleasure",
+            "credits": 4
+          },
+          {
+            "code": "NTW2010",
+            "name": "Sites of Tourism",
+            "credits": 4
+          },
+          {
+            "code": "NTW2018",
+            "name": "Danger and Security",
+            "credits": 4
+          },
+          {
+            "code": "NTW2029",
+            "name": "Evolutionary Psychology and Art",
+            "credits": 4
+          },
+          {
+            "code": "NTW2032",
+            "name": "Identity, Death and Immortality",
+            "credits": 4
+          },
+          {
+            "code": "NTW2034",
+            "name": "Wild and Simple: Living and Thinking Sustainably",
+            "credits": 4
+          },
+          {
+            "code": "NTW2035",
+            "name": "Art and the Attention Economy",
+            "credits": 4
+          },
+          {
+            "code": "NTW2037",
+            "name": "Absences: Beyond the Edges of the Material World",
+            "credits": 4
+          },
+          {
+            "code": "NTW2038",
+            "name": "Screening Historical Trauma",
+            "credits": 4
+          },
+          {
+            "code": "NTW2041",
+            "name": "The Popularity of Korean Culture",
+            "credits": 4
+          },
+          {
+            "code": "NGN2001%",
+            "name": "Global Narratives",
+            "credits": 4
+          }
+        ]
       }
-    ],
-    "overrides": {
-      "rvrc": [
+    },
+    {
+      "id": "ge-data-mods",
+      "name": "Data Literacy",
+      "isCompulsory": true,
+      "minCount": 1,
+      "maxCount": 1,
+      "mods": [
         {
-          "code": "RVX1000",
-          "name": "Citizen Speak: Persuasion and Polarization in Society",
-          "credits": 4
-        },
-        {
-          "code": "RVX1001",
-          "name": "Science Fiction and Society",
-          "credits": 4
-        },
-        {
-          "code": "RVX1002",
-          "name": "What Do You Mean? Meaning and Communication in Intercultural Contexts",
-          "credits": 4
-        },
-        {
-          "code": "RVX1003",
-          "name": "Print to Screen: Analysing Film Adaptation",
-          "credits": 4
-        },
-        {
-          "code": "RVX1004",
-          "name": "Cultural Expressions of Science, Technology and Warfare",
-          "credits": 4
-        },
-        {
-          "code": "RVX1005",
-          "name": "Intersectionality, Identity and Inequality in Asia",
+          "code": "GEA1000",
+          "name": "Quantitative Reasoning with Data",
           "credits": 4
         }
       ],
-      "chs": [
-        {
-          "code": "HSH1000",
-          "name": "The Human Condition",
-          "credits": 4
-        }
-      ],
-      "cde": [
-        {
-          "code": "ES2631",
-          "name": "Critique and Communication of Thinking and Design",
-          "credits": 4
-        }
-      ],
-      "soc": [
-        {
-          "code": "ES2660",
-          "name": "Communicating in the Information Age",
-          "credits": 4
-        }
-      ],
-      "music": [
-        {
-          "code": "MUH1101",
-          "name": "Critical Approaches to Musical Discovery",
-          "credits": 4
-        }
-      ],
-      "nusc": [
-        {
-          "code": "NTW2006",
-          "name": "Human Trafficking and Labour Migration",
-          "credits": 4
-        },
-        {
-          "code": "NTW2008",
-          "name": "Power, Place and Pleasure",
-          "credits": 4
-        },
-        {
-          "code": "NTW2010",
-          "name": "Sites of Tourism",
-          "credits": 4
-        },
-        {
-          "code": "NTW2018",
-          "name": "Danger and Security",
-          "credits": 4
-        },
-        {
-          "code": "NTW2029",
-          "name": "Evolutionary Psychology and Art",
-          "credits": 4
-        },
-        {
-          "code": "NTW2032",
-          "name": "Identity, Death and Immortality",
-          "credits": 4
-        },
-        {
-          "code": "NTW2034",
-          "name": "Wild and Simple: Living and Thinking Sustainably",
-          "credits": 4
-        },
-        {
-          "code": "NTW2035",
-          "name": "Art and the Attention Economy",
-          "credits": 4
-        },
-        {
-          "code": "NTW2037",
-          "name": "Absences: Beyond the Edges of the Material World",
-          "credits": 4
-        },
-        {
-          "code": "NTW2038",
-          "name": "Screening Historical Trauma",
-          "credits": 4
-        },
-        {
-          "code": "NTW2041",
-          "name": "The Popularity of Korean Culture",
-          "credits": 4
-        },
-        {
-          "code": "NGN2001%",
-          "name": "Global Narratives",
-          "credits": 4
-        }
-      ]
-    }
-  },
-  {
-    "id": "ge-data",
-    "name": "Data Literacy",
-    "standard": [
-      {
-        "code": "GEA1000",
-        "name": "Quantitative Reasoning with Data",
-        "credits": 4
+      "overrides": {
+        "bza": [
+          {
+            "code": "BT1101",
+            "name": "Introduction to Business Analytics",
+            "credits": 4
+          }
+        ],
+        "dsa": [
+          {
+            "code": "DSA1101",
+            "name": "Introduction to Data Science",
+            "credits": 4
+          }
+        ],
+        "dse": [
+          {
+            "code": "DSE1101",
+            "name": "Introduction to Data Science for Economics",
+            "credits": 4
+          }
+        ],
+        "stats": [
+          {
+            "code": "ST1131",
+            "name": "Introduction to Statistics and Statistical Computing",
+            "credits": 4
+          }
+        ],
+        "ise": [
+          {
+            "code": "IE1111R",
+            "name": "Industrial and Systems Engineering Principles and Practice I",
+            "credits": 4
+          }
+        ],
+        "it": [
+          {
+            "code": "TCX2002",
+            "name": "Introduction to Business Analytics",
+            "credits": 4
+          }
+        ],
+        "bais": [
+          {
+            "code": "BT1101",
+            "name": "Introduction to Business Analytics",
+            "credits": 4
+          }
+        ],
+        "nusc": [
+          {
+            "code": "GEA1000N",
+            "name": "Reasoning with Data",
+            "credits": 4
+          }
+        ]
       }
-    ],
-    "overrides": {
-      "bza": [
+    },
+    {
+      "id": "ge-digi-mods",
+      "name": "Digital Literacy",
+      "isCompulsory": false,
+      "minCount": 1,
+      "maxCount": 1,
+      "mods": [
         {
-          "code": "BT1101",
-          "name": "Introduction to Business Analytics",
-          "credits": 4
-        }
-      ],
-      "dsa": [
-        {
-          "code": "DSA1101",
-          "name": "Introduction to Data Science",
-          "credits": 4
-        }
-      ],
-      "dse": [
-        {
-          "code": "DSE1101",
-          "name": "Introduction to Data Science for Economics",
-          "credits": 4
-        }
-      ],
-      "stats": [
-        {
-          "code": "ST1131",
-          "name": "Introduction to Statistics and Statistical Computing",
-          "credits": 4
-        }
-      ],
-      "ise": [
-        {
-          "code": "IE1111R",
-          "name": "Industrial and Systems Engineering Principles and Practice I",
-          "credits": 4
-        }
-      ],
-      "it": [
-        {
-          "code": "TCX2002",
-          "name": "Introduction to Business Analytics",
-          "credits": 4
-        }
-      ],
-      "bais": [
-        {
-          "code": "BT1101",
-          "name": "Introduction to Business Analytics",
-          "credits": 4
-        }
-      ],
-      "nusc": [
-        {
-          "code": "GEA1000N",
-          "name": "Reasoning with Data",
-          "credits": 4
-        }
-      ]
-    }
-  },
-  {
-    "id": "ge-digi",
-    "name": "Digital Literacy",
-    "standard": [
-      {
-        "code": "GEI1000",
-        "name": "Computational Thinking",
-        "credits": 4
-      },
-      {
-        "code": "GEI1001",
-        "name": "Computational Reasoning",
-        "credits": 4
-      },
-      {
-        "code": "GEI1002",
-        "name": "Computers and the Humanities",
-        "credits": 4
-      }
-    ],
-    "overrides": {
-      "acacia": [
-        {
-          "code": "UTC2851",
-          "name": "Problem Solving for Computing and AI",
+          "code": "GEI1000",
+          "name": "Computational Thinking",
           "credits": 4
         },
-        {
-          "code": "UTC2852",
-          "name": "Computational Thinking with AI",
-          "credits": 4
-        }
-      ],
-      "archi": [
-        {
-          "code": "AR2524",
-          "name": "Spatial Computational Thinking",
-          "credits": 4
-        },
-        {
-          "code": "ID2116",
-          "name": "Computing for Design",
-          "credits": 4
-        },
-        {
-          "code": "CS1010%/CS1010E/CS1010HS/CS1010S",
-          "name": "Programming Methodology",
-          "credits": 4
-        }
-      ],
-      "biz": [
-        {
-          "code": "DAO1704/DAO1704X",
-          "name": "Decision Analytics using Spreadsheets",
-          "credits": 4
-        }
-      ],
-      "fass": [
         {
           "code": "GEI1001",
           "name": "Computational Reasoning",
@@ -789,661 +756,723 @@
           "code": "GEI1002",
           "name": "Computers and the Humanities",
           "credits": 4
-        },
-        {
-          "code": "NM2207",
-          "name": "Computational Media Literacy",
-          "credits": 4
-        },
-        {
-          "code": "CM3267",
-          "name": "Computational Thinking and Programming in Chemistry",
-          "credits": 4
-        },
-        {
-          "code": "COS1000",
-          "name": "Computational Thinking for Scientists",
-          "credits": 4
-        },
-        {
-          "code": "CS1010%/CS1010E/CS1010HS/CS1010S",
-          "name": "Programming Methodology",
-          "credits": 4
-        },
-        {
-          "code": "LSM2302/ZB2201",
-          "name": "Computational Thinking for Life Sciences",
-          "credits": 4
-        },
-        {
-          "code": "SP2273",
-          "name": "Working on Interdisciplinary Science, Pythonically",
-          "credits": 4
         }
       ],
-      "fos": [
-        {
-          "code": "CM3267",
-          "name": "Computational Thinking and Programming in Chemistry",
-          "credits": 4
-        },
-        {
-          "code": "COS1000",
-          "name": "Computational Thinking for Scientists",
-          "credits": 4
-        },
-        {
-          "code": "CS1010%/CS1010E/CS1010HS/CS1010S",
-          "name": "Programming Methodology",
-          "credits": 4
-        },
-        {
-          "code": "LSM2302/ZB2201",
-          "name": "Computational Thinking for Life Sciences",
-          "credits": 4
-        },
-        {
-          "code": "SP2273",
-          "name": "Working on Interdisciplinary Science, Pythonically",
-          "credits": 4
-        }
-      ],
-      "geospatialInt": [
-        {
-          "code": "CS1010HS",
-          "name": "Programming Methodology",
-          "credits": 4
-        }
-      ],
-      "cs": [
-        {
-          "code": "CS1101S",
-          "name": "Programming Methodology",
-          "credits": 4
-        }
-      ],
-      "bza": [
-        {
-          "code": "CS1010A/CS1010S",
-          "name": "Programming Methodology",
-          "credits": 4
-        }
-      ],
-      "bais": [
-        {
-          "code": "CS1010A",
-          "name": "Programming Methodology",
-          "credits": 4
-        }
-      ],
-      "infoSec": [
-        {
-          "code": "CS1010",
-          "name": "Programming Methodology",
-          "credits": 4
-        },
-        {
-          "code": "CS1101S",
-          "name": "Programming Methodology",
-          "credits": 4
-        }
-      ],
-      "cde": [
-        {
-          "code": "CS1010%",
-          "name": "Programming Methodology",
-          "credits": 4
-        }
-      ],
-      "chemEng": [
-        {
-          "code": "TCN1005",
-          "name": "MATLAB Programming for Chemical Engineers",
-          "credits": 4
-        }
-      ],
-      "mechEng": [
-        {
-          "code": "TCN1005",
-          "name": "MATLAB Programming for Chemical Engineers",
-          "credits": 4
-        },
-        {
-          "code": "TEE2101",
-          "name": "Programming Methodology",
-          "credits": 4
-        },
-        {
-          "code": "TIE2030",
-          "name": "Programming Methodology with Python",
-          "credits": 4
-        }
-      ],
-      "infoTech": [
-        {
-          "code": "TCX2001",
-          "name": "Data Structures and Algorithms",
-          "credits": 4
-        }
-      ],
-      "electronicsEng": [
-        {
-          "code": "TEE2101",
-          "name": "Programming Methodology",
-          "credits": 4
-        }
-      ],
-      "cyberSec": [
-        {
-          "code": "TIC2001",
-          "name": "Data Structures and Algorithms",
-          "credits": 4
-        }
-      ],
-      "supplyChainMgt": [
-        {
-          "code": "TIE2030",
-          "name": "Programming Methodology with Python",
-          "credits": 4
-        }
-      ],
-      "ai": [
-        {
-          "code": "CS1101S",
-          "name": "Programming Methodology",
-          "credits": 4
-        }
-      ],
-      "is": [
-        {
-          "code": "CS1010",
-          "name": "Programming Methodology",
-          "credits": 4
-        },
-        {
-          "code": "CS1101S",
-          "name": "Programming Methodology",
-          "credits": 4
-        }
-      ],
-      "nusc": [
-        {
-          "code": "NPS2001%",
-          "name": "Computational Problem Solving",
-          "credits": 4
-        }
+      "overrides": {
+        "acacia": [
+          {
+            "code": "UTC2851",
+            "name": "Problem Solving for Computing and AI",
+            "credits": 4
+          },
+          {
+            "code": "UTC2852",
+            "name": "Computational Thinking with AI",
+            "credits": 4
+          }
+        ],
+        "archi": [
+          {
+            "code": "AR2524",
+            "name": "Spatial Computational Thinking",
+            "credits": 4
+          },
+          {
+            "code": "ID2116",
+            "name": "Computing for Design",
+            "credits": 4
+          },
+          {
+            "code": "CS1010%/CS1010E/CS1010HS/CS1010S",
+            "name": "Programming Methodology",
+            "credits": 4
+          }
+        ],
+        "biz": [
+          {
+            "code": "DAO1704/DAO1704X",
+            "name": "Decision Analytics using Spreadsheets",
+            "credits": 4
+          }
+        ],
+        "fass": [
+          {
+            "code": "GEI1001",
+            "name": "Computational Reasoning",
+            "credits": 4
+          },
+          {
+            "code": "GEI1002",
+            "name": "Computers and the Humanities",
+            "credits": 4
+          },
+          {
+            "code": "NM2207",
+            "name": "Computational Media Literacy",
+            "credits": 4
+          },
+          {
+            "code": "CM3267",
+            "name": "Computational Thinking and Programming in Chemistry",
+            "credits": 4
+          },
+          {
+            "code": "COS1000",
+            "name": "Computational Thinking for Scientists",
+            "credits": 4
+          },
+          {
+            "code": "CS1010%/CS1010E/CS1010HS/CS1010S",
+            "name": "Programming Methodology",
+            "credits": 4
+          },
+          {
+            "code": "LSM2302/ZB2201",
+            "name": "Computational Thinking for Life Sciences",
+            "credits": 4
+          },
+          {
+            "code": "SP2273",
+            "name": "Working on Interdisciplinary Science, Pythonically",
+            "credits": 4
+          }
+        ],
+        "fos": [
+          {
+            "code": "CM3267",
+            "name": "Computational Thinking and Programming in Chemistry",
+            "credits": 4
+          },
+          {
+            "code": "COS1000",
+            "name": "Computational Thinking for Scientists",
+            "credits": 4
+          },
+          {
+            "code": "CS1010%/CS1010E/CS1010HS/CS1010S",
+            "name": "Programming Methodology",
+            "credits": 4
+          },
+          {
+            "code": "LSM2302/ZB2201",
+            "name": "Computational Thinking for Life Sciences",
+            "credits": 4
+          },
+          {
+            "code": "SP2273",
+            "name": "Working on Interdisciplinary Science, Pythonically",
+            "credits": 4
+          }
+        ],
+        "geospatialInt": [
+          {
+            "code": "CS1010HS",
+            "name": "Programming Methodology",
+            "credits": 4
+          }
+        ],
+        "cs": [
+          {
+            "code": "CS1101S",
+            "name": "Programming Methodology",
+            "credits": 4
+          }
+        ],
+        "bza": [
+          {
+            "code": "CS1010A/CS1010S",
+            "name": "Programming Methodology",
+            "credits": 4
+          }
+        ],
+        "bais": [
+          {
+            "code": "CS1010A",
+            "name": "Programming Methodology",
+            "credits": 4
+          }
+        ],
+        "infoSec": [
+          {
+            "code": "CS1010",
+            "name": "Programming Methodology",
+            "credits": 4
+          },
+          {
+            "code": "CS1101S",
+            "name": "Programming Methodology",
+            "credits": 4
+          }
+        ],
+        "cde": [
+          {
+            "code": "CS1010%",
+            "name": "Programming Methodology",
+            "credits": 4
+          }
+        ],
+        "chemEng": [
+          {
+            "code": "TCN1005",
+            "name": "MATLAB Programming for Chemical Engineers",
+            "credits": 4
+          }
+        ],
+        "mechEng": [
+          {
+            "code": "TCN1005",
+            "name": "MATLAB Programming for Chemical Engineers",
+            "credits": 4
+          },
+          {
+            "code": "TEE2101",
+            "name": "Programming Methodology",
+            "credits": 4
+          },
+          {
+            "code": "TIE2030",
+            "name": "Programming Methodology with Python",
+            "credits": 4
+          }
+        ],
+        "infoTech": [
+          {
+            "code": "TCX2001",
+            "name": "Data Structures and Algorithms",
+            "credits": 4
+          }
+        ],
+        "electronicsEng": [
+          {
+            "code": "TEE2101",
+            "name": "Programming Methodology",
+            "credits": 4
+          }
+        ],
+        "cyberSec": [
+          {
+            "code": "TIC2001",
+            "name": "Data Structures and Algorithms",
+            "credits": 4
+          }
+        ],
+        "supplyChainMgt": [
+          {
+            "code": "TIE2030",
+            "name": "Programming Methodology with Python",
+            "credits": 4
+          }
+        ],
+        "ai": [
+          {
+            "code": "CS1101S",
+            "name": "Programming Methodology",
+            "credits": 4
+          }
+        ],
+        "is": [
+          {
+            "code": "CS1010",
+            "name": "Programming Methodology",
+            "credits": 4
+          },
+          {
+            "code": "CS1101S",
+            "name": "Programming Methodology",
+            "credits": 4
+          }
+        ],
+        "nusc": [
+          {
+            "code": "NPS2001%",
+            "name": "Computational Problem Solving",
+            "credits": 4
+          }
+        ]
+      },
+      "overrideOrder": [
+        "acacia",
+        "programme",
+        "residence",
+        "faculty"
       ]
-    }
-  },
-  {
-    "id": "ge-sg",
-    "name": "Singapore Studies",
-    "standard": [
-      {
-        "code": "GESS1000/GESS1000T",
-        "name": "Global EC Dimensions of Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1001",
-        "name": "Changing Landscapes of Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1002",
-        "name": "The Biophysical Env of S'pore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1003",
-        "name": "Everyday Life of Chinese Singaporeans: Past & Present (Taught in English)",
-        "credits": 4
-      },
-      {
-        "code": "GESS1004",
-        "name": "Singapore And India: Emerging Relations",
-        "credits": 4
-      },
-      {
-        "code": "GESS1005",
-        "name": "South Asia In Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1006",
-        "name": "Ethnicity and Nation-Building: Singapore And Malaysia",
-        "credits": 4
-      },
-      {
-        "code": "GESS1007",
-        "name": "Singapore's Business History",
-        "credits": 4
-      },
-      {
-        "code": "GESS1008",
-        "name": "Nation-Building in Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1009",
-        "name": "The Evolution of a Global City-State",
-        "credits": 4
-      },
-      {
-        "code": "GESS1010",
-        "name": "Popular Culture in Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1011",
-        "name": "Singapore Urban History & Architecture",
-        "credits": 4
-      },
-      {
-        "code": "GESS1012",
-        "name": "Islam And Contemporary Malay Society",
-        "credits": 4
-      },
-      {
-        "code": "GESS1013",
-        "name": "Singapore And Japan: Historical and Contemporary Relationships",
-        "credits": 4
-      },
-      {
-        "code": "GESS1014",
-        "name": "Managing Singapore's Built Environment",
-        "credits": 4
-      },
-      {
-        "code": "GESS1015",
-        "name": "Western Music Within a Singaporean Context",
-        "credits": 4
-      },
-      {
-        "code": "GESS1016",
-        "name": "Natural Heritage of Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1017",
-        "name": "Representing Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1018",
-        "name": "Real Estate Development & Investment Law",
-        "credits": 4
-      },
-      {
-        "code": "GESS1019",
-        "name": "Urban Planning in Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1020",
-        "name": "Singapore Society",
-        "credits": 4
-      },
-      {
-        "code": "GESS1021",
-        "name": "Singapore Film: Performance of Identity",
-        "credits": 4
-      },
-      {
-        "code": "GESS1022",
-        "name": "Culture and Communication in Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1023",
-        "name": "Who Moved My OB Markers?",
-        "credits": 4
-      },
-      {
-        "code": "GESS1024",
-        "name": "We the Citizens - Understanding Singapore's Politics",
-        "credits": 4
-      },
-      {
-        "code": "GESS1025",
-        "name": "Singapore: Imagining the Next 50 Years",
-        "credits": 4
-      },
-      {
-        "code": "GESS1026/GESS1026T",
-        "name": "A History of Singapore In Ten Objects",
-        "credits": 4
-      },
-      {
-        "code": "GESS1027",
-        "name": "La Kopi: Forging of The Chinese Singaporean Community",
-        "credits": 4
-      },
-      {
-        "code": "GESS1028",
-        "name": "Cultural Performance and Practices in Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1029",
-        "name": "Everyday Ethics in Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1030",
-        "name": "Public Health in Singapore: Challenges and Changes",
-        "credits": 4
-      },
-      {
-        "code": "GESS1031",
-        "name": "State of The Art: A Current View of Music in Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1032",
-        "name": "Prominent Chinese in Colonial Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GESS1033",
-        "name": "The Singlish Controversy",
-        "credits": 4
-      },
-      {
-        "code": "GESS1034",
-        "name": "Singapore Literature in English: Selected Texts",
-        "credits": 4
-      },
-      {
-        "code": "GESS1035",
-        "name": "Singapore and the Sea",
-        "credits": 4
-      },
-      {
-        "code": "GESS1036/GESS1036T",
-        "name": "Singapore Employment Law and Policies",
-        "credits": 4
-      },
-      {
-        "code": "GESS1037",
-        "name": "Gender and Sexuality: A Singaporean History",
-        "credits": 4
-      },
-      {
-        "code": "GESS1038",
-        "name": "The Arts in Singapore Today",
-        "credits": 4
+    },
+    {
+      "id": "ge-sg-mods",
+      "name": "Singapore Studies",
+      "isCompulsory": false,
+      "minCount": 1,
+      "maxCount": 1,
+      "mods": [
+        {
+          "code": "GESS1000/GESS1000T",
+          "name": "Global EC Dimensions of Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1001",
+          "name": "Changing Landscapes of Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1002",
+          "name": "The Biophysical Env of S'pore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1003",
+          "name": "Everyday Life of Chinese Singaporeans: Past & Present (Taught in English)",
+          "credits": 4
+        },
+        {
+          "code": "GESS1004",
+          "name": "Singapore And India: Emerging Relations",
+          "credits": 4
+        },
+        {
+          "code": "GESS1005",
+          "name": "South Asia In Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1006",
+          "name": "Ethnicity and Nation-Building: Singapore And Malaysia",
+          "credits": 4
+        },
+        {
+          "code": "GESS1007",
+          "name": "Singapore's Business History",
+          "credits": 4
+        },
+        {
+          "code": "GESS1008",
+          "name": "Nation-Building in Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1009",
+          "name": "The Evolution of a Global City-State",
+          "credits": 4
+        },
+        {
+          "code": "GESS1010",
+          "name": "Popular Culture in Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1011",
+          "name": "Singapore Urban History & Architecture",
+          "credits": 4
+        },
+        {
+          "code": "GESS1012",
+          "name": "Islam And Contemporary Malay Society",
+          "credits": 4
+        },
+        {
+          "code": "GESS1013",
+          "name": "Singapore And Japan: Historical and Contemporary Relationships",
+          "credits": 4
+        },
+        {
+          "code": "GESS1014",
+          "name": "Managing Singapore's Built Environment",
+          "credits": 4
+        },
+        {
+          "code": "GESS1015",
+          "name": "Western Music Within a Singaporean Context",
+          "credits": 4
+        },
+        {
+          "code": "GESS1016",
+          "name": "Natural Heritage of Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1017",
+          "name": "Representing Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1018",
+          "name": "Real Estate Development & Investment Law",
+          "credits": 4
+        },
+        {
+          "code": "GESS1019",
+          "name": "Urban Planning in Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1020",
+          "name": "Singapore Society",
+          "credits": 4
+        },
+        {
+          "code": "GESS1021",
+          "name": "Singapore Film: Performance of Identity",
+          "credits": 4
+        },
+        {
+          "code": "GESS1022",
+          "name": "Culture and Communication in Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1023",
+          "name": "Who Moved My OB Markers?",
+          "credits": 4
+        },
+        {
+          "code": "GESS1024",
+          "name": "We the Citizens - Understanding Singapore's Politics",
+          "credits": 4
+        },
+        {
+          "code": "GESS1025",
+          "name": "Singapore: Imagining the Next 50 Years",
+          "credits": 4
+        },
+        {
+          "code": "GESS1026/GESS1026T",
+          "name": "A History of Singapore In Ten Objects",
+          "credits": 4
+        },
+        {
+          "code": "GESS1027",
+          "name": "La Kopi: Forging of The Chinese Singaporean Community",
+          "credits": 4
+        },
+        {
+          "code": "GESS1028",
+          "name": "Cultural Performance and Practices in Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1029",
+          "name": "Everyday Ethics in Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1030",
+          "name": "Public Health in Singapore: Challenges and Changes",
+          "credits": 4
+        },
+        {
+          "code": "GESS1031",
+          "name": "State of The Art: A Current View of Music in Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1032",
+          "name": "Prominent Chinese in Colonial Singapore",
+          "credits": 4
+        },
+        {
+          "code": "GESS1033",
+          "name": "The Singlish Controversy",
+          "credits": 4
+        },
+        {
+          "code": "GESS1034",
+          "name": "Singapore Literature in English: Selected Texts",
+          "credits": 4
+        },
+        {
+          "code": "GESS1035",
+          "name": "Singapore and the Sea",
+          "credits": 4
+        },
+        {
+          "code": "GESS1036/GESS1036T",
+          "name": "Singapore Employment Law and Policies",
+          "credits": 4
+        },
+        {
+          "code": "GESS1037",
+          "name": "Gender and Sexuality: A Singaporean History",
+          "credits": 4
+        },
+        {
+          "code": "GESS1038",
+          "name": "The Arts in Singapore Today",
+          "credits": 4
+        }
+      ],
+      "overrides": {
+        "rvrc": [
+          {
+            "code": "RVSS1000",
+            "name": "Exploring Sense of Place",
+            "credits": 4
+          },
+          {
+            "code": "RVSS1001",
+            "name": "Imagining Wakanda: Cities for Work, Life, And Play",
+            "credits": 4
+          },
+          {
+            "code": "RVSS1002",
+            "name": "Feeding the Belly of a Nation",
+            "credits": 4
+          },
+          {
+            "code": "RVSS1003",
+            "name": "Communicating the Value of Singapore’s Natural Heritage",
+            "credits": 4
+          },
+          {
+            "code": "RVSS1004",
+            "name": "Uniquely Singapore: Regardless of Race",
+            "credits": 4
+          }
+        ],
+        "chs": [
+          {
+            "code": "HSS1000",
+            "name": "Understanding Social Complexity",
+            "credits": 4
+          }
+        ],
+        "cde": [
+          {
+            "code": "CDE2501",
+            "name": "Sustainable Systems for Liveable Cities",
+            "credits": 4
+          }
+        ],
+        "nusc": [
+          {
+            "code": "NSW2001%",
+            "name": "Understanding the Social World: Singapore and Beyond",
+            "credits": 4
+          }
+        ]
       }
-    ],
-    "overrides": {
-      "rvrc": [
+    },
+    {
+      "id": "ge-community-mods",
+      "name": "Communities and Engagement",
+      "isCompulsory": false,
+      "minCount": 1,
+      "maxCount": 1,
+      "mods": [
         {
-          "code": "RVSS1000",
-          "name": "Exploring Sense of Place",
+          "code": "GEN2000",
+          "name": "Living Culture: Engaging Indian Communities in Singapore",
           "credits": 4
         },
         {
-          "code": "RVSS1001",
-          "name": "Imagining Wakanda: Cities for Work, Life, And Play",
+          "code": "GEN2001",
+          "name": "Theatre and Community Engagement",
           "credits": 4
         },
         {
-          "code": "RVSS1002",
-          "name": "Feeding the Belly of a Nation",
+          "code": "GEN2002X/GEN2002Y",
+          "name": "Projects Against Threat to Community",
           "credits": 4
         },
         {
-          "code": "RVSS1003",
-          "name": "Communicating the Value of Singapore’s Natural Heritage",
+          "code": "GEN2003",
+          "name": "Inclusivity and Equality: Domestic Worker Community",
           "credits": 4
         },
         {
-          "code": "RVSS1004",
-          "name": "Uniquely Singapore: Regardless of Race",
+          "code": "GEN2004",
+          "name": "Green Communities in Action: Climate, Species, Crisis",
+          "credits": 4
+        },
+        {
+          "code": "GEN2005",
+          "name": "“Chineseness“: Engaging Singapore Chinese Communities",
+          "credits": 4
+        },
+        {
+          "code": "GEN2006",
+          "name": "Communications for Inter-generational Engagement",
+          "credits": 4
+        },
+        {
+          "code": "GEN2007",
+          "name": "Resilience in Restoration",
+          "credits": 4
+        },
+        {
+          "code": "GEN2008",
+          "name": "Purposeful and Productive Ageing in the Community",
+          "credits": 4
+        },
+        {
+          "code": "GEN2009",
+          "name": "Voices from the Ground: Stories & Community Narratives",
+          "credits": 4
+        },
+        {
+          "code": "GEN2050X/GEN2050Y",
+          "name": "Teach SG",
+          "credits": 4
+        },
+        {
+          "code": "GEN2060X/GEN2060Y",
+          "name": "Reconnect SeniorsSG",
+          "credits": 4
+        },
+        {
+          "code": "GEN2061X/GEN2061Y",
+          "name": "Support Healthy AgeingSG",
+          "credits": 4
+        },
+        {
+          "code": "GEN2062X/GEN2062Y",
+          "name": "Community Activities for Seniors",
+          "credits": 4
+        },
+        {
+          "code": "GEN2070X/GEN2070Y",
+          "name": "Community Link (ComLink) Befrienders",
           "credits": 4
         }
       ],
-      "chs": [
-        {
-          "code": "HSS1000",
-          "name": "Understanding Social Complexity",
-          "credits": 4
-        }
-      ],
-      "cde": [
-        {
-          "code": "CDE2501",
-          "name": "Sustainable Systems for Liveable Cities",
-          "credits": 4
-        }
-      ],
-      "nusc": [
-        {
-          "code": "NSW2001%",
-          "name": "Understanding the Social World: Singapore and Beyond",
-          "credits": 4
-        }
-      ]
-    }
-  },
-  {
-    "id": "ge-community",
-    "name": "Communities and Engagement",
-    "standard": [
-      {
-        "code": "GEN2000",
-        "name": "Living Culture: Engaging Indian Communities in Singapore",
-        "credits": 4
-      },
-      {
-        "code": "GEN2001",
-        "name": "Theatre and Community Engagement",
-        "credits": 4
-      },
-      {
-        "code": "GEN2002X/GEN2002Y",
-        "name": "Projects Against Threat to Community",
-        "credits": 4
-      },
-      {
-        "code": "GEN2003",
-        "name": "Inclusivity and Equality: Domestic Worker Community",
-        "credits": 4
-      },
-      {
-        "code": "GEN2004",
-        "name": "Green Communities in Action: Climate, Species, Crisis",
-        "credits": 4
-      },
-      {
-        "code": "GEN2005",
-        "name": "“Chineseness“: Engaging Singapore Chinese Communities",
-        "credits": 4
-      },
-      {
-        "code": "GEN2006",
-        "name": "Communications for Inter-generational Engagement",
-        "credits": 4
-      },
-      {
-        "code": "GEN2007",
-        "name": "Resilience in Restoration",
-        "credits": 4
-      },
-      {
-        "code": "GEN2008",
-        "name": "Purposeful and Productive Ageing in the Community",
-        "credits": 4
-      },
-      {
-        "code": "GEN2009",
-        "name": "Voices from the Ground: Stories & Community Narratives",
-        "credits": 4
-      },
-      {
-        "code": "GEN2050X/GEN2050Y",
-        "name": "Teach SG",
-        "credits": 4
-      },
-      {
-        "code": "GEN2060X/GEN2060Y",
-        "name": "Reconnect SeniorsSG",
-        "credits": 4
-      },
-      {
-        "code": "GEN2061X/GEN2061Y",
-        "name": "Support Healthy AgeingSG",
-        "credits": 4
-      },
-      {
-        "code": "GEN2062X/GEN2062Y",
-        "name": "Community Activities for Seniors",
-        "credits": 4
-      },
-      {
-        "code": "GEN2070X/GEN2070Y",
-        "name": "Community Link (ComLink) Befrienders",
-        "credits": 4
+      "overrides": {
+        "nusc": [
+          {
+            "code": "NEP3002%(1)",
+            "name": "Impact Experience Project (Part 1)",
+            "credits": 2,
+            "defaultSemester": "y1s2"
+          },
+          {
+            "code": "NEP3002%(2)",
+            "name": "Impact Experience Project (Part 2)",
+            "credits": 2,
+            "defaultSemester": "y2s1"
+          },
+          {
+            "code": "NEP3002%(3)",
+            "name": "Impact Experience Project (Part 3)",
+            "credits": 2,
+            "defaultSemester": "y2s2"
+          },
+          {
+            "code": "NEP3002%(4)",
+            "name": "Impact Experience Project (Part 4)",
+            "credits": 2,
+            "defaultSemester": "y3s1"
+          }
+        ],
+        "rvrc": [
+          {
+            "code": "RVN2000",
+            "name": "Engaging Communities in Sustainability",
+            "credits": 4
+          },
+          {
+            "code": "RVN2001",
+            "name": "The Great Extinction: Wildlife Matters",
+            "credits": 4
+          },
+          {
+            "code": "RVN2002",
+            "name": "Wild Asia: Conservation Matters",
+            "credits": 4
+          },
+          {
+            "code": "RVN2003",
+            "name": "Understanding Disability and Fostering Inclusivity",
+            "credits": 4
+          }
+        ],
+        "biomedEng": [
+          {
+            "code": "BN4102",
+            "name": "Gerontechnology in Ageing",
+            "credits": 4
+          },
+          {
+            "code": "BN4103",
+            "name": "Assistive Technology for Persons with Disability",
+            "credits": 4
+          }
+        ],
+        "commDev": [
+          {
+            "code": "CLC1101",
+            "name": "Engaging and Building Communities",
+            "credits": 4
+          },
+          {
+            "code": "CLC2204",
+            "name": "Community Development with Youth",
+            "credits": 4
+          },
+          {
+            "code": "CLC3303",
+            "name": "Community Leadership",
+            "credits": 4
+          },
+          {
+            "code": "CLC3304A",
+            "name": "City, Culture and Community",
+            "credits": 4
+          },
+          {
+            "code": "CLC3307",
+            "name": "Learning for Social Change",
+            "credits": 4
+          },
+          {
+            "code": "CLC3308",
+            "name": "Being There: Engaging Communities on the Ground",
+            "credits": 4
+          }
+        ],
+        "commsAndNewMedia": [
+          {
+            "code": "NM4230",
+            "name": "Communications for Social Change",
+            "credits": 4
+          }
+        ],
+        "soc": [
+          {
+            "code": "CP3107",
+            "name": "Computing for Social Service Agencies I",
+            "credits": 4
+          },
+          {
+            "code": "CP3110",
+            "name": "Computing for Social Service Agencies II",
+            "credits": 4
+          }
+        ],
+        "socialWork": [
+          {
+            "code": "SW3105",
+            "name": "Empowering Communities: Strategies and Practices",
+            "credits": 4
+          }
+        ],
+        "seaStudies": [
+          {
+            "code": "SE3216",
+            "name": "Migration, Diaspora and Refugees in Southeast Asia",
+            "credits": 4
+          },
+          {
+            "code": "SE3226",
+            "name": "Hard at Work: The Changing Face of Labour in Southeast Asia",
+            "credits": 4
+          }
+        ],
+        "music": [
+          {
+            "code": "MUA2163",
+            "name": "Leading and Guiding Through Music",
+            "credits": 4
+          }
+        ]
       }
-    ],
-    "overrides": {
-      "nusc": [
-        {
-          "code": "NEP3002%(1)",
-          "name": "Impact Experience Project (Part 1)",
-          "credits": 2,
-          "defaultSemester": "y1s2"
-        },
-        {
-          "code": "NEP3002%(2)",
-          "name": "Impact Experience Project (Part 2)",
-          "credits": 2,
-          "defaultSemester": "y2s1"
-        },
-        {
-          "code": "NEP3002%(3)",
-          "name": "Impact Experience Project (Part 3)",
-          "credits": 2,
-          "defaultSemester": "y2s2"
-        },
-        {
-          "code": "NEP3002%(4)",
-          "name": "Impact Experience Project (Part 4)",
-          "credits": 2,
-          "defaultSemester": "y3s1"
-        }
-      ],
-      "rvrc": [
-        {
-          "code": "RVN2000",
-          "name": "Engaging Communities in Sustainability",
-          "credits": 4
-        },
-        {
-          "code": "RVN2001",
-          "name": "The Great Extinction: Wildlife Matters",
-          "credits": 4
-        },
-        {
-          "code": "RVN2002",
-          "name": "Wild Asia: Conservation Matters",
-          "credits": 4
-        },
-        {
-          "code": "RVN2003",
-          "name": "Understanding Disability and Fostering Inclusivity",
-          "credits": 4
-        }
-      ],
-      "biomedEng": [
-        {
-          "code": "BN4102",
-          "name": "Gerontechnology in Ageing",
-          "credits": 4
-        },
-        {
-          "code": "BN4103",
-          "name": "Assistive Technology for Persons with Disability",
-          "credits": 4
-        }
-      ],
-      "commDev": [
-        {
-          "code": "CLC1101",
-          "name": "Engaging and Building Communities",
-          "credits": 4
-        },
-        {
-          "code": "CLC2204",
-          "name": "Community Development with Youth",
-          "credits": 4
-        },
-        {
-          "code": "CLC3303",
-          "name": "Community Leadership",
-          "credits": 4
-        },
-        {
-          "code": "CLC3304A",
-          "name": "City, Culture and Community",
-          "credits": 4
-        },
-        {
-          "code": "CLC3307",
-          "name": "Learning for Social Change",
-          "credits": 4
-        },
-        {
-          "code": "CLC3308",
-          "name": "Being There: Engaging Communities on the Ground",
-          "credits": 4
-        }
-      ],
-      "commsAndNewMedia": [
-        {
-          "code": "NM4230",
-          "name": "Communications for Social Change",
-          "credits": 4
-        }
-      ],
-      "soc": [
-        {
-          "code": "CP3107",
-          "name": "Computing for Social Service Agencies I",
-          "credits": 4
-        },
-        {
-          "code": "CP3110",
-          "name": "Computing for Social Service Agencies II",
-          "credits": 4
-        }
-      ],
-      "socialWork": [
-        {
-          "code": "SW3105",
-          "name": "Empowering Communities: Strategies and Practices",
-          "credits": 4
-        }
-      ],
-      "seaStudies": [
-        {
-          "code": "SE3216",
-          "name": "Migration, Diaspora and Refugees in Southeast Asia",
-          "credits": 4
-        },
-        {
-          "code": "SE3226",
-          "name": "Hard at Work: The Changing Face of Labour in Southeast Asia",
-          "credits": 4
-        }
-      ],
-      "music": [
-        {
-          "code": "MUA2163",
-          "name": "Leading and Guiding Through Music",
-          "credits": 4
-        }
-      ]
     }
-  }
-]
+  ]
+}

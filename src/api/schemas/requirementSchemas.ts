@@ -17,9 +17,11 @@ export interface RequirementSubgroupDto {
     minCount: number;
     maxCount: number;
     mods: ModuleDto[];
+    overrides?: Record<string, ModuleDto[]>;
+    overrideOrder?: string[];
 }
 
-/** Raw requirement group shape returned by the API / JSON */
+/** Raw forequirement group shape returned by the API / JSON */
 export interface RequirementGroupDto {
     id: string;
     name: string;
